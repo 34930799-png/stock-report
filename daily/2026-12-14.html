@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>关注股票日报 2026-12-14</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, "PingFang SC", "HarmonyOS Sans", "Microsoft YaHei", sans-serif; font-size:14px; color:#222; background:#f5f5f5; line-height:1.5; }
+.header { background:#16213e; color:#fff; padding:16px 12px; text-align:center; }
+.header h1 { font-size:18px; margin-bottom:4px; }
+.header .date { font-size:12px; opacity:0.7; }
+.section { background:#fff; margin:8px; border-radius:8px; padding:12px; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+.section h2 { font-size:15px; margin-bottom:10px; border-left:3px solid #c0392b; padding-left:8px; }
+.table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:680px; }
+th { background:#f5f5f5; padding:6px 4px; text-align:center; font-weight:600; white-space:nowrap; position:sticky; top:0; }
+td { padding:6px 4px; text-align:center; border-bottom:1px solid #f5f5f5; white-space:nowrap; }
+tr:hover { background:#fff8e1; }
+.stock-name { font-weight:600; }
+.stock-code { color:#999; font-size:10px; }
+.price { font-weight:600; font-size:13px; }
+.up { color:#c0392b; font-weight:600; }
+.down { color:#1e7d3c; font-weight:600; }
+.flat { color:#999; font-weight:600; }
+.warn { color:#9c5a00; font-weight:600; }
+.neutral { color:#666; }
+.signal { display:inline-block; padding:1px 6px; border-radius:3px; color:#fff; font-size:10px; font-weight:600; }
+.signal.buy { background:#c0392b; }
+.signal.hold { background:#9c5a00; }
+.signal.sell { background:#1e7d3c; }
+.signal.obs { background:#666; }
+.range { color:#666; font-size:11px; }
+.small { font-size:10px; color:#666; max-width:180px; white-space:normal; text-align:left; }
+.pos { color:#c0392b; font-weight:600; }
+.neg { color:#1e7d3c; font-weight:600; }
+.row-hl { background:#fff8e1; }
+.top-card { display:flex; align-items:flex-start; padding:10px 0; border-bottom:1px solid #f5f5f5; gap:10px; }
+.top-card:last-child { border-bottom:none; }
+.top-rank { font-size:28px; font-weight:700; color:#c0392b; min-width:36px; text-align:center; }
+.top-rank.secondary { color:#9c5a00; }
+.top-name { font-weight:600; font-size:14px; }
+.top-price { font-size:14px; font-weight:600; color:#16213e; }
+.top-reason { font-size:11px; color:#666; line-height:1.65; }
+.note { font-size:12px; color:#666; margin-bottom:8px; }
+.note-sm { font-size:11px; color:#666; margin-top:8px; }
+.terms { font-size:11px; color:#666; line-height:1.8; }
+.summary { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+.summary-item { background:#f5f5f5; padding:4px 8px; border-radius:4px; font-size:11px; }
+.buy-count { color:#c0392b; font-weight:700; }
+.hold-count { color:#9c5a00; font-weight:700; }
+.sell-count { color:#1e7d3c; font-weight:700; }
+.market-overview { font-size:13px; line-height:1.8; }
+.market-overview p { margin-bottom:10px; }
+.alert-box { background:#fff8e1; border:1px solid #9c5a00; border-radius:6px; padding:10px; margin:8px 0; font-size:12px; line-height:1.75; }
+.alert-box.red { background:#fdecea; border-color:#c0392b; }
+.alert-box.green { background:#f0f9f0; border-color:#1e7d3c; }
+.alert-box.gray { background:#fff5f5; border-color:#999; }
+.footer { text-align:center; padding:16px; font-size:10px; color:#999; }
+.footer p { margin:2px 0; }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>📊 关注股票日报</h1>
+    <div class="date">2026-12-14 周一 盘前视角 | 基于 12/11（周五）收盘 + 周末政策（中央经济工作会议 12/9-10 + 央行“类平准基金”）+ 隔夜美股（12/11 收盘：道指 -0.31% / 纳指 +1.09% / 费半 +4.24%）+ 今日预判</div>
+</div>
+
+<div class="section">
+    <div class="alert-box gray">
+        <strong>数据口径声明：</strong>全文行情、涨跌、量比、估值均为 <strong>2026-12-11 收盘值</strong>；主力资金统一采用 <strong>Tushare moneyflow 真主力（超大单+大单）</strong>，数据日期 <strong>2026-12-11</strong>（latest_date = 20261211），含当日 / 近 5 / 10 / 15 日净流入，单位亿元；PE 一律取 Tushare daily_basic 的 <strong>pe_ttm</strong>。北向资金实时数据不可得（东方财富接口返回值恒为 0.00，详见资金章节）。本报告为 <strong>12/14 盘前视角</strong>，不含 12/14 盘中数据；12/12-12/13 为周末休市，周末政策与 12/11 美股收盘已纳入。<br>
+        <strong>一句话概括：</strong>12/11 是<strong>“指数跌、个股涨、科技杀、消费接力”</strong>的高低切换日——上证 -0.65%（收 3629.10，失守 MA5/MA10、仍守 MA20 3598），深成 -1.03%，创业板 -0.96%（盘中一度 -3.28%，尾盘深 V），科创50 <strong>-2.82%</strong>（全池最弱，重新跌破 MA60 1370）；两市成交 <strong>约 1.72 万亿</strong>，较上日<strong>放量约 460 亿</strong>；<strong>超 2900 股上涨、2221 股下跌，涨停 57-61 家、跌停 12 家</strong>——指数被半导体/CPO/贵金属拖累，但个股赚钱效应不差。全池等权 <strong>-1.82%</strong>，23 只中仅 3 涨 20 跌。资金面出现一个<strong>必须拆穿的“假回暖”</strong>：全池当日真主力 <strong>+37.11 亿</strong>、近 5 日 <strong>+11.14 亿</strong>，但其中长鑫科技 <strong>+24.80 亿</strong>、佰维存储 <strong>+3.86 亿</strong> 合计 +28.66 亿，主要是 <strong>12/14 指数调样的被动资金</strong>（长鑫纳入科创50，中信证券测算被动买盘约 <strong>229.68 亿</strong>；佰维纳入沪深300）；<strong>剔除这两只，全池当日仅 +8.45 亿、近 5 日 -31.08 亿、近 15 日 -57.60 亿</strong>。11 只 15 日红线股合计 <strong>-86.53 亿</strong>，新易盛 -41.33 亿、亨通光电 -20.55 亿仍 &gt;10 亿最高警示。<strong>今天的关键不是“美股大涨所以追科技”，而是“高开是给红线股减仓的、不是给新资金追涨的”——只做回踩、只做 10:30 后确认、总仓位 ≤40%、现金 ≥60%。</strong>
+    </div>
+</div>
+
+<div class="section">
+    <h2>📈 今日盘前市场概况</h2>
+    <div class="market-overview">
+        <p><strong>① 上周五（12/11）复盘：指数放量下跌，个股普涨，典型的“权重科技杀、低位消费接”。</strong>上证收 3629.10（-0.65%），全天振幅 3604.43-3634.02，收盘跌破 MA5 3631.42、MA10 3643.53，但仍高于 MA20 3598.44，低于 MA60 3704.93；深成 10684.36（-1.03%），收盘低于 MA5 10702.86、MA10 10846.82，仅比 MA20 10657.95 高 26 点；创业板 2316.96（-0.96%），盘中最低 2262.48（-3.28%），尾盘深 V 收回 2300 上方，收盘低于 MA5 2319.49、MA10 2391.16、MA20 2335.88；科创50 1347.97（-2.82%），开盘 1346.73、最低 1327.82，<strong>重新跌破 MA60 1370.30</strong>，收盘仅高于 MA20 1305.57——这是四大指数里唯一“放量下跌（量比 1.55）+ 失守中期均线”的指数。沪深300、上证50 同步走弱，北证50 -1.58%。两市成交 <strong>约 1.72 万亿</strong>（沪市 8519 亿 + 深市 8623 亿，另含北交所），较 12/10 的约 1.67 万亿<strong>放量约 460 亿</strong>；<strong>上涨 2900+ 家、下跌 2221 家，涨停 57-61 家、跌停 12 家、炸板 15 家（封板率约 79%）</strong>——“指数跌、个股涨”，说明不是系统性风险，是<strong>科技权重被集中兑现、资金向低位消费/公用事业切换</strong>。</p>
+        <p><strong>② 板块：大消费、公用事业逆势，半导体/CPO/贵金属领跌。</strong>领涨：小家电/家电、零售、旅游酒店、食品饮料、影视院线、轻工制造（申万一级 +1.31% 居首）、社会服务、纺织服饰、公用事业（电力、燃气）；涨停梯队有西安饮食（8 天 6 板，一字晋级 5 连板）、长虹美菱（6 天 5 板）、红太阳（9 天 5 板）、东信和平/峨眉山A/华新精科（3 连板）。领跌：<strong>贵金属（黄金）、半导体（中证半导 -3.97%，居跌幅首位）、存储芯片、CPO、光模块、HBM、先进封装、光刻机、华为算力、白酒（仅茅台创新高，二三线酒大幅调整）</strong>；中芯国际、华虹宏力跌约 5%-6%，北方华创、中微公司跌超 6%，盛合晶微跌超 11%；“易中天”（新易盛、中际旭创、天孚通信）盘中一度跌 5%-6%，但<strong>中际旭创尾盘深 V 收 +0.77%、新易盛收 -1.92%</strong>——恐慌盘在午后被承接，这是今天“科技超跌反弹”的盘面基础。<strong>注意一个背离：12/11 A 股贵金属板块领跌，但当晚伦敦金现 +1.29% 收 3730.43 美元</strong>——A 股金股是“白天先跌、晚上金价再涨”，今天紫金等有修复需求。</p>
+        <p><strong>③ 隔夜外盘（12/11 周五收盘）：科技股报复性反弹，费半 +4.24%，但全周仍是重挫。</strong>道指 48993.88（-0.31%）、标普 7066.17（+0.28%）、纳指 23587.96（<strong>+1.09%</strong>）；<strong>费城半导体指数 9167.84（+4.24%）</strong>，博通 +8.72%、美光 +6.62%、阿斯麦 +5.3%、Meta +5.85%、英伟达 +1.56%，谷歌、苹果小幅下跌；纳斯达克中国金龙指数 <strong>+2.89%</strong>（理想 +7.89%、百度 +6.94%、蔚来 +6.05%）。商品：伦敦金现 3730.43 美元（+1.29%），COMEX 黄金约 3753 美元；<strong>WTI 原油跌约 6% 至 77 美元附近、布伦特 84.53 美元（-6.27%）</strong>，因中东局势降温、伊朗提出重开霍尔木兹海峡的提议，能源股重挫（雪佛龙 -5.53%、哈里伯顿 -8%），航空/邮轮受益。<strong>但全周看：标普 -3.17%、纳指 -2.48%、道指 -3.48%</strong>——12/10 的“黑色星期四”（美国 11 月 CPI 同比 3.7%、核心 2.9%，美联储加息 25BP 至 4.00%-4.25%，点阵图暗示 2027 年再加息，纳指 -3.03%、费半 -4.69%、英伟达 -5.46%）造成的伤害没有完全修复。<strong>周五的上涨是“超跌反弹 + 油价大跌缓解通胀担忧”，不是“AI 叙事重新确认”。</strong></p>
+        <p><strong>④ 周末国内消息面：政策暖风密集，但“稳”字当头，不是“强刺激”。</strong>① <strong>中央经济工作会议 12/9-10 在北京举行</strong>，定调 2027 年：财政“更加积极有效”、货币“适度宽松”、<strong>“综合运用降准降息等多种货币政策工具，保持流动性充裕”</strong>；扩内需与就业优先“摆在突出位置”；<strong>“完善资本市场稳市机制，促进资本市场平稳健康发展”</strong>；房地产“控增量、分类施策去库存，努力稳住房地产市场”；部署“人工智能+”行动、整治“内卷式”竞争。② <strong>央行党委会议：支持中央汇金发挥“类平准基金”功能</strong>，维护货币、债券、股票、外汇市场稳定运行；股票回购增持再贷款转为长期安排、利率降至 1%。③ 财政部：保持适当赤字、债务规模和支出强度，发行超长期特别国债支持“两重”“两新”。④ 国资委：聚焦“十五五”重大工程、“六张网”扩大有效投资；科技部：加强量子科技、生物科技、脑机接口等前沿技术研发。⑤ <strong>华为徐直军：2026 年营收有望首破 1 万亿元，昇腾发货量突破 100 万台，未来 5 年有望 10 倍增长</strong>；Kimi 与昇腾完成 K3.1Pro 超节点适配。⑥ <strong>今日（12/14）多个指数调样生效</strong>：深证成指更换 30 只、创业板指更换 7 只、深证100 更换 10 只、创业板50 更换 5 只；上证50/沪深300/科创50 等 72 只主要指数 12/14 调样，中信证券测算被动买卖合计 <strong>5688.80 亿元</strong>，其中长鑫科技净被动买入 <strong>229.68 亿元</strong>（全市场第一）。⑦ 2026 年医保目录新增 107 个品种、商保创新药目录增至 28 个；跨境支付通（内地—澳门）今日上线；习近平赴迈阿密出席 G20 峰会（12/14-15）。⑧ <strong>风险项：年末退市风险集中释放</strong>——*ST岭南今日摘牌；晶华微停牌一天、明日起被实施退市风险警示（证监会查处财务造假，罚款 1.1 亿元）；金科股份、*ST动力、*ST启环提示面值退市风险；冀中能源遭立案。</p>
+        <p><strong>⑤ 今日预判：三种路径，A 概率最大，但“高开不追”是铁律。</strong>路径 A（概率约 50%）：科技高开 2%-4%，科创50 开在 1370-1390，上证开在 3635-3650；若 10:30 站稳 3643（MA10）且两市成交回到 1.8 万亿以上，则反弹延续，科创50 挑战 1390-1400，创业板挑战 2336（MA20）。路径 B（概率约 35%）：高开低走，<strong>“指数调样生效日 + 美股反弹已在周五定价”双重兑现</strong>，科创50 冲 1370 失败后回落，上证回踩 3620/3604——这是今天最需要防的，因为长鑫的被动买盘已在周五完成、11 只 15 日红线股仍在失血。路径 C（概率约 15%）：平开/低开，受本周英国、欧洲、日本央行加息预期与甲骨文财报前避险压制，上证直接测试 3600/3598（MA20）。<strong>关键位：上证支撑 3604 / 3598，压力 3643 / 3679；创业板支撑 2300 / 2262，压力 2336 / 2341；科创50 支撑 1328 / 1306，压力 1370（MA60）/ 1375（MA10）。</strong>事件方面：本周英、欧、日央行预计都将加息；甲骨文今日美股盘后财报；12/15 中国 11 月社零、工业增加值、固投数据；G20 峰会 12/14-15。<strong>周一资金通常偏谨慎，叠加“调样生效 + 海外央行周”，今天更适合“轻仓 + 条件单”，不适合“开盘价追买”。</strong></p>
+        <p><strong>⑥ 树动 / 风动 / 心动：</strong>AI 算力扩产、存储涨价是“树动”（基本面，长期可研究，但 NAND 现货近两周跌约 20%、伯恩斯坦看空存储见顶，树的根基有裂缝）；中央经济工作会议、央行类平准基金、财政加码是“风动”（政策，中期可判断方向）；周五费半 +4.24% 带来的 A 股高开是“心动”（情绪，短期难预测）。<strong>三者同向才是真反转；今天只有“心动”最强，“风动”是托底不是进攻，“树动”还在争论——所以高开是减仓窗口，不是加仓窗口。</strong>12/11 的盘面已经给出证据：科创50 -2.82%、半导体 -3.97%，但全市场 2900+ 股上涨——这不是“牛市回来了”，是“钱从科技搬到消费”。今天如果科技高开，先看<strong>能不能把 12/11 的跳空缺口和阴线实体吃掉</strong>，再谈反弹级别。</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>📋 信号概览</h2>
+    <div class="note">按信号强度 + 资金结构 + 技术位置排序。量价口径：量比 ≥1.15 为放量、≤0.85 为缩量、其余为平量；12/11 全池 <strong>3 只放量上涨（中际、宁德、青啤）、5 只放量下跌（长鑫、佰维、立讯、华测、讯飞）、9 只平量下跌、6 只缩量下跌</strong>——科技股是“放量杀”，消费/防御是“放量涨”，资金在做高低切，不是全面撤退。</div>
+    <div class="summary">
+        <div class="summary-item">买入 <span class="buy-count">2</span></div>
+        <div class="summary-item">观察 <span class="hold-count">4</span></div>
+        <div class="summary-item">观望 <span class="neutral">3</span></div>
+        <div class="summary-item">减仓 <span class="sell-count">5</span></div>
+        <div class="summary-item">回避 <span class="sell-count">9</span></div>
+        <div class="summary-item">15 日红线 <span class="sell-count">11</span></div>
+        <div class="summary-item">PE &gt; 50 <span class="sell-count">3</span></div>
+        <div class="summary-item">15 日 &gt;10 亿 <span class="sell-count">2</span></div>
+    </div>
+    <div class="table-wrap" style="margin-top:10px;">
+        <table>
+            <thead><tr><th>股票</th><th>12/11 收盘</th><th>涨跌</th><th>量价</th><th>真主力 日 / 5日 / 15日（亿）</th><th>信号</th><th>星</th></tr></thead>
+            <tbody>
+                <tr class="row-hl"><td><span class="stock-name">宁德时代</span><br><span class="stock-code">300750.SZ</span></td><td class="price">206.34</td><td class="up">+2.09%</td><td>放量上涨</td><td><span class="pos">+8.71</span> / <span class="pos">+13.88</span> / <span class="pos">+7.17</span></td><td><span class="signal buy">买入</span></td><td class="warn">★★★</td></tr>
+                <tr class="row-hl"><td><span class="stock-name">紫金矿业</span><br><span class="stock-code">601899.SH</span></td><td class="price">24.76</td><td class="down">-1.59%</td><td>平量下跌</td><td><span class="neg">-0.16</span> / <span class="pos">+8.24</span> / <span class="pos">+3.29</span></td><td><span class="signal buy">买入</span></td><td class="warn">★★★</td></tr>
+                <tr><td><span class="stock-name">澜起科技</span><br><span class="stock-code">688008.SH</span></td><td class="price">143.69</td><td class="down">-2.52%</td><td>平量下跌</td><td><span class="neg">-0.68</span> / <span class="pos">+0.60</span> / <span class="pos">+11.71</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td></tr>
+                <tr><td><span class="stock-name">环旭电子</span><br><span class="stock-code">601231.SH</span></td><td class="price">17.16</td><td class="down">-1.66%</td><td>缩量下跌</td><td><span class="pos">+0.01</span> / <span class="pos">+0.61</span> / <span class="pos">+0.22</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td></tr>
+                <tr><td><span class="stock-name">紫光国微</span><br><span class="stock-code">002049.SZ</span></td><td class="price">52.86</td><td class="down">-2.42%</td><td>平量下跌</td><td><span class="neg">-2.13</span> / <span class="neg">-0.96</span> / <span class="pos">+2.68</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td></tr>
+                <tr><td><span class="stock-name">长鑫科技</span><br><span class="stock-code">688825.SH</span></td><td class="price">39.77</td><td class="down">-4.74%</td><td>放量下跌</td><td><span class="pos">+24.80</span> / <span class="pos">+37.58</span> / <span class="pos">+31.77</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td></tr>
+                <tr><td><span class="stock-name">华友钴业</span><br><span class="stock-code">603799.SH</span></td><td class="price">33.52</td><td class="down">-1.38%</td><td>缩量下跌</td><td><span class="neg">-0.69</span> / <span class="pos">+0.32</span> / <span class="pos">+5.03</span></td><td><span class="signal hold">观望</span></td><td class="warn">★★</td></tr>
+                <tr><td><span class="stock-name">中钨高新</span><br><span class="stock-code">000657.SZ</span></td><td class="price">36.07</td><td class="down">-2.88%</td><td>缩量下跌</td><td><span class="neg">-1.30</span> / <span class="neg">-0.64</span> / <span class="pos">+0.74</span></td><td><span class="signal hold">观望</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">华测导航</span><br><span class="stock-code">300627.SZ</span></td><td class="price">19.35</td><td class="down">-2.47%</td><td>放量下跌</td><td><span class="neg">-0.15</span> / <span class="neg">-0.38</span> / <span class="neg">-0.78</span></td><td><span class="signal hold">观望</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">青岛啤酒</span><br><span class="stock-code">600600.SH</span></td><td class="price">59.39</td><td class="up">+0.71%</td><td>放量上涨</td><td><span class="neg">-0.89</span> / <span class="neg">-2.06</span> / <span class="neg">-1.65</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">中际旭创</span><br><span class="stock-code">300308.SZ</span></td><td class="price">416.75</td><td class="up">+0.77%</td><td>放量上涨</td><td><span class="pos">+11.65</span> / <span class="neg">-6.44</span> / <span class="neg">-8.51</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">新易盛</span><br><span class="stock-code">300502.SZ</span></td><td class="price">180.00</td><td class="down">-1.92%</td><td>平量下跌</td><td><span class="pos">+2.95</span> / <span class="neg">-19.87</span> / <span class="neg">-41.33</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">亨通光电</span><br><span class="stock-code">600487.SH</span></td><td class="price">38.60</td><td class="down">-1.91%</td><td>缩量下跌</td><td><span class="neg">-1.51</span> / <span class="neg">-4.69</span> / <span class="neg">-20.55</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">佰维存储</span><br><span class="stock-code">688525.SH</span></td><td class="price">144.80</td><td class="down">-3.29%</td><td>放量下跌</td><td><span class="pos">+3.86</span> / <span class="pos">+4.64</span> / <span class="neg">-1.28</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">立讯精密</span><br><span class="stock-code">002475.SZ</span></td><td class="price">44.75</td><td class="down">-1.99%</td><td>放量下跌</td><td><span class="neg">-3.59</span> / <span class="neg">-9.42</span> / <span class="neg">-0.97</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">大华股份</span><br><span class="stock-code">002236.SZ</span></td><td class="price">14.76</td><td class="down">-1.20%</td><td>缩量下跌</td><td><span class="neg">-0.17</span> / <span class="neg">-1.12</span> / <span class="neg">-1.81</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">普冉股份</span><br><span class="stock-code">688766.SH</span></td><td class="price">194.54</td><td class="down">-4.35%</td><td>平量下跌</td><td><span class="neg">-0.81</span> / <span class="neg">-3.92</span> / <span class="neg">-2.97</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">扬杰科技</span><br><span class="stock-code">300373.SZ</span></td><td class="price">64.50</td><td class="down">-2.06%</td><td>平量下跌</td><td><span class="neg">-0.44</span> / <span class="neg">-0.84</span> / <span class="neg">-2.33</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">科华数据</span><br><span class="stock-code">002335.SZ</span></td><td class="price">24.07</td><td class="down">-0.95%</td><td>平量下跌</td><td><span class="neg">-0.81</span> / <span class="neg">-1.10</span> / <span class="neg">-1.44</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">复旦微电</span><br><span class="stock-code">688385.SH</span></td><td class="price">49.43</td><td class="down">-3.61%</td><td>缩量下跌</td><td><span class="neg">-0.23</span> / <span class="pos">+0.39</span> / <span class="neg">-1.02</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">四方达</span><br><span class="stock-code">300179.SZ</span></td><td class="price">23.69</td><td class="down">-1.99%</td><td>平量下跌</td><td><span class="neg">-0.07</span> / <span class="neg">-0.16</span> / <span class="neg">-1.00</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">汉得信息</span><br><span class="stock-code">300170.SZ</span></td><td class="price">13.28</td><td class="down">-0.82%</td><td>平量下跌</td><td><span class="neg">-0.27</span> / <span class="neg">-0.46</span> / <span class="neg">-0.44</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+                <tr><td><span class="stock-name">科大讯飞</span><br><span class="stock-code">002230.SZ</span></td><td class="price">35.14</td><td class="down">-1.60%</td><td>放量下跌</td><td><span class="neg">-0.97</span> / <span class="neg">-3.06</span> / <span class="neg">-3.64</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-sm">解读：① 23 只里只有宁德、紫金两只“资金 + 价格”同向的买入信号，且宁德是唯一“四窗口全正 + 放量上涨 + PE 10.89”的标的；② 15 日红线 11 只（净流出 &gt;1 亿），其中 2 只 &gt;10 亿（新易、亨通），按铁律一律不推荐；③ 长鑫当日 +24.80 亿、5 日 +37.58 亿看似全池最强，但它是 12/14 科创50 纳入的被动资金（中信测算 229.68 亿），且当日<strong>放量下跌 -4.74%</strong>——“资金流入 + 股价下跌”是“被动承接”不是“主动做多”，只能观察、不能追；④ 中际当日 +11.65 亿、收 +0.77%，但 5 日 -6.44、10 日 -93.43、15 日 -8.51——单日回流改变不了中期派发，反弹是减仓窗口；⑤ 青啤“放量上涨 + 资金 -0.89 + 15 日 -1.65”是典型“价涨钱走”，RSI 88.7 超买，不追。</div>
+</div>
+
+<div class="section">
+    <h2>⭐ 推荐一览表（按推荐价值 + 近15日资金态度 + 技术面 + 今日事件权重排列，23只）</h2>
+    <div class="note">PE 取 Tushare daily_basic 的 <strong>pe_ttm</strong>（12/11）。红线：15 日真主力净流出 &gt;1 亿不推荐；&gt;10 亿置顶警示；PE &gt;50 不推荐。止损位均为“收盘价跌破即离场”的结构位，不是盘中止损的精确价；减仓/回避标的的“止损”栏为“—”，操作看“反弹减”区间。</div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>股票</th><th>昨收</th><th>涨跌</th><th>PE(TTM)</th><th>量价</th><th>资金 日 / 5日</th><th>信号</th><th>星</th><th>布林区间</th><th>风险提示</th><th>操作建议</th><th>止损</th></tr></thead>
+            <tbody>
+                <tr class="row-hl"><td><span class="stock-name">宁德时代</span><br><span class="stock-code">300750</span></td><td class="price">206.34</td><td class="up">+2.09%</td><td>10.89</td><td>放量上涨</td><td><span class="pos">+8.71</span> / <span class="pos">+13.88</span></td><td><span class="signal buy">买入</span></td><td class="warn">★★★</td><td class="range">190.32-244.58</td><td class="small">低于 MA20 217.45 / MA60 252.94，中期仍下降；5 日流入可能含指数调样；电池价格竞争</td><td class="small">回踩 201-203 或 10:30 站稳 207.5；高开 &gt;3% 不追</td><td>195.50</td></tr>
+                <tr class="row-hl"><td><span class="stock-name">紫金矿业</span><br><span class="stock-code">601899</span></td><td class="price">24.76</td><td class="down">-1.59%</td><td>9.22</td><td>平量下跌</td><td><span class="neg">-0.16</span> / <span class="pos">+8.24</span></td><td><span class="signal buy">买入</span></td><td class="warn">★★★</td><td class="range">22.98-25.99</td><td class="small">金价高位；周期股低 PE 可能是盈利顶点；MA60 27.76 在上方</td><td class="small">回踩 24.30-24.55 或 10:30 站稳 25.00；高开 &gt;2% 不追</td><td>23.85</td></tr>
+                <tr><td><span class="stock-name">澜起科技</span><br><span class="stock-code">688008</span></td><td class="price">143.69</td><td class="down">-2.52%</td><td>45.67</td><td>平量下跌</td><td><span class="neg">-0.68</span> / <span class="pos">+0.60</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td><td class="range">122.49-159.31</td><td class="small">PE 45.7 接近高危；5 日仅 +0.60；低于 MA60 167.12</td><td class="small">回踩 139-141 缩量再看；高开 &gt;3% 不追</td><td>136.00</td></tr>
+                <tr><td><span class="stock-name">环旭电子</span><br><span class="stock-code">601231</span></td><td class="price">17.16</td><td class="down">-1.66%</td><td>19.27</td><td>缩量下跌</td><td><span class="pos">+0.01</span> / <span class="pos">+0.61</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td><td class="range">15.82-18.44</td><td class="small">EMS 毛利薄；无进攻资金；低于 MA60 20.40</td><td class="small">回踩 16.90-17.05 缩量再看；不追</td><td>16.60</td></tr>
+                <tr><td><span class="stock-name">紫光国微</span><br><span class="stock-code">002049</span></td><td class="price">52.86</td><td class="down">-2.42%</td><td>36.55</td><td>平量下跌</td><td><span class="neg">-2.13</span> / <span class="neg">-0.96</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td><td class="range">45.72-55.46</td><td class="small">5 日转负 -0.96；低于 MA60 53.39；军工电子走弱</td><td class="small">回踩 51.5-52.0 缩量再看；站上 53.4 才转强</td><td>50.10</td></tr>
+                <tr><td><span class="stock-name">长鑫科技</span><br><span class="stock-code">688825</span></td><td class="price">39.77</td><td class="down">-4.74%</td><td>19.40</td><td>放量下跌</td><td><span class="pos">+24.80</span> / <span class="pos">+37.58</span></td><td><span class="signal obs">观察</span></td><td class="warn">★★</td><td class="range">33.22-42.55</td><td class="small">指数纳入生效日防兑现；放量下跌；15 日转正靠单日被动资金</td><td class="small">只在 38.5-39.0 缩量企稳；不追高开；不重仓</td><td>37.50</td></tr>
+                <tr><td><span class="stock-name">华友钴业</span><br><span class="stock-code">603799</span></td><td class="price">33.52</td><td class="down">-1.38%</td><td>10.23</td><td>缩量下跌</td><td><span class="neg">-0.69</span> / <span class="pos">+0.32</span></td><td><span class="signal hold">观望</span></td><td class="warn">★★</td><td class="range">28.48-35.29</td><td class="small">POS 82.9 高位；10 日 -2.48；钴价靠政策脉冲</td><td class="small">32.3-32.7 缩量再看；只轻仓</td><td>31.00</td></tr>
+                <tr><td><span class="stock-name">中钨高新</span><br><span class="stock-code">000657</span></td><td class="price">36.07</td><td class="down">-2.88%</td><td>24.53</td><td>缩量下跌</td><td><span class="neg">-1.30</span> / <span class="neg">-0.64</span></td><td><span class="signal hold">观望</span></td><td class="warn">★</td><td class="range">31.72-40.36</td><td class="small">5 日 -0.64；低于 MA5/10；MA60 43.58</td><td class="small">35.2 以下不接；反弹 38.0-38.5 减</td><td>34.80</td></tr>
+                <tr><td><span class="stock-name">华测导航</span><br><span class="stock-code">300627</span></td><td class="price">19.35</td><td class="down">-2.47%</td><td>27.38</td><td>放量下跌</td><td><span class="neg">-0.15</span> / <span class="neg">-0.38</span></td><td><span class="signal hold">观望</span></td><td class="warn">★</td><td class="range">18.95-20.66</td><td class="small">放量下跌；低于 MA20 19.81；资金无方向</td><td class="small">19.0-19.2 缩量止跌再看；不接飞刀</td><td>18.80</td></tr>
+                <tr><td><span class="stock-name">青岛啤酒</span><br><span class="stock-code">600600</span></td><td class="price">59.39</td><td class="up">+0.71%</td><td>18.55</td><td>放量上涨</td><td><span class="neg">-0.89</span> / <span class="neg">-2.06</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td><td class="range">51.71-59.87</td><td class="small">RSI 88.7 / POS 95.2 超买；15 日 -1.65 红线；价涨钱走</td><td class="small">不追；持有者反弹 60-61 减</td><td>—</td></tr>
+                <tr><td><span class="stock-name">中际旭创</span><br><span class="stock-code">300308</span></td><td class="price">416.75</td><td class="up">+0.77%</td><td>18.86</td><td>放量上涨</td><td><span class="pos">+11.65</span> / <span class="neg">-6.44</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td><td class="range">349.95-519.71</td><td class="small">15 日 -8.51 红线；10 日 -93.43；反弹是减仓窗口</td><td class="small">反弹 430-445 减；不新开仓</td><td>—</td></tr>
+                <tr><td><span class="stock-name">新易盛</span><br><span class="stock-code">300502</span></td><td class="price">180.00</td><td class="down">-1.92%</td><td>17.22</td><td>平量下跌</td><td><span class="pos">+2.95</span> / <span class="neg">-19.87</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td><td class="range">142.48-235.15</td><td class="small">15 日 -41.33 &gt;10 亿；10 日 -101.46；5 日 -19.87</td><td class="small">反弹 190-200 减；任何反弹都是减仓</td><td>—</td></tr>
+                <tr><td><span class="stock-name">亨通光电</span><br><span class="stock-code">600487</span></td><td class="price">38.60</td><td class="down">-1.91%</td><td>14.72</td><td>缩量下跌</td><td><span class="neg">-1.51</span> / <span class="neg">-4.69</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td><td class="range">33.91-43.33</td><td class="small">15 日 -20.55 &gt;10 亿；10 日 -21.25；5 日 -4.69</td><td class="small">反弹 40.5-41.5 减；不补仓</td><td>—</td></tr>
+                <tr><td><span class="stock-name">佰维存储</span><br><span class="stock-code">688525</span></td><td class="price">144.80</td><td class="down">-3.29%</td><td>7.18</td><td>放量下跌</td><td><span class="pos">+3.86</span> / <span class="pos">+4.64</span></td><td><span class="signal sell">减仓</span></td><td class="warn">★</td><td class="range">109.94-156.04</td><td class="small">15 日 -1.28 红线；PE 7.18 周期顶点陷阱；沪深300 被动买盘</td><td class="small">反弹 150-155 减；不追纳入利好</td><td>—</td></tr>
+                <tr><td><span class="stock-name">立讯精密</span><br><span class="stock-code">002475</span></td><td class="price">44.75</td><td class="down">-1.99%</td><td>19.11</td><td>放量下跌</td><td><span class="neg">-3.59</span> / <span class="neg">-9.42</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">44.23-51.16</td><td class="small">5 日 -9.42；10 日 -10.68；跌破所有均线；15 日 -0.97 压线</td><td class="small">不接；反弹 46.5-47.5 减</td><td>—</td></tr>
+                <tr><td><span class="stock-name">大华股份</span><br><span class="stock-code">002236</span></td><td class="price">14.76</td><td class="down">-1.20%</td><td>14.96</td><td>缩量下跌</td><td><span class="neg">-0.17</span> / <span class="neg">-1.12</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">13.60-15.32</td><td class="small">15 日 -1.81 红线；POS 70.2；资金持续流出</td><td class="small">不追；反弹 15.2-15.4 减</td><td>—</td></tr>
+                <tr><td><span class="stock-name">普冉股份</span><br><span class="stock-code">688766</span></td><td class="price">194.54</td><td class="down">-4.35%</td><td>17.12</td><td>平量下跌</td><td><span class="neg">-0.81</span> / <span class="neg">-3.92</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">170.74-228.99</td><td class="small">15 日 -2.97；5 日 -3.92；存储链回调</td><td class="small">反弹 210-215 减；不抄底</td><td>—</td></tr>
+                <tr><td><span class="stock-name">扬杰科技</span><br><span class="stock-code">300373</span></td><td class="price">64.50</td><td class="down">-2.06%</td><td>23.08</td><td>平量下跌</td><td><span class="neg">-0.44</span> / <span class="neg">-0.84</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">60.68-71.97</td><td class="small">15 日 -2.33；功率半导体去库存</td><td class="small">反弹 68-70 减；不新开仓</td><td>—</td></tr>
+                <tr><td><span class="stock-name">科华数据</span><br><span class="stock-code">002335</span></td><td class="price">24.07</td><td class="down">-0.95%</td><td>32.69</td><td>平量下跌</td><td><span class="neg">-0.81</span> / <span class="neg">-1.10</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">21.14-25.67</td><td class="small">15 日 -1.44；AIDC 提案扰动；PE 32.7</td><td class="small">反弹 25.0-25.5 减；不追</td><td>—</td></tr>
+                <tr><td><span class="stock-name">复旦微电</span><br><span class="stock-code">688385</span></td><td class="price">49.43</td><td class="down">-3.61%</td><td>42.30</td><td>缩量下跌</td><td><span class="neg">-0.23</span> / <span class="pos">+0.39</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">40.09-53.57</td><td class="small">15 日 -1.02 红线；PE 42.3；FPGA 估值高</td><td class="small">反弹 51-52 减；不追高开</td><td>—</td></tr>
+                <tr><td><span class="stock-name">四方达</span><br><span class="stock-code">300179</span></td><td class="price">23.69</td><td class="down">-1.99%</td><td>94.12</td><td>平量下跌</td><td><span class="neg">-0.07</span> / <span class="neg">-0.16</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">20.08-26.27</td><td class="small">PE 94.1 高危；15 日 -1.00 压线</td><td class="small">不碰；反弹 25 减</td><td>—</td></tr>
+                <tr><td><span class="stock-name">汉得信息</span><br><span class="stock-code">300170</span></td><td class="price">13.28</td><td class="down">-0.82%</td><td>68.79</td><td>平量下跌</td><td><span class="neg">-0.27</span> / <span class="neg">-0.46</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">11.53-14.37</td><td class="small">PE 68.8 高危；资金无进攻</td><td class="small">不碰；反弹 14 减</td><td>—</td></tr>
+                <tr><td><span class="stock-name">科大讯飞</span><br><span class="stock-code">002230</span></td><td class="price">35.14</td><td class="down">-1.60%</td><td>90.96</td><td>放量下跌</td><td><span class="neg">-0.97</span> / <span class="neg">-3.06</span></td><td><span class="signal sell">回避</span></td><td class="warn">★</td><td class="range">34.31-37.42</td><td class="small">PE 91.0 高危 + 15 日 -3.64；放量下跌</td><td class="small">不碰；反弹 37.5 减</td><td>—</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-sm">为什么只有 2 只“买入”：全池 23 只中，15 日净流出 &gt;1 亿的 11 只、PE &gt;50 的 3 只（四方达 94.1、讯飞 91.0、汉得 68.8）、5 日净流出 &gt;2 亿的 7 只（新易 -19.87、立讯 -9.42、中际 -6.44、亨通 -4.69、普冉 -3.92、讯飞 -3.06、青啤 -2.06），再加上“指数调样被动资金污染了长鑫/佰维的读数”，三重过滤后还能同时满足“长窗资金为正 + 估值可控 + 位置不极端 + 非被动资金”的，只剩宁德和紫金。澜起、环旭、紫光、长鑫只能算“观察”，不是“买入”。这不是“保守”，是“11 只红线 + 5 日剔除调样后 -31.08 亿 + 海外央行周”环境下的必然结果。</div>
+</div>
+
+<div class="section">
+    <h2>📌 上周五（12/11）热点名单复盘（12/11 热点报告 vs 12/11 实际走势）</h2>
+    <div class="market-overview">
+        <p><strong>复盘目的不是“证明对错”，是校正条件单的参数。</strong>12/11 热点报告的核心判断是“全球 risk-off + 美联储加息 → A 股低开低走，只做防御，不抄底；5 只全部等回调/等企稳”。实际 12/11 是“指数放量下跌、个股 2900+ 上涨、尾盘深 V”，5 只名单中 <strong>4 只触发、1 只未触发，4 只全部盈利</strong>，再次验证“回调分批 + 不追高 + 设止损”在深 V 日里的价值。</p>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>标的</th><th>12/11 热点信号</th><th>报告触发条件</th><th>12/11 实际</th><th>是否触发</th><th>结果 / 教训</th></tr></thead>
+            <tbody>
+                <tr><td><span class="stock-name">宁德时代</span></td><td>回调分批</td><td>回调 198.5-200.5，止损 195.5</td><td>O198.80 H207.48 L197.80 C206.34（+2.09%）</td><td>触发（低点 197.80）</td><td>按 200.0 承接，收盘 206.34，<strong>浮盈 +3.2%</strong>；止损未触及。教训：<strong>“放量上涨 + 四窗口全正”的标的，深 V 就是机会</strong>——这是今天把它列为首选的条件买入的原因。</td></tr>
+                <tr><td><span class="stock-name">紫金矿业</span></td><td>等企稳</td><td>回调 23.8-24.2 缩量止跌，止损 23.2</td><td>O24.39 H24.76 L24.12 C24.76（-1.59%）</td><td>触发（低点 24.12）</td><td>按 24.1 承接，收盘 24.76，<strong>浮盈 +2.7%</strong>；止损未触及。教训：<strong>“5 日 +8.24 的长窗资金 + 金价隔夜 +1.29%”</strong>，回踩就是加仓机会——今天继续沿用 24.30-24.55。</td></tr>
+                <tr><td><span class="stock-name">紫光国微</span></td><td>只做回调</td><td>回调 51.5-52.2，止损 50.5</td><td>O52.80 H53.72 L51.70 C52.86（-2.42%）</td><td>触发（低点 51.70）</td><td>按 51.9 承接，收盘 52.86，<strong>浮盈 +1.8%</strong>；止损未触及。教训：<strong>15 日 +2.68 但 5 日 -0.96</strong>，只能“轻仓短做”，不能当趋势票——今天降级为“观察”。</td></tr>
+                <tr><td><span class="stock-name">青岛啤酒</span></td><td>回调分批</td><td>回调 58.0-58.6，止损 57.0</td><td>O58.96 H59.75 L58.38 C59.39（+0.71%）</td><td>触发（低点 58.38）</td><td>按 58.5 承接，收盘 59.39，<strong>浮盈 +1.5%</strong>；止损未触及。教训：<strong>“放量上涨 + 资金 -0.89 + 15 日 -1.65”是价涨钱走</strong>，赚的是情绪钱，今天 RSI 88.7 必须减仓、不能加仓。</td></tr>
+                <tr><td><span class="stock-name">复旦微电</span></td><td>只做深回调</td><td>回调 47.5-48.2，止损 46.8</td><td>O49.80 H50.18 L48.72 C49.43（-3.61%）</td><td>未触发（低点 48.72）</td><td>错过约 +2.5% 的日内反弹，但<strong>没有亏损</strong>。教训：<strong>15 日 -1.02 已触红线</strong>，没触发就不追——今天它仍在红线名单，继续回避。</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-sm"><strong>复盘结论：</strong>4 个正式条件单全部触发、全部盈利，按承接价计算平均收益约 <strong>+2.3%</strong>（+3.2 +2.7 +1.8 +1.5 = +9.2 / 4）；1 个未触发（复旦），按区间上沿 48.2 计算最大机会成本约 2.5%。三条纪律继续有效：① <strong>资金结构 &gt; 超跌幅度</strong>——宁德（四窗口全正）、紫金（5 日 +8.24）回踩后都涨，复旦（15 日 -1.02）没触发反而避免了红线风险；② <strong>条件单没触发就不追</strong>——复旦的错过很小；③ <strong>“价涨钱走”只能短做</strong>——青啤赚了 1.5%，但今天 RSI 88.7 必须减。今天沿用同一框架：宁德回踩 201-203、紫金回踩 24.30-24.55、澜起回踩 139-141，不满足就不买。</div>
+</div>
+
+<div class="section">
+    <h2>💰 主力资金流向总览（12/14 盘前 · Tushare moneyflow 真主力，截至前一交易日 12/11 收盘）</h2>
+    <div class="note"><strong>口径：</strong>Tushare moneyflow 真主力 = 超大单 + 大单，单位亿元；数据日期 <strong>2026-12-11</strong>（latest_date = 20261211）。盘前取数 = 前一交易日数据，不是 12/14 当日数据。北向资金实时数据不可得（东方财富接口返回值恒为 0.00，不能读作“零净买入”）；本报告不以 0 顶替，也不与 Tushare 真主力混用。<strong>降级说明：</strong>Tushare 取数成功（errors = []），未启用问财（9222）与量价推断兜底。<strong>特别提醒：</strong>12/14 是上证50/沪深300/科创50 等 72 只指数调样生效日，长鑫科技、佰维存储的“真主力流入”含大量被动资金，不能当主动做多读。</div>
+    <div class="summary">
+        <div class="summary-item">当日全池：<span class="pos">+37.11 亿</span></div>
+        <div class="summary-item">近 5 日：<span class="pos">+11.14 亿</span></div>
+        <div class="summary-item">近 10 日：<span class="neg">-194.38 亿</span></div>
+        <div class="summary-item">近 15 日：<span class="neg">-27.11 亿</span></div>
+        <div class="summary-item">6-10 日窗口：<span class="neg">约 -205.52 亿</span></div>
+        <div class="summary-item">11-15 日窗口：<span class="pos">约 +167.27 亿</span></div>
+        <div class="summary-item">剔除长鑫+佰维当日：<span class="pos">+8.45 亿</span></div>
+        <div class="summary-item">剔除长鑫+佰维 5 日：<span class="neg">-31.08 亿</span></div>
+        <div class="summary-item">剔除长鑫+佰维 15 日：<span class="neg">-57.60 亿</span></div>
+        <div class="summary-item">北向资金：<span class="neutral">实时数据不可得</span></div>
+    </div>
+    <div class="market-overview" style="margin-top:10px;">
+        <p><strong>资金结构解读：</strong>① 当日 <strong>+37.11 亿</strong>，是 12 月以来全池单日最大净流入，但<strong>不能直接读成“资金回来了”</strong>——长鑫 +24.80、佰维 +3.86 合计 +28.66 亿，背后是 12/14 指数调样：长鑫纳入科创50/科创芯片/科创创业50，中信证券测算被动买盘 <strong>229.68 亿</strong>（全市场第一）；佰维纳入沪深300。剔除这两只，全池当日仅 <strong>+8.45 亿</strong>，这才是主动资金的大致读数。② 5 日 <strong>+11.14 亿</strong> 看似“转正”，但拆开看：12/10 的 5 日是 -90.54 亿，12/11 变成 +11.14 亿，变化 +101.68 亿 = 当日 +37.11 亿 + <strong>5 个交易日前一笔约 -64.57 亿的旧流出滚出窗口</strong>；剔除长鑫+佰维后 5 日仍是 <strong>-31.08 亿</strong>——<strong>“5 日转正”是滚窗 + 被动资金的双重假象，不是主动资金连续回流。</strong>③ 10 日 <strong>-194.38 亿</strong> 比 12/10 的 -95.85 亿大幅恶化，也不是“当天流出 98 亿”，而是<strong>一笔约 +135.64 亿的旧流入滚出 10 日窗口</strong>——滚窗效应把 11 月底的大额流入移出统计，造成“越算越差”的视觉冲击。④ 15 日 <strong>-27.11 亿</strong> 比 12/10 的 -84.82 亿收窄 57.71 亿 = 当日 +37.11 亿 + 旧流出滚出约 +20.60 亿；剔除长鑫+佰维后 15 日 <strong>-57.60 亿</strong>，仍是净流出。⑤ 6-10 日窗口约 <strong>-205.52 亿</strong>、11-15 日窗口约 <strong>+167.27 亿</strong>——<strong>“先大额流入、后集中派发”的形态没有变</strong>，最近 5 日只是“派发速度放缓 + 被动资金托了一下”，不是“新一轮流入”。⑥ 当日个股：流入前三 长鑫 +24.80、中际 +11.65、宁德 +8.71（佰维 +3.86、新易 +2.95 紧随）；流出前三 立讯 -3.59、紫光 -2.13、亨通 -1.51（中钨 -1.30、讯飞 -0.97 紧随）。⑦ 15 日红线 11 只合计 <strong>-86.53 亿</strong>；12 只非红线股合计 <strong>+59.42 亿</strong>，但其中长鑫 +31.77、澜起 +11.71 两只就占 +43.48 亿——<strong>非红线不等于资金进攻，只是“没走”或“被动买”</strong>。</p>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>股票</th><th>当日（亿）</th><th>5 日（亿）</th><th>10 日（亿）</th><th>15 日（亿）</th><th>资金态度</th><th>解读</th></tr></thead>
+            <tbody>
+                <tr><td><span class="stock-name">长鑫科技</span></td><td class="pos">+24.80</td><td class="pos">+37.58</td><td class="pos">+39.82</td><td class="pos">+31.77</td><td><strong>🟢 积极流入（被动为主）</strong></td><td class="small">15 日全池第一，但主要是科创50 纳入的被动买盘；当日放量跌 -4.74%，防“生效日兑现”</td></tr>
+                <tr><td><span class="stock-name">澜起科技</span></td><td class="neg">-0.68</td><td class="pos">+0.60</td><td class="pos">+5.05</td><td class="pos">+11.71</td><td><strong>⚪ 基本平衡（长窗正）</strong></td><td class="small">15 日全池第二；5 日刚转正 +0.60，力度弱；PE 45.7</td></tr>
+                <tr><td><span class="stock-name">宁德时代</span></td><td class="pos">+8.71</td><td class="pos">+13.88</td><td class="pos">+2.92</td><td class="pos">+7.17</td><td><strong>🟢 积极流入</strong></td><td class="small">四窗口全正；当日 +8.71 全池第三；放量上涨 +2.09%</td></tr>
+                <tr><td><span class="stock-name">华友钴业</span></td><td class="neg">-0.69</td><td class="pos">+0.32</td><td class="neg">-2.48</td><td class="pos">+5.03</td><td><strong>⚪ 基本平衡</strong></td><td class="small">长窗正、短窗平；POS 82.9 偏高，只轻仓观察</td></tr>
+                <tr><td><span class="stock-name">紫金矿业</span></td><td class="neg">-0.16</td><td class="pos">+8.24</td><td class="pos">+0.51</td><td class="pos">+3.29</td><td><strong>🟢 积极流入</strong></td><td class="small">5 日 +8.24 全池第二（剔除长鑫后第一）；金价隔夜 +1.29%</td></tr>
+                <tr><td><span class="stock-name">紫光国微</span></td><td class="neg">-2.13</td><td class="neg">-0.96</td><td class="pos">+2.66</td><td class="pos">+2.68</td><td><strong>⚪ 基本平衡</strong></td><td class="small">长窗仍正，5 日转负；当日 -2.13 是 12/11 池内流出第二</td></tr>
+                <tr><td><span class="stock-name">中钨高新</span></td><td class="neg">-1.30</td><td class="neg">-0.64</td><td class="neg">-2.21</td><td class="pos">+0.74</td><td><strong>⚪ 基本平衡</strong></td><td class="small">15 日刚过红线（+0.74）；5 日仍负，观望</td></tr>
+                <tr><td><span class="stock-name">环旭电子</span></td><td class="pos">+0.01</td><td class="pos">+0.61</td><td class="pos">+0.06</td><td class="pos">+0.22</td><td><strong>⚪ 基本平衡</strong></td><td class="small">四窗口在 ±0.7 亿内；无方向，低估值防御</td></tr>
+                <tr><td><span class="stock-name">汉得信息</span></td><td class="neg">-0.27</td><td class="neg">-0.46</td><td class="neg">-0.86</td><td class="neg">-0.44</td><td><strong>⚪ 基本平衡</strong></td><td class="small">四窗口小幅流出；PE 68.8 高危</td></tr>
+                <tr><td><span class="stock-name">华测导航</span></td><td class="neg">-0.15</td><td class="neg">-0.38</td><td class="neg">-0.48</td><td class="neg">-0.78</td><td><strong>⚪ 基本平衡</strong></td><td class="small">四窗口小幅流出；放量下跌，无方向</td></tr>
+                <tr><td><span class="stock-name">立讯精密</span></td><td class="neg">-3.59</td><td class="neg">-9.42</td><td class="neg">-10.68</td><td class="neg">-0.97</td><td><strong>🔴 持续流出（5日）</strong></td><td class="small">5 日 -9.42、10 日 -10.68；15 日 -0.97 压线；放量下跌</td></tr>
+                <tr><td><span class="stock-name">四方达</span></td><td class="neg">-0.07</td><td class="neg">-0.16</td><td class="neg">-0.59</td><td class="neg">-1.00</td><td><strong>⚪ 基本平衡（压线）</strong></td><td class="small">15 日 -1.00 正好压线；PE 94.1，估值与资金双杀</td></tr>
+                <tr><td><span class="stock-name">复旦微电</span></td><td class="neg">-0.23</td><td class="pos">+0.39</td><td class="neg">-0.17</td><td class="neg">-1.02</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -1.02 触红线；PE 42.3；缩量下跌 -3.61%</td></tr>
+                <tr><td><span class="stock-name">佰维存储</span></td><td class="pos">+3.86</td><td class="pos">+4.64</td><td class="neg">-0.78</td><td class="neg">-1.28</td><td><strong>🚨 红线流出（被动买盘）</strong></td><td class="small">沪深300 纳入被动买盘 +3.86；15 日仍 -1.28；PE 7.18 防周期顶点</td></tr>
+                <tr><td><span class="stock-name">科华数据</span></td><td class="neg">-0.81</td><td class="neg">-1.10</td><td class="neg">-1.11</td><td class="neg">-1.44</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -1.44；AIDC 暂停提案扰动；PE 32.7</td></tr>
+                <tr><td><span class="stock-name">青岛啤酒</span></td><td class="neg">-0.89</td><td class="neg">-2.06</td><td class="neg">-1.84</td><td class="neg">-1.65</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -1.65；放量上涨但资金 -0.89；RSI 88.7 超买</td></tr>
+                <tr><td><span class="stock-name">大华股份</span></td><td class="neg">-0.17</td><td class="neg">-1.12</td><td class="neg">-1.25</td><td class="neg">-1.81</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -1.81；POS 70.2；资金持续流出</td></tr>
+                <tr><td><span class="stock-name">扬杰科技</span></td><td class="neg">-0.44</td><td class="neg">-0.84</td><td class="neg">-2.14</td><td class="neg">-2.33</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -2.33；功率半导体去库存</td></tr>
+                <tr><td><span class="stock-name">普冉股份</span></td><td class="neg">-0.81</td><td class="neg">-3.92</td><td class="neg">-1.60</td><td class="neg">-2.97</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -2.97；5 日 -3.92；存储链回调最重</td></tr>
+                <tr><td><span class="stock-name">科大讯飞</span></td><td class="neg">-0.97</td><td class="neg">-3.06</td><td class="neg">-3.07</td><td class="neg">-3.64</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -3.64 + PE 91.0；AI 应用端资金持续撤退</td></tr>
+                <tr><td><span class="stock-name">中际旭创</span></td><td class="pos">+11.65</td><td class="neg">-6.44</td><td class="neg">-93.43</td><td class="neg">-8.51</td><td><strong>🚨 红线流出</strong></td><td class="small">15 日 -8.51；10 日 -93.43；单日 +11.65 是回补，不是回流</td></tr>
+                <tr><td><span class="stock-name">亨通光电</span></td><td class="neg">-1.51</td><td class="neg">-4.69</td><td class="neg">-21.25</td><td class="neg">-20.55</td><td><strong>🚨 红线流出（&gt;10 亿）</strong></td><td class="small">15 日 -20.55 全池第二差；5 日 -4.69；光通信/海缆逻辑没坏但钱在走</td></tr>
+                <tr><td><span class="stock-name">新易盛</span></td><td class="pos">+2.95</td><td class="neg">-19.87</td><td class="neg">-101.46</td><td class="neg">-41.33</td><td><strong>🚨 红线流出（&gt;10 亿）</strong></td><td class="small">15 日 -41.33 全池最差；10 日 -101.46；当日 +2.95 改变不了中期派发</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="alert-box red">
+        <strong>为什么“当日 +37.11 亿”不是抄底信号：</strong>① <strong>长鑫 +24.80 + 佰维 +3.86 = +28.66 亿是 12/14 指数调样的被动资金</strong>（长鑫纳入科创50，中信测算被动买盘 229.68 亿；佰维纳入沪深300），不是主动看多；剔除后当日仅 +8.45 亿、5 日 -31.08 亿、15 日 -57.60 亿。② 5 日“转正”是<strong>滚窗假象</strong>：12/10 的 5 日 -90.54 亿，12/11 的 5 日 +11.14 亿，变化 +101.68 亿 = 当日 +37.11 亿 + 旧流出滚出约 64.57 亿；没有这 64.57 亿的“旧账滚出”，5 日仍是负的。③ 10 日 -194.38 亿比 12/10 的 -95.85 亿恶化，也是<strong>旧流入滚出</strong>（约 +135.64 亿），不是当天流出 98 亿——不要把滚窗当趋势。④ 当日流入的长鑫 +24.80、中际 +11.65、宁德 +8.71 三只合计 +45.16 亿，但同日立讯 -3.59、紫光 -2.13、亨通 -1.51、中钨 -1.30、讯飞 -0.97 合计 -9.50 亿——<strong>流入是“点”，流出是“面”</strong>。⑤ 12/11 是放量下跌（1.72 万亿，+460 亿），不是缩量止跌；<strong>放量下跌 + 被动资金托底 ≠ 主动资金回流</strong>。真正的修复要看到：剔除调样股后连续 2-3 日全池净流入、5 日收敛到 -10 亿以内、成交额回到 1.8 万亿以上且科创50 站回 1370——三者至少满足两个，才谈“反转”。
+    </div>
+</div>
+
+
+<div class="section">
+    <h2>🔴 重大风险警示</h2>
+    <div class="alert-box red">
+        <strong>🚨 最高级别（15 日真主力净流出 &gt;10 亿，共 2 只，合计 -61.88 亿）——按铁律绝对不推荐：</strong><br>
+        ① <strong>新易盛 -41.33 亿</strong>（当日 +2.95、5 日 -19.87、10 日 -101.46）：全池最差。12/11 收跌 1.92%，盘中最低 169.49（-7.65%），尾盘拉回但 5 日仍 -19.87；<strong>当日 +2.95 亿只是超跌回补，15 日从 12/10 的 -35.88 恶化到 -41.33，说明旧流入滚出后真实派发更重</strong>。任何反弹到 190-200 都是减仓窗口。<br>
+        ② <strong>亨通光电 -20.55 亿</strong>（当日 -1.51、5 日 -4.69、10 日 -21.25）：全池第二差。光通信/海缆逻辑没坏，但资金连续 10 日净流出；12/11 缩量跌 1.91%，没有承接。反弹 40.5-41.5 减仓，不补仓。<br>
+        <strong>操作含义：以上 2 只的任何反弹都是减仓窗口，不是买点。</strong>12/11 费半 +4.24%、美光 +6.62% 会让 CPO/光模块今天高开，但高开是“给你减仓的”，不是“给你追的”——中际 12/11 单日 +11.65 亿、10 日仍 -93.43 亿，就是“单日回补、中期派发”的活例子。
+    </div>
+    <div class="alert-box">
+        <strong>🚨 15 日红线（&gt;1 亿）11 只，合计约 -86.53 亿：</strong>新易 -41.33、亨通 -20.55、中际 -8.51、科大讯飞 -3.64、普冉 -2.97、扬杰 -2.33、大华 -1.81、青啤 -1.65、科华 -1.44、佰维 -1.28、复旦 -1.02。另有<strong>四方达 -1.00 正好压线</strong>（PE 94.1，同样不碰）。<br>
+        这 11 只 12/11 的表现：<strong>仅中际 +0.77%、青啤 +0.71% 两只上涨，其余 9 只全部下跌</strong>（佰维 -3.29%、复旦 -3.61%、普冉 -4.35%、扬杰 -2.06%、亨通 -1.91%、新易 -1.92%、科大讯飞 -1.60%、大华 -1.20%、科华 -0.95%）。更关键的是：<strong>红线股中当日资金净流入的只有中际 +11.65、新易 +2.95、佰维 +3.86 三只，其余 8 只全部净流出（青啤 -0.89 同样在流出）</strong>；而中际 15 日仍 -8.51、新易 15 日 -41.33、佰维 15 日 -1.28——<strong>“单日流入 + 长窗流出”是拉高兑现/被动配置，不是趋势反转</strong>。12 只非红线股（长鑫 +31.77、澜起 +11.71、宁德 +7.17、华友 +5.03、紫金 +3.29、紫光 +2.68、中钨 +0.74、环旭 +0.22、汉得 -0.44、华测 -0.78、立讯 -0.97、四方达 -1.00）合计 +59.42 亿，但其中长鑫 +31.77、澜起 +11.71 两只就占 +43.48 亿——<strong>非红线 ≠ 可买</strong>。
+    </div>
+    <div class="alert-box red">
+        <strong>⚠️ 指数调样“被动资金”扭曲：今天最容易误读的数据。</strong>12/14 是 72 只主要指数调样生效日（上证50/沪深300/科创50/深证成指/创业板指等），中信证券测算被动买卖合计 <strong>5688.80 亿元</strong>，净买入前十合计 676.57 亿元，集中在科创板/半导体：<strong>长鑫科技 229.68 亿（全市场第一）、西安奕材 134.18 亿、摩尔线程 94.83 亿、屹唐股份 68.43 亿</strong>。长鑫同时纳入科创50、科创芯片、科创创业50，科创50 跟踪基金规模超 1700 亿元；佰维纳入沪深300。<strong>这解释了 12/11 全池 +37.11 亿里的 +28.66 亿，也解释了长鑫“放量跌 4.74% 但资金 +24.80 亿”的背离——被动基金在收盘前建仓，主动资金在借流动性出货。</strong>历史经验（中信/开源）：指数纳入的超额收益多<strong>提前反应</strong>，生效日附近反而容易“利好兑现”。<strong>操作含义：今天不要因为“长鑫资金全池第一”去追高；它的 15 日 +31.77 是“单日被动 + 旧流出滚出”的合成结果，不是主动资金持续买入。</strong>
+    </div>
+    <div class="alert-box">
+        <strong>⚠️ 位置风险：超买的不追、放量杀跌的不接。</strong>青啤 RSI 88.7、POS 95.2、收盘 59.39 已贴布林上轨 59.87——超买 + 15 日 -1.65 红线 + 当日资金 -0.89，典型“价涨钱走”；华友 POS 82.9、10 日 -2.48——高位 + 中窗流出；佰维 POS 77.6、15 日 -1.28——高位 + 红线；长鑫 POS 73.9、当日放量跌 4.74%——高位 + 放量杀；立讯 POS 17.0 看似低，但 5 日 -9.42、10 日 -10.68、跌破所有均线——低位不等于便宜，是“弃盘象限”；宁德 POS 19.0、RSI 34.5 是低位，但它是全池唯一“四窗口全正 + 放量上涨”的低位股，低位的性质不同。<strong>在 11 只红线、剔除调样后 5 日 -31.08 亿、海外央行周的环境里，位置高不是卖出理由，但绝不是追高理由；位置低也不是买入理由，必须资金转正。</strong>
+    </div>
+    <div class="alert-box">
+        <strong>⚠️ 本周事件密集：海外央行周 + 甲骨文财报 + 中国数据 + G20。</strong>① 本周英国、欧洲、日本央行预计都将加息——全球流动性边际收紧，压制高估值成长股（澜起 PE 45.7、复旦 PE 42.3、紫光 PE 36.6）。② <strong>甲骨文今日美股盘后财报</strong>——它是 AI 资本开支叙事的关键验证点；若指引不及预期，今天 A 股 AI 硬件的反弹可能一日游。③ 12/15 中国 11 月社零、工业增加值、固投数据——内需消费是 12/11 的领涨方向，数据若弱，消费接力会断。④ G20 峰会 12/14-15（习近平赴迈阿密）——地缘/贸易消息可能扰动。⑤ 年末退市风险集中释放：*ST岭南今日摘牌，晶华微因财务造假被罚 1.1 亿元、明日起退市风险警示，金科/*ST动力/*ST启环面值退市风险，冀中能源遭立案——<strong>不要碰低价壳股/ST 股</strong>。⑥ AI 资本开支的“融资端”担忧没有解除：Nscale 因融资问题暂缓西弗吉尼亚数据中心、Rowan 暂停得州项目、Blue Owl 搁置 Stack 亚太数据中心出售（传言）；NAND 现货近两周跌约 20%，伯恩斯坦看空存储见顶。<strong>周五费半 +4.24% 是“超跌反弹 + 油价大跌缓解通胀担忧”，不是“AI 叙事重新确认”。</strong>
+    </div>
+</div>
+
+<div class="section">
+    <h2>🎯 今日操作决策（2 只条件买入 + 1 只观察 · 全部附双路径与止损）</h2>
+    <div class="note">决策原则：在 11 只 15 日红线、剔除调样后 5 日 -31.08 亿、2 只 &gt;10 亿、海外央行周 + 甲骨文财报的环境下，今天不是“追科技高开”的日子，是“守住 3604 + 等 10:30 二次确认”的日子。三只合计仓位上限 16%，总仓位 ≤40%，现金 ≥60%，半导体行业合计 ≤20%。每只都设“回踩买点 + 10:30 站稳替代”两条路径；两条都不满足就不买，宁可错过，不追高。</div>
+
+    <div class="top-card">
+        <div class="top-rank">1</div>
+        <div>
+            <div><span class="top-name">宁德时代</span> <span class="stock-code">300750.SZ</span> <span class="top-price">206.34</span> <span class="up">+2.09%</span> <span class="warn">条件买入 ★★★</span></div>
+            <div class="top-reason">
+                <strong>安全边际来源：四窗口全正（当日 +8.71 / 5 日 +13.88 / 10 日 +2.92 / 15 日 +7.17）+ PE 10.89 + 股息 3.27% + 12/11 看涨吞没 + 放量 1.27 倍 + POS 19.0 低位。</strong>12/11 开 198.80（低于前一日低点 200.00）、收 206.34（高于前一日高点 204.98），形成标准<strong>看涨吞没</strong>，成交量 5516 万股 vs 前日 4510 万股（+22%），真主力 +8.71 亿——这是全池唯一“放量上涨 + 四窗口全正 + PE ≤11”的标的。宁德是动力电池/储能龙头，PE 10.89 处于“低估值候选”，股息 3.27% 提供安全垫；12/11 在创业板盘中 -3.28% 的环境下逆势收 +2.09%，<strong>“抗跌 + 资金回流 + 估值低”三者同时成立，这就是安全边际</strong>。基本面上，储能需求、海外产能、钠电池装车是“树动”；中央经济工作会议“扩内需 + 反内卷”是“风动”；周五费半 +4.24% 只是“心动”。<br>
+                <strong>但必须看清：</strong>① 收盘 206.34 仍低于 MA20 217.45、MA60 252.94，中期是下降趋势，这轮是“超跌修复”不是“主升浪”；② 5 日 +13.88 亿可能含指数调样权重微调（宁德已是沪深300/创业板指权重股），不完全是主动资金；③ 电池价格竞争、碳酸锂价格波动仍在；④ 12/11 量比 1.27 只是温和放量，突破 MA20 需要更大成交量。<br>
+                <strong>两条路径，缺一不买：</strong>① 回踩 <strong>201-203</strong>（MA5 203.02 / 12/11 实体中点）缩量止跌（量比 ≤0.9）；或 10:30 后站稳 <strong>207.50</strong>（12/11 高点上方）且两市成交额 ≥1.8 万亿、创业板不领跌；② 上证不跌破 3604、宁德不跌破 200 整数关。<br>
+                <strong>仓位与止损：</strong>两条件全满足后轻仓 <strong>≤8%</strong>，止损 <strong>195.50</strong>（12/11 低点 197.80 下方约 1.2%，自 203 约 -3.7%）。第一目标 <strong>210.00</strong>，第二目标 <strong>217.45</strong>（MA20），第三目标 <strong>225.00</strong>。若开盘直接高开 &gt;3%（&gt;212.5），全天不追，等回踩。
+            </div>
+        </div>
+    </div>
+
+    <div class="top-card">
+        <div class="top-rank secondary">2</div>
+        <div>
+            <div><span class="top-name">紫金矿业</span> <span class="stock-code">601899.SH</span> <span class="top-price">24.76</span> <span class="down">-1.59%</span> <span class="warn">条件买入 ★★★</span></div>
+            <div class="top-reason">
+                <strong>安全边际来源：5 日 +8.24 亿（剔除长鑫后全池第一）+ 15 日 +3.29 亿 + PE 9.22 + 股息 2.01% + 伦敦金现隔夜 +1.29% 至 3730.43 美元 + 收盘仍站上 MA5 24.78 / MA10 24.66 / MA20 24.49。</strong>12/11 A 股贵金属板块领跌、紫金收 -1.59%，但<strong>当晚金价反而涨 1.29%</strong>——这是“白天先跌、晚上金价再涨”的背离，今天有修复需求。紫金是铜金双主业，5 日真主力 +8.24 亿说明资金在回踩中承接；POS 59.8 不极端，12/11 低点 24.12 守住 24 整数关，属于“树动（资源禀赋）+ 风动（金价/通胀交易）”的组合。PE 9.22 处“低估值候选”，股息 2.01% 提供安全垫。<br>
+                <strong>但必须看清：</strong>① 收盘 24.76 仍低于 MA60 27.76，中期趋势未完全修复；② PE 9.2 要防“景气顶点周期股”陷阱——如果金价见顶，低 PE 会变成高 PE；③ 12/11 量比 0.99 是平量，反弹的“量”不够；④ 若美元因海外央行加息反弹，金价短线承压；⑤ 12/11 A 股贵金属板块领跌，说明内资对金价有分歧。<br>
+                <strong>两条路径，缺一不买：</strong>① 回踩 <strong>24.30-24.55</strong>（MA10 24.66 / MA20 24.49 / 12/11 低点 24.12 上方）缩量止跌（量比 ≤0.9）；或 10:30 后站稳 <strong>25.00</strong>（12/11 高点 24.76 上方约 1%）且金价站稳 3700 美元、有色板块不领跌；② 上证不跌破 3604。<br>
+                <strong>仓位与止损：</strong>两条件全满足后轻仓 <strong>≤5%</strong>，止损 <strong>23.85</strong>（12/11 低点 24.12 下方约 1.1%，自 24.45 约 -2.5%）。第一目标 <strong>25.99</strong>（布林上轨），第二目标 <strong>26.50</strong>。若开盘直接高开 &gt;2%（&gt;25.25），全天不追，等回踩。
+            </div>
+        </div>
+    </div>
+
+    <div class="top-card">
+        <div class="top-rank secondary">3</div>
+        <div>
+            <div><span class="top-name">澜起科技</span> <span class="stock-code">688008.SH</span> <span class="top-price">143.69</span> <span class="down">-2.52%</span> <span class="warn">观察 ★★</span></div>
+            <div class="top-reason">
+                <strong>安全边际来源：15 日 +11.71 亿（全池第二）+ 10 日 +5.05 亿 + 5 日 +0.60 亿转正 + PE 45.67（低于 50 红线）+ 收盘 143.69 仍高于 MA20 140.90 + 费半 +4.24% / 美光 +6.62% 催化。</strong>澜起是存储接口芯片（DDR5 内存接口/津逮 CPU），AI 服务器/存储链的核心受益标的；15 日 +11.71 亿说明中期资金没有走，5 日 +0.60 刚转正，12/11 收 -2.52% 是跟随科创50 杀跌，不是自身逻辑破坏。收盘 143.69 高于 MA20 140.90，POS 55.4 中性，PE 45.67 虽接近高危但未过线——在“全池 11 只红线、AI 硬件 8 只 15 日 -32.18 亿”的环境里，它是少数“长窗资金为正 + 估值未过线”的科技股。<br>
+                <strong>但必须看清：</strong>① PE 45.7 接近 50 高危线，加息/海外央行周压制高估值；② 收盘低于 MA60 167.12，中期仍是下降趋势；③ 5 日仅 +0.60，力度很弱，随时可能再转负；④ 12/11 量比 1.06 是平量下跌，没有恐慌盘出清；⑤ 今天若高开 &gt;3%，就是“费半映射”的情绪高开，容易冲高回落。<br>
+                <strong>两条路径，缺一不买：</strong>① 回踩 <strong>139-141</strong>（MA20 140.90 / 12/11 低点 139.15）缩量止跌（量比 ≤0.9）且不破 139；或 10:30 后站稳 <strong>146.00</strong>（12/11 高点 144.00 上方约 1.4%）且科创50 站回 1370；② 上证不跌破 3604、半导体板块不领跌。<br>
+                <strong>仓位与止损：</strong>两条件全满足后轻仓 <strong>≤3%</strong>，止损 <strong>136.00</strong>（12/07 低点 137.18 下方，自 140 约 -2.9%）。第一目标 <strong>150.00</strong>，第二目标 <strong>159.31</strong>（布林上轨）。若开盘直接高开 &gt;3%（&gt;148），全天不追。
+            </div>
+        </div>
+    </div>
+
+    <div class="alert-box gray" style="margin-top:12px;">
+        <strong>📋 其余 20 只的操作口径：</strong><br>
+        <strong>观察（3 只，另 1 只澜起已在上方）：</strong>环旭电子（四窗口基本平衡 +0.01/+0.61/+0.06/+0.22、PE 19.27；回踩 16.90-17.05 缩量再看；止损 16.60；不追）、紫光国微（15 日 +2.68 但 5 日 -0.96、当日 -2.13；回踩 51.5-52.0 缩量再看；站上 MA60 53.39 才转强；止损 50.10）、长鑫科技（当日 +24.80 / 5 日 +37.58 但主要是科创50 纳入被动资金；当日放量跌 -4.74%；只在 38.5-39.0 缩量企稳、止损 37.50；<strong>不追生效日高开</strong>）。<br>
+        <strong>观望（3 只）：</strong>华友钴业（5 日 +0.32、15 日 +5.03，但 POS 82.9、10 日 -2.48；32.3-32.7 缩量再看；止损 31.00；只轻仓）、中钨高新（5 日 -0.64、15 日 +0.74；35.2 以下不接；反弹 38.0-38.5 减；止损 34.80）、华测导航（15 日 -0.78 未触红线，但放量下跌、低于 MA20 19.81；19.0-19.2 缩量止跌再看；止损 18.80）。<br>
+        <strong>减仓（5 只）：</strong>青岛啤酒（RSI 88.7 / POS 95.2 超买 + 15 日 -1.65 红线 + 当日资金 -0.89；不追，持有者反弹 60-61 减）、中际旭创（15 日 -8.51 红线、10 日 -93.43；反弹 430-445 减；不新开仓）、新易盛（15 日 -41.33 &gt;10 亿全池最差；反弹 190-200 减）、亨通光电（15 日 -20.55 &gt;10 亿；反弹 40.5-41.5 减）、佰维存储（15 日 -1.28 红线 + PE 7.18 周期顶点陷阱 + 沪深300 被动买盘；反弹 150-155 减，不追纳入利好）。<br>
+        <strong>回避（9 只）：</strong>立讯精密（5 日 -9.42、10 日 -10.68、跌破所有均线、放量下跌；不接，反弹 46.5-47.5 减）、大华股份（15 日 -1.81 红线、POS 70.2；反弹 15.2-15.4 减）、普冉股份（15 日 -2.97、5 日 -3.92；反弹 210-215 减）、扬杰科技（15 日 -2.33；反弹 68-70 减）、科华数据（15 日 -1.44；反弹 25.0-25.5 减）、复旦微电（15 日 -1.02 红线、PE 42.3；反弹 51-52 减）、四方达（PE 94.1 + 15 日 -1.00 压线；不碰，反弹 25 减）、汉得信息（PE 68.8；不碰，反弹 14 减）、科大讯飞（PE 91.0 + 15 日 -3.64 + 放量下跌；不碰，反弹 37.5 减）。
+    </div>
+    <div class="note-sm"><strong>今天不设“抄底价”：</strong>12/11 全池 5 只放量下跌、9 只平量下跌，科技股是“放量杀”不是“缩量止跌”；费半 +4.24% 会让半导体高开，但长鑫的被动买盘已在周五完成、11 只红线股仍在失血。<strong>高开后的第一波冲高一律不追，等 10:30 后的第二次确认；如果 10:30 前已经涨超 5%，放弃。</strong>弱势里的最大风险不是“没买到”，是“在指数调样生效日 + 海外央行周把仓位打满，然后被甲骨文财报/日本央行闷杀”。<strong>暂停条件：若科创50 跌破 1328（12/11 低点）、上证跌破 3604、或涨停家数跌破 30 家，以上三只条件单全部暂缓，现金 ≥60% 就是最好的仓位。</strong></div>
+</div>
+
+<div class="section">
+    <h2>🔍 近期高性价比关注（低估值/超跌 + 资金拐点观察，5只）</h2>
+    <div class="note">以下 5 只是“估值可控 + 长窗口资金未走 + 位置/事件可解释”的标的，但不等于现在就买——每一只都标注了属于“杀估值”“周期资源”“事件驱动”还是“防御配置”，以及触发条件。5 日资金为负或含被动资金的，一律只观察、不推荐。</div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>股票</th><th>现价</th><th>PE(TTM)</th><th>15日真主力</th><th>类型 / 安全边际来源</th><th>风险</th><th>触发条件与止损</th></tr></thead>
+            <tbody>
+                <tr><td><span class="stock-name">宁德时代</span><br><span class="stock-code">300750.SZ</span></td><td class="price">206.34</td><td>10.89</td><td class="pos">+7.17</td><td class="small"><strong>杀估值 + 资金回流：</strong>四窗口全正（+8.71/+13.88/+2.92/+7.17）；PE 10.89、股息 3.27%；12/11 看涨吞没 + 放量 1.27；POS 19 低位</td><td class="small">低于 MA20 217.45 / MA60 252.94，中期下降；5 日流入可能含指数调样；电池价格竞争</td><td class="small">回踩 201-203 或 10:30 站稳 207.5；止损 195.50；目标 210/217.45/225；高开 &gt;3% 不追</td></tr>
+                <tr><td><span class="stock-name">紫金矿业</span><br><span class="stock-code">601899.SH</span></td><td class="price">24.76</td><td>9.22</td><td class="pos">+3.29</td><td class="small"><strong>周期资源 + 金价修复：</strong>5 日 +8.24（剔除长鑫后全池第一）、15 日 +3.29；PE 9.22、股息 2.01%；伦敦金现隔夜 +1.29% 至 3730.43</td><td class="small">金价高位；周期股低 PE 可能盈利顶点；MA60 27.76 在上方；A 股贵金属 12/11 领跌</td><td class="small">回踩 24.30-24.55 或 10:30 站稳 25.00；止损 23.85；目标 25.99/26.50；高开 &gt;2% 不追</td></tr>
+                <tr><td><span class="stock-name">澜起科技</span><br><span class="stock-code">688008.SH</span></td><td class="price">143.69</td><td>45.67</td><td class="pos">+11.71</td><td class="small"><strong>杀估值（AI 硬件 de-rating）+ 长窗资金正：</strong>15 日 +11.71 全池第二、10 日 +5.05、5 日 +0.60 转正；PE 45.67 未过 50；收盘高于 MA20 140.90</td><td class="small">PE 接近高危；低于 MA60 167.12；5 日仅 +0.60，力度弱；高开容易冲高回落</td><td class="small">回踩 139-141 缩量再看；止损 136.00；目标 150/159.31；高开 &gt;3% 不追</td></tr>
+                <tr><td><span class="stock-name">环旭电子</span><br><span class="stock-code">601231.SH</span></td><td class="price">17.16</td><td>19.27</td><td class="pos">+0.22</td><td class="small"><strong>低估值防御：</strong>PE 19.27 / PB 1.78 + 股息 1.22%；四窗口基本平衡（+0.01/+0.61/+0.06/+0.22）；收盘 17.16 高于 MA20 17.13</td><td class="small">EMS 毛利薄、无定价权；无进攻资金；低于 MA60 20.40；中期下降趋势</td><td class="small">回踩 16.90-17.05 缩量再看；止损 16.60；目标 17.80/18.44；只轻仓</td></tr>
+                <tr><td><span class="stock-name">长鑫科技</span><br><span class="stock-code">688825.SH</span></td><td class="price">39.77</td><td>19.40</td><td class="pos">+31.77</td><td class="small"><strong>指数纳入事件驱动（非基本面买点）：</strong>科创50/科创芯片/科创创业50 纳入，中信测算被动买盘 229.68 亿；15 日 +31.77 / 5 日 +37.58；PE 19.40</td><td class="small"><strong>被动资金已在周五建仓，生效日防兑现</strong>；当日放量跌 -4.74%；15 日转正靠单日 + 旧流出滚出；POS 73.9 偏高</td><td class="small">只在 38.5-39.0 缩量企稳；止损 37.50；目标 42.55；<strong>不追生效日高开</strong></td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-sm"><strong>为什么只列 5 只：</strong>全池 23 只里，15 日真主力净流出 &gt;1 亿的有 11 只，PE &gt;50 的有 3 只（四方达 94.1、汉得 68.8、讯飞 91.0），5 日净流出 &gt;2 亿的有 7 只（新易、立讯、中际、亨通、普冉、讯飞、青啤），再加上长鑫/佰维的被动资金扭曲——三重过滤后还能看的只有这 5 只 + 紫光/华友（已在上方观察/观望）。这不是“选择少”，是“11 只红线 + 剔除调样后 5 日 -31.08 亿 + 海外央行周”的环境里本来就不该有很多选择。</div>
+</div>
+
+<div class="section">
+    <h2>📊 国债逆回购利率（12/11 收盘 · 12/14 盘前视角）</h2>
+    <div class="note">以下为 12/11（周五）收盘报价，是 12/14 盘前可用的最新完整数据。GC001 收 <strong>1.075%</strong>，较 12/10 的 1.305% <strong>大幅下行 23.0BP</strong>；GC003 收 1.055%（-22.0BP）；GC007 收 1.280%（-2.5BP）；GC014 收 1.290%（-0.5BP）；GC028 收 1.305%（-2.0BP）——<strong>短端在中央经济工作会议落地后明显回落，跨月/会议资金需求告一段落；但本周海外央行周 + 年末临近，跨年需求可能重新抬头</strong>。</div>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>品种</th><th>代码</th><th>12/11 收盘利率</th><th>较 12/10</th><th>操作建议（12/14 视角）</th></tr></thead>
+            <tbody>
+                <tr><td>GC001（1天）</td><td>204001</td><td class="price">1.075%</td><td class="down">-23.0BP</td><td class="small">12/14 周一做 GC001 只计息 1 天；1.075% 偏低，若午后冲高到 1.25% 以上可做，否则保留现金等股票条件单</td></tr>
+                <tr><td>GC002（2天）</td><td>204002</td><td class="price">1.070%</td><td class="down">-20.5BP</td><td class="small">2 天覆盖周二，利率低于 GC003，性价比一般</td></tr>
+                <tr><td>GC003（3天）</td><td>204003</td><td class="price">1.055%</td><td class="down">-22.0BP</td><td class="small">3 天覆盖至 12/17；1.055% 是短端偏低水平，适合“闲钱不闲置”，但不值得为它放弃股票条件单</td></tr>
+                <tr><td>GC004（4天）</td><td>204004</td><td class="price">1.195%</td><td class="down">-8.0BP</td><td class="small">4 天覆盖至 12/18，利率反而高于 GC003，短端里性价比较好</td></tr>
+                <tr><td>GC007（7天）</td><td>204007</td><td class="price">1.280%</td><td class="down">-2.5BP</td><td class="small">7 天覆盖至 12/21；1.280% 比 GC001 高 20.5BP，若确定一周不用钱可做</td></tr>
+                <tr><td>GC014（14天）</td><td>204014</td><td class="price">1.290%</td><td class="down">-0.5BP</td><td class="small">14 天覆盖至 12/28，跨过海外央行周与年末；利率无显著优势</td></tr>
+                <tr><td>GC028（28天）</td><td>204028</td><td class="price">1.305%</td><td class="down">-2.0BP</td><td class="small">28 天跨 12 月下旬与年末，1.305% 是短端较高水平，可提前锁定跨年资金，但占用过长</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="note-sm"><strong>操作提示：</strong>① 12/11 短端全面回落（GC001 -23BP 到 1.075%），说明会议落地后资金面转松；② 12/14 周一 GC001 只计息 1 天，1.075% 不值得为了它放弃股票条件单；③ GC004 1.195% 覆盖 4 天，是短端里较好的现金管理工具；④ GC028 1.305% 适合确定跨年不用的钱；⑤ <strong>1.075% 的 GC001 说明“钱在”，但 12/11 的 1.72 万亿成交 + 剔除调样后 5 日 -31.08 亿真主力说明“钱不愿进科技”——A 股的问题不是流动性，是风险偏好。</strong></div>
+</div>
+
+<div class="section">
+    <h2>📖 术语说明</h2>
+    <div class="terms">
+        <p><strong>Tushare moneyflow 真主力：</strong>按单笔成交金额分档，超大单（&gt;100 万元）+ 大单（20-100 万元）的合计净买入，单位亿元。区别于“全口径资金流”（含中单/小单），真主力更接近机构与游资的实际动向。但请注意：<strong>指数基金的被动申赎也走超大单</strong>，所以调样生效日附近的“真主力流入”可能含大量被动资金，不能一律读成主动做多。</p>
+        <p><strong>四窗口全正：</strong>当日、近 5 日、近 10 日、近 15 日四个真主力净流入窗口全部为正。这是资金结构最健康的形态，但需注意“滚窗效应”——长窗口转正可能只是旧的大额流出滚出统计区间，不代表新资金持续进入。本期宁德四窗口全正，且 5 日 +13.88、15 日 +7.17 均为正，是全池最干净的结构；长鑫虽然四窗口全正，但 5 日 +37.58 里含 12/14 科创50 纳入的被动买盘，性质不同。</p>
+        <p><strong>滚窗效应（本期最重要的读数陷阱）：</strong>15 日资金窗口每天会把 15 天前的数据滚出、把新一天的数据滚入。本期三个例子：① 长鑫 15 日从 12/10 的 -11.45 变成 12/11 的 +31.77（+43.22），其中当日 +24.80、旧流出滚出约 +18.42——<strong>不是主动资金突然大举买入</strong>；② 新易 15 日从 -35.88 恶化到 -41.33（-5.45），尽管当日 +2.95，因为一笔约 +8.40 亿的旧流入滚出——<strong>单日流入改变不了中期派发</strong>；③ 全池 10 日从 -95.85 恶化到 -194.38，不是当天流出 98 亿，而是一笔约 +135.64 亿的旧流入滚出 10 日窗口。<strong>判断资金是否真回来，要看“剔除调样股后的 5 日窗口能否连续转正”，而不是看单日或滚窗变化。</strong></p>
+        <p><strong>量价四象限：</strong>放量上涨（买盘积极，趋势健康）、缩量上涨（买盘不济，上涨乏力）、放量下跌（卖压沉重，恐慌出逃）、缩量下跌（卖压减轻，可能见底）。本报告的量比 = 当日成交量 / 前 5 日均量。12/11 全池 3 只放量上涨（中际、宁德、青啤）、5 只放量下跌（长鑫、佰维、立讯、华测、讯飞）、9 只平量下跌、6 只缩量下跌——科技股是“放量杀”，消费/防御是“放量涨”，资金在做高低切。</p>
+        <p><strong>PE_TTM：</strong>滚动市盈率，取 Tushare daily_basic 的 pe_ttm。按本报告规则：&gt;50 高危、20-50 需增长支撑、≤20 低估值候选；再叠加林奇 PEG 与邱国鹭陷阱判断。本期 PE &gt;50 的 3 只：四方达 94.1、科大讯飞 91.0、汉得信息 68.8，全部回避；PE 45.7 的澜起、42.3 的复旦处“接近高危”，只能观察。</p>
+        <p><strong>布林区间：</strong>20 日移动平均 ±2 倍标准差。收盘贴上轨 = 短期超买，收盘贴下轨 = 短期超卖；但超买/超卖不等于立即反转，需成交量确认。Elder 铁律：不在上通道线之上买入。青啤 12/11 收盘 59.39 已贴近上轨 59.87，是典型的“强但贵”；宁德收盘 206.34 距下轨 190.32 不远，是“低位但资金转正”。</p>
+        <p><strong>20 日位置（POS）：</strong>（收盘价 - 20 日最低）/（20 日最高 - 20 日最低）。0% = 20 日最低，100% = 20 日最高。位置低不等于便宜，只说明短期跌幅大；位置高不等于贵，只说明短期涨幅大。宁德 19.0%、立讯 17.0% 是低位；青啤 95.2%、华友 82.9%、佰维 77.6%、长鑫 73.9% 是高位。</p>
+        <p><strong>价值陷阱：</strong>PE/PB 极低但没有投资价值的公司，邱国鹭分为五类：被技术进步淘汰、赢家通吃行业中的小公司、分散重资产的夕阳行业、景气顶点的周期股、会计欺诈。本报告重点排查“景气顶点的周期股”——周期股 PE 最低的时候，恰恰是盈利顶峰。佰维 PE 7.18、紫金 PE 9.22、华友 PE 10.23 都要防这一风险：低 PE 可能是周期顶点的幻觉，不是便宜。</p>
+        <p><strong>指数调样被动资金：</strong>指数基金为跟踪指数，必须在样本调整生效前买入新纳入的股票、卖出被调出的股票。2026 年 12 月调样（12/14 生效）涉及 72 只主要指数，中信证券测算被动买卖合计 5688.80 亿元，长鑫科技净被动买入 229.68 亿元（全市场第一），佰维存储纳入沪深300。这类资金<strong>是一次性的、可预测的、与基本面无关的</strong>；历史经验显示，纳入的超额收益多提前反应，生效日附近容易“利好兑现”。</p>
+        <p><strong>条件单：</strong>预设触发条件，满足才买、不满足不买。本报告的条件单统一要求“10:30 后确认”，目的是避开开盘 30 分钟的情绪性冲高/杀跌；同时设“回踩价 + 站稳价”两条路径，避免单边行情下“只等回踩”失效。12/11 的复盘证明：4 单全部触发、全部盈利，纪律的价值不在单次收益，在长期存活。</p>
+        <p><strong>树动 / 风动 / 心动：</strong>树动=基本面（长期、可研究）；风动=政策/行业景气（中期、可判断方向）；心动=情绪/资金博弈（短期、难预测）。AI 算力扩产、存储涨价是“树动”（但 NAND 现货跌 20%、伯恩斯坦看空，树的根基有裂缝），中央经济工作会议/央行类平准基金是“风动”，费半 +4.24% 带来的高开是“心动”——三者同向才是真反转，只有心动时，高开是减仓窗口。</p>
+        <p><strong>免责声明：</strong>本报告由 AI 自动生成，仅供家庭内部参考，不构成投资建议。股市有风险，入市需谨慎。</p>
+    </div>
+</div>
+
+<div class="footer">
+    <p>📊 关注股票日报 · 2026-12-14（周一）盘前视角</p>
+    <p>数据来源：新浪财经（行情/K线/国债逆回购）、Tushare（moneyflow / daily_basic）、东方财富（北向资金）、WebSearch（新闻/政策/外盘）</p>
+    <p>数据时点：2026-12-14 盘前（行情、资金、估值均为 12/11 收盘；不含 12/14 盘中数据）；生成时间：2026-12-14 07:30</p>
+    <p>本报告由 AI 自动生成，仅供家庭内部参考，不构成投资建议。投资有风险，决策需独立判断。</p>
+</div>
+
+
+</body>
+</html>
