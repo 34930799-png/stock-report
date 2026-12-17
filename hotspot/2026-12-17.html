@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+<title>股市热点关注 2026-12-17</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system, "PingFang SC", "HarmonyOS Sans", "Microsoft YaHei", sans-serif; font-size:14px; color:#222; background:#f5f5f5; line-height:1.5; }
+.header { background: linear-gradient(135deg, #16213e, #16213e); color:#fff; padding:16px 12px; text-align:center; }
+.header h1 { font-size:18px; margin-bottom:4px; }
+.header .date { font-size:12px; opacity:0.9; }
+.header .subtitle { font-size:11px; opacity:0.82; margin-top:4px; text-align:left; line-height:1.65; }
+.section { background:#fff; margin:8px; border-radius:8px; padding:12px; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+.section h2 { font-size:15px; margin-bottom:10px; border-left:3px solid #c0392b; padding-left:8px; }
+.sub-h3 { font-size:13px; margin:12px 0 8px; }
+.note { font-size:11px; color:#999; margin-bottom:8px; }
+.note-sm { font-size:11px; color:#666; margin:8px 0 8px; }
+.note-warn { font-size:11px; color:#9c5a00; background:#fff8e1; padding:6px 8px; border-radius:4px; margin-bottom:8px; }
+.note-body { font-size:12px; color:#666; margin-bottom:8px; }
+.table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:500px; }
+th { background:#f5f5f5; padding:6px 4px; text-align:center; font-weight:600; white-space:nowrap; }
+td { padding:6px 4px; text-align:center; border-bottom:1px solid #f5f5f5; }
+tr:hover { background:#fff8e1; }
+.up { color:#c0392b; font-weight:600; }
+.down { color:#1e7d3c; font-weight:600; }
+.amber { color:#9c5a00; font-weight:600; }
+.note-xd { font-size:10px; color:#999; }
+.td-left { text-align:left; line-height:1.55; }
+.td-name { min-width:64px; white-space:nowrap; text-align:left; }
+.td-comment { max-width:360px; min-width:220px; }
+.news-item { padding:8px 0; border-bottom:1px solid #f5f5f5; font-size:12px; line-height:1.6; }
+.news-item:last-child { border-bottom:none; }
+.news-title { font-weight:600; color:#16213e; }
+.news-src { font-size:10px; color:#999; }
+.tag { display:inline-block; padding:1px 5px; border-radius:2px; color:#fff; font-size:10px; margin-right:4px; }
+.tag-up { background:#c0392b; }
+.tag-down { background:#1e7d3c; }
+.tag-amber { background:#9c5a00; }
+.tag-dark { background:#16213e; }
+.footer { text-align:center; padding:16px; font-size:10px; color:#999; }
+.footer p { margin:2px 0; }
+.sector-bar { display:flex; align-items:center; flex-wrap:wrap; margin:4px 0; gap:8px; }
+.sector-name { font-weight:600; min-width:118px; font-size:12px; }
+.sector-pct { font-weight:600; font-size:12px; min-width:62px; }
+.sector-bar-fill { height:16px; border-radius:3px; background: linear-gradient(90deg, #c0392b, #9c5a00); }
+.sector-bar-fill.green { background: linear-gradient(90deg, #1e7d3c, #1e7d3c); }
+.sector-note { font-size:11px; color:#666; flex:1 1 150px; min-width:140px; }
+.watch-card { display:flex; align-items:center; padding:8px 0; border-bottom:1px solid #f5f5f5; gap:10px; }
+.watch-card:last-child { border-bottom:none; }
+.watch-rank { width:24px; height:24px; border-radius:50%; background:#16213e; color:#fff; font-size:12px; font-weight:600; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.watch-info { flex:1; }
+.watch-name { font-size:13px; font-weight:600; margin-bottom:4px; }
+.watch-detail { font-size:11px; color:#666; line-height:1.65; margin-bottom:3px; }
+.watch-action { font-size:12px; font-weight:600; white-space:nowrap; }
+.alert-box { padding:8px 10px; border-radius:4px; font-size:12px; line-height:1.65; margin:8px 0; border-left:3px solid; }
+.alert-box.red { background:#fdecea; border-color:#c0392b; }
+.alert-box.yellow { background:#fff8e1; border-color:#9c5a00; }
+.alert-box.green { background:#f0f9f0; border-color:#1e7d3c; }
+.market-note { background:#f5f5f5; border-radius:4px; padding:8px 10px; font-size:12px; line-height:1.7; margin-top:8px; }
+.heatmap-legend { font-size:10px; color:#999; margin-top:8px; }
+.metric-grid { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+.metric-card { flex:1 1 120px; background:#f5f5f5; border-radius:6px; padding:8px 10px; }
+.metric-label { font-size:10px; color:#999; }
+.metric-value { font-size:16px; font-weight:600; margin-top:2px; }
+@media (max-width: 680px) {
+  .watch-card { flex-wrap: wrap; }
+  .watch-action { flex: 0 0 100%; text-align: right; padding-left: 34px; }
+}
+</style>
+</head>
+
+<body>
+<div class="header">
+    <h1>🔥 股市热点关注</h1>
+    <div class="date">2026年12月17日 星期四 · 上午 11:00 时点快照（上午盘中实时数据，非收盘；涨停池 / 炸板池为 11:00 快照）</div>
+    <div class="subtitle">今日主线：<strong>「隔夜费城半导体 +5.99% + 美光苹果 85 亿美元 5G 内存大单 + OpenAI 端侧硬件预期 → 消费电子 / 5G 通信 / 存储芯片 / 机器人 / 网络安全多点开花；指数高开高走，创业板 +0.81%、科创50 +0.13%；两市 11:00 前成交 7879 亿放量 816 亿，涨停 37 家 / 跌停 6 家、封板率 64.9%，情绪较昨日明显修复」</strong>。隔夜美股全线大涨（道指 <span class="up">+0.43%</span>、标普500 <span class="up">+1.17%</span>、纳指 <span class="up">+1.48%</span>、费城半导体 <span class="up">+5.99%</span> 创逾三周最大单日涨幅，美光 +7.87%、SK 海力士 +9%、闪迪 / 希捷 / 西部数据涨超 11%）。A 股三大指数高开：11:00 上证 <span class="down">3621.76（-0.01%）</span>、深成 <span class="up">10868.34（+0.58%）</span>、创业板 <span class="up">2378.35（+0.81%）</span>、科创50 <span class="up">1345.59（+0.13%）</span>，上证50 <span class="down">-0.11%</span>、沪深300 <span class="up">+0.15%</span>、中证500 <span class="up">+0.35%</span>；两市 11:00 前成交 <strong>7879.22 亿</strong>（沪 3580.47 亿 + 深 4298.75 亿），较昨日同期 7062.79 亿放量约 816 亿（+11.6%）。全 A 新浪午间快照 <strong>2631 涨 / 2645 跌 / 305 平</strong>（上涨占比 47.1%），11:00 涨停 <strong>37 家</strong>（昨日 21）、炸板 <strong>20 家</strong>、跌停 <strong>6 家</strong>（昨日 18），封板率 <strong>64.9%</strong>。板块上 <span class="up">东财概念 5G +70.00 亿、通信技术 +68.14 亿、华为概念 +48.54 亿、汽车电子 +42.81 亿、机器人概念 +42.71 亿、CPO +39.30 亿</span>；<span class="up">东财行业 电子 +41.22 亿（+1.40%）、通信设备 +34.70 亿（+2.05%）、数字芯片设计 +21.22 亿（+2.69%）、消费电子 +19.82 亿（+2.77%）</span>；<span class="down">银行 -10.61 亿、传媒 -8.75 亿、半导体设备 -8.57 亿、电力设备 -7.47 亿；腾讯概念 存储器 -25.11 亿、国企改革 -21.06 亿、光伏概念 -20.93 亿</span>。资金面：Tushare 真主力截至 <strong>12/16 收盘</strong>（前一交易日），15 日 <span class="up">长鑫科技 +66.94 亿、澜起科技 +12.36 亿、立讯精密 +6.34 亿、宁德时代 +4.16 亿、华友钴业 +3.47 亿</span>；红线端 <span class="down">新易盛 -31.47 亿、亨通光电 -12.80 亿、中际旭创 -12.17 亿</span>。<strong>今日最该记住的一句话：情绪从昨日的「指数翻红、个股普跌」修复为「放量普涨 + 涨停 37 家、跌停 6 家」，驱动力是隔夜美股半导体与苹果 5G 内存大单——但涨得最猛的 CPO 三剑客（中际旭创 +2.29%、新易盛 +1.50%、亨通光电 +1.36%）仍全踩 15 日最高级红线，能推荐的是同时通过「15 日资金红线 + PE ≤ 50」且踩中今日主线（消费电子 / 存储）的立讯精密、澜起科技、环旭电子、佰维存储、长鑫科技——全部等回调、分批、设止损，绝不追涨停、不追红线股反弹。</strong></div>
+</div>
+
+<div class="section">
+    <div class="alert-box red">
+        <strong>🚨 最高级别风险警示（置顶）：新易盛（300502）15 日真主力 <span class="down">-31.47 亿</span>（5 日 <span class="up">+42.11 亿</span>、10 日 <span class="down">-26.85 亿</span>）、亨通光电（600487）15 日 <span class="down">-12.80 亿</span>（5 日 <span class="down">-1.13 亿</span>、10 日 <span class="down">-16.37 亿</span>）、中际旭创（300308）15 日 <span class="down">-12.17 亿</span>（5 日 <span class="up">+40.21 亿</span>、10 日 <span class="down">-19.92 亿</span>），三只 15 日净流出均超过 10 亿红线，属最高级别风险。</strong><br>
+        另有 <span class="down">科大讯飞 -2.99 亿、青岛啤酒 -2.81 亿、紫金矿业 -2.16 亿、普冉股份 -1.87 亿、扬杰科技 -1.85 亿、大华股份 -1.37 亿、汉得信息 -1.34 亿、四方达 -1.11 亿（PE 93.2）</span> 处于 1–10 亿红线区间（数据截至 12/16 收盘）。<strong>按纪律，近 15 日真主力净流出 &gt; 1 亿的标的一律不推荐——23 只自选股中 12 只严格通过 15 日红线：长鑫科技 +66.94、澜起科技 +12.36、立讯精密 +6.34、宁德时代 +4.16、华友钴业 +3.47、中钨高新 +2.98、紫光国微 +2.31、佰维存储 +0.11、环旭电子 +0.01、华测导航 -0.67、复旦微电 -0.95、科华数据 -0.96。</strong><br>
+        <strong>⚠️「15 日通过」不等于「能买」：</strong><span class="amber">紫光国微 15 日 +2.31 通过，但 5 日 <span class="down">-2.10 亿</span> 触及「近 5 日净流出 &gt; 2 亿 = 持续流出」阈值 → 仅观察不推荐；复旦微电（-0.95）、科华数据（-0.96）仅擦线通过且 5 日仍为负（-0.71 / -1.26）→ 只观察；华友钴业 15 日 +3.47（10 日 -2.42）、PE 10.5，但今日放量下跌 -0.73%（量能比 1.15）→ 等企稳；中钨高新 15 日 +2.98 但 5 日 -0.02、今日平量下跌 -0.08% → 只观察。真正「5 日 + 10 日 + 15 日三正」的只有 <span class="up">长鑫科技（+43.71 / +45.28 / +66.94）、立讯精密（+3.22 / +1.06 / +6.34）、宁德时代（+16.81 / +10.59 / +4.16）</span>，澜起科技（+2.81 / -0.12 / +12.36）与佰维存储（5 日 +4.96、15 日 +0.11）算「准三正」。</span><br>
+        <strong>⚠️ 今日盘面最危险的一点：今日涨幅最猛的 CPO / 光模块三剑客又全是红线股。</strong>自选池涨幅前排：<span class="up">立讯精密 +4.93%（量能比 3.02）、复旦微电 +3.32%（1.31）、中际旭创 +2.29%（1.91）、汉得信息 +1.88%（1.93）、澜起科技 +1.78%（1.43）、紫光国微 +1.75%（1.23）、环旭电子 +1.73%（1.57）、新易盛 +1.50%（1.78）、亨通光电 +1.36%（2.27）</span>——中际、新易盛、亨通为最高级红线，汉得为红线 + PE 68.9，紫光国微 5 日持续流出，<strong>他们今天的放量上涨只能视为反弹，不是买点，绝不推荐</strong>。同时高位连板分歧加大：<strong>首开股份 4 连板（盘中炸板 2 次，成交放大到 10.98 亿、换手 12.4%）、鸣志电器 2 连板（炸 6 次回封）、广和通 20cm（炸 7 次回封、成交 21.18 亿、换手 19.4%）、粤宏远Ａ 首板（炸 7 次）、二六三 8 天 6 板（换手 24.4%、成交 23.88 亿）</strong>；昨日高标 中旗新材 <span class="down">-4.30%</span>、广宇集团 <span class="down">-6.14%</span>、远程股份 <span class="down">-4.56%</span>、华控赛格 <span class="down">-3.42%</span>、璞源材料 <span class="down">-2.66%</span>（午间收盘口径）回落——<strong>今日严禁追涨停、严禁打板。</strong>
+    </div>
+</div>
+
+<div class="section">
+    <h2>📊 市场概况（12/17 · 11:00 时点快照）</h2>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>指数</th><th>11:00 点位</th><th>涨跌幅</th><th>涨跌点</th><th>今开（涨跌）</th><th>最高 / 最低（上午）</th><th>11:00 前成交</th></tr></thead>
+        <tbody>
+<tr><td><strong>上证指数</strong></td><td>3621.76</td><td class="down">-0.01%</td><td class="down">-0.38</td><td class="up">3627.66（+0.15%）</td><td>3633.41 / 3619.37</td><td>3580.47 亿</td></tr>
+<tr><td><strong>深证成指</strong></td><td>10868.34</td><td class="up">+0.58%</td><td class="up">+62.15</td><td class="up">10853.66（+0.44%）</td><td>10930.45 / 10853.66</td><td>4298.75 亿</td></tr>
+<tr><td><strong>创业板指</strong></td><td>2378.35</td><td class="up">+0.81%</td><td class="up">+19.13</td><td class="up">2375.04（+0.67%）</td><td>2401.39 / 2372.67</td><td>2037.60 亿</td></tr>
+<tr><td><strong>科创50</strong></td><td>1345.59</td><td class="up">+0.13%</td><td class="up">+1.80</td><td class="up">1351.50（+0.57%）</td><td>1357.05 / 1341.49</td><td>479.09 亿</td></tr>
+<tr><td><strong>上证50</strong></td><td>2774.57</td><td class="down">-0.11%</td><td class="down">-3.06</td><td class="down">2777.21（-0.02%）</td><td>2783.63 / 2772.74</td><td>569.16 亿</td></tr>
+<tr><td><strong>沪深300</strong></td><td>4001.28</td><td class="up">+0.15%</td><td class="up">+6.07</td><td class="up">4003.41（+0.21%）</td><td>4015.23 / 3998.77</td><td>2250.68 亿</td></tr>
+<tr><td><strong>中证500</strong></td><td>6584.84</td><td class="up">+0.35%</td><td class="up">+22.72</td><td class="up">6579.79（+0.27%）</td><td>6617.90 / 6578.87</td><td>1287.41 亿</td></tr>
+<tr><td><strong>两市合计</strong></td><td>—</td><td class="up">—</td><td>—</td><td>—</td><td>—</td><td><strong>7879.22 亿</strong></td></tr>
+        </tbody>
+    </table>
+    </div>
+    <p class="note">成交额口径：上证为沪市全市场、深证为深市全市场，两市 11:00 前合计 <strong>7879.22 亿</strong>（沪 3580.47 亿 + 深 4298.75 亿），较昨日 11:00 同口径 7062.79 亿放量约 <strong>816 亿（+11.6%）</strong>。本表价格、涨跌、最高最低、成交额均为 11:00 盘中实时口径（指数 11:00:29–11:00:48 抓取），未使用前一交易日收盘数据。<span class="amber">11:30 午间收盘（盘后公开新闻，非 11:00 快照）：沪指 -0.12% 报 3617.75、深成 +0.16%、创业板 +0.20%、科创50 -0.44%，半日成交 9015 亿（较上日缩量 77 亿）——上午冲高后有所回落，11:00 快照后动能减弱，午后需验证承接。</span></p>
+
+    <div class="metric-grid">
+        <div class="metric-card"><div class="metric-label">涨停 / 跌停</div><div class="metric-value"><span class="up">37</span> / <span class="down">6</span></div></div>
+        <div class="metric-card"><div class="metric-label">炸板 / 封板率</div><div class="metric-value"><span class="amber">20 / 64.9%</span></div></div>
+        <div class="metric-card"><div class="metric-label">上涨个股（全A · 5581 只）</div><div class="metric-value"><span class="up">2631 只（47.1%）</span></div></div>
+        <div class="metric-card"><div class="metric-label">两市 11:00 前成交</div><div class="metric-value">7879 亿</div></div>
+        <div class="metric-card"><div class="metric-label">GC001 逆回购</div><div class="metric-value">1.090%</div></div>
+    </div>
+
+    <div class="note-warn"><strong>⏰ 今天最重要的盘面特征：「隔夜美股半导体大涨 → A 股放量高开、情绪修复，但 11:00 后冲高回落」。</strong>受隔夜费城半导体指数 <span class="up">+5.99%</span>（美光 +7.87%、SK 海力士 +9%、闪迪 / 希捷 / 西部数据涨超 11%、AMD / ARM +9%、高通 +8%）与「美光—苹果 85 亿美元 5G 内存大单」「OpenAI 消费级 AI 硬件 2027 Q2 量产」等催化影响，A 股三大指数高开高走：11:00 深成 <span class="up">+0.58%</span>、创业板 <span class="up">+0.81%</span>（盘中最高 2401.39、涨约 1.79%）、科创50 <span class="up">+0.13%</span>，上证指数 <span class="down">-0.01%</span> 报 3621.76 相对偏弱；两市 11:00 前成交 7879 亿，较昨日同期放量 <strong>+11.6%</strong>。与昨日（全 A 3498 跌 / 1901 涨、跌停 18 家、封板率 58.3%）相比，今日情绪明显修复：<span class="up">涨停 37 家（昨日 21）、跌停 6 家（昨日 18）、炸板 20 家、封板率 64.9%、全 A 午间快照 2631 涨 / 2645 跌（上涨占比 47.1%）</span>。但结构上仍是「硬件强、其他弱」：<span class="up">5G / 光通信 / 消费电子 / 存储 / 机器人 / 网络安全 / 医疗设备</span> 领涨，<span class="down">银行（-10.61 亿）、传媒（-8.75 亿）、半导体设备（-8.57 亿）、电力（-7.72 亿）、电力设备（-7.47 亿）、光伏设备（-5.52 亿）、煤炭、地产</span> 走弱，跌停 6 家中地产链占 4 家（福星股份、荣盛发展、金科股份 + 建研院）。<strong>11:30 午间收盘沪指 -0.12%、创业板仅 +0.20%、科创50 -0.44%——高开冲高后回落，说明 11:00 的强势有相当一部分是隔夜情绪的集中释放，追高者已被套。</strong></div>
+
+    <p class="note-sm"><strong>市场宽度说明：</strong>新浪全 A 午间快照 5581 只个股 <strong>2631 涨 / 2645 跌 / 305 平</strong>（上涨占比约 47.1%；12:10–12:14 分页抓取，对应 11:30 上午收盘口径——东财全 A 分页接口本时段限流未能取全，此为最接近的上午口径，已如实标注）；11:00 东财涨停池 <strong>37 家封板、20 家炸板、6 家跌停</strong>，封板率 <strong>64.9%</strong>（37 ÷ (37+20)；昨日 11:00 21 封 / 15 炸 / 18 跌停、封板率 58.3%）。连板梯队：<strong>4 板 1 家（首开股份）、3 板 1 家（电科芯片）、2 板 6 家（二六三、国光电器、千里科技、鸣志电器、思特奇、汇源通信）、首板 29 家</strong>。北向资金实时接口返回 0.00（披露调整后的无效值），<strong>本报告不引用北向结论</strong>。同花顺问财登录态（9222 调试 Chrome）本次连接失败（Connection refused），<strong>当日盘中资金按降级链用新浪量价推断替代，已在下节逐只标注</strong>。</p>
+</div>
+
+<div class="section">
+    <h2>💰 主力资金与量价（11:00 · Tushare 真主力截至 12/16 收盘 · 当日为新浪量价推断）</h2>
+    <p class="note">口径与降级说明：<strong>个股中期资金</strong>为 Tushare moneyflow「真主力 = 超大单 + 大单」，盘后更新，最新可用截至 <strong>12/16 收盘</strong>（<code>logs/fund_tushare_20261217.json</code>，<code>latest_date=20261216</code>；文件名是抓取日，不是数据日）；<strong>当日盘中资金方向</strong>：问财登录态 9222 连接被拒、东财个股资金接口按既定口径不采用，故按 <strong>新浪实时量价四象限推断</strong>（放量上涨≈偏流入、缩量上涨≈买盘不济、放量下跌≈偏流出、缩量下跌≈抛压减轻），<span class="amber">仅为方向判断，不是资金净额，不可与 Tushare 数值相加或直接比较</span>；<strong>量能比</strong> = 今日 11:00 累计成交量 ÷ 前 5 个交易日日均全天量 ÷ 37.5%（11:00 为开盘 90 分钟 / 全天 240 分钟的时间中性基准；&gt;1.15 视为放量、0.9–1.15 视为平量、&lt;0.9 视为缩量）；<strong>10 日涨幅</strong>按 11:00 价对 10 个交易日前收盘（12/03）；<strong>MA5 / MA10</strong> 为截至 12/16 的 5 / 10 个交易日收盘均线（不含今日）。北向资金实时接口返回 0.00（无效值），不引用。</p>
+
+    <h3 class="sub-h3 amber">🎯 自选股 Tushare 真主力 15 日排行（截至 12/16 收盘 · 超大单+大单 · 单位：亿元）</h3>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>排名</th><th>股票</th><th>12/16 当日</th><th>近 5 日</th><th>近 10 日</th><th>近 15 日</th><th>纪律判定</th></tr></thead>
+        <tbody>
+<tr><td>1</td><td><strong>长鑫科技</strong></td><td class="up">+1.71</td><td class="up">+43.71</td><td class="up">+45.28</td><td class="up">+66.94</td><td><span class="up">✅ 5/10/15 全正（全池最强）</span></td></tr>
+<tr><td>2</td><td><strong>澜起科技</strong></td><td class="up">+1.56</td><td class="up">+2.81</td><td class="down">-0.12</td><td class="up">+12.36</td><td><span class="up">✅ 5/15 双正（10日 -0.12）</span></td></tr>
+<tr><td>3</td><td><strong>立讯精密</strong></td><td class="up">+8.02</td><td class="up">+3.22</td><td class="up">+1.06</td><td class="up">+6.34</td><td><span class="up">✅ 5/10/15 全正（12/16 +8.02 转强）</span></td></tr>
+<tr><td>4</td><td><strong>宁德时代</strong></td><td class="up">+2.33</td><td class="up">+16.81</td><td class="up">+10.59</td><td class="up">+4.16</td><td><span class="up">✅ 5/10/15 全正</span></td></tr>
+<tr><td>5</td><td><strong>华友钴业</strong></td><td class="up">+0.06</td><td class="up">+2.41</td><td class="down">-2.42</td><td class="up">+3.47</td><td><span class="up">✅ 准双正（10日 -2.42）</span></td></tr>
+<tr><td>6</td><td><strong>中钨高新</strong></td><td class="up">+1.11</td><td class="down">-0.02</td><td class="down">-3.70</td><td class="up">+2.98</td><td><span class="up">✅ 15日通过 / 5日平衡</span></td></tr>
+<tr><td>7</td><td><strong>紫光国微</strong></td><td class="down">-0.20</td><td class="down">-2.10</td><td class="up">+0.49</td><td class="up">+2.31</td><td><span class="amber">⚠️ 15日通过 / 5日 -2.10 持续流出 → 仅观察</span></td></tr>
+<tr><td>8</td><td><strong>佰维存储</strong></td><td class="down">-0.07</td><td class="up">+4.96</td><td class="up">+0.67</td><td class="up">+0.11</td><td><span class="up">✅ 通过（5日 +4.96）</span></td></tr>
+<tr><td>9</td><td><strong>环旭电子</strong></td><td class="down">-0.22</td><td class="down">-0.31</td><td class="down">-0.56</td><td class="up">+0.01</td><td><span class="up">✅ 通过（基本平衡）</span></td></tr>
+<tr><td>10</td><td><strong>华测导航</strong></td><td class="down">-0.05</td><td class="down">-0.21</td><td class="down">-0.71</td><td class="down">-0.67</td><td><span class="up">✅ 通过（基本平衡）</span></td></tr>
+<tr><td>11</td><td><strong>复旦微电</strong></td><td class="up">+0.01</td><td class="down">-0.71</td><td class="up">+0.08</td><td class="down">-0.95</td><td><span class="amber">⚠️ 15日擦线通过（-0.95）</span></td></tr>
+<tr><td>12</td><td><strong>科华数据</strong></td><td class="down">-0.12</td><td class="down">-1.26</td><td class="down">-1.72</td><td class="down">-0.96</td><td><span class="amber">⚠️ 15日擦线通过（-0.96）</span></td></tr>
+<tr><td>13</td><td><strong>四方达</strong></td><td class="down">-0.38</td><td class="down">-0.59</td><td class="down">-1.17</td><td class="down">-1.11</td><td><span class="down">❌ 红线（+ PE 93.2）</span></td></tr>
+<tr><td>14</td><td><strong>汉得信息</strong></td><td class="down">-0.03</td><td class="down">-0.88</td><td class="down">-1.47</td><td class="down">-1.34</td><td><span class="down">❌ 红线（+ PE 68.9）</span></td></tr>
+<tr><td>15</td><td><strong>大华股份</strong></td><td class="down">-0.28</td><td class="down">-0.48</td><td class="down">-2.52</td><td class="down">-1.37</td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td>16</td><td><strong>扬杰科技</strong></td><td class="up">+0.06</td><td class="down">-0.40</td><td class="down">-1.68</td><td class="down">-1.85</td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td>17</td><td><strong>普冉股份</strong></td><td class="down">-0.05</td><td class="down">-1.43</td><td class="down">-2.25</td><td class="down">-1.87</td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td>18</td><td><strong>紫金矿业</strong></td><td class="down">-1.67</td><td class="down">-5.03</td><td class="down">-1.15</td><td class="down">-2.16</td><td><span class="down">❌ 红线（5日 -5.03）</span></td></tr>
+<tr><td>19</td><td><strong>青岛啤酒</strong></td><td class="down">-0.52</td><td class="down">-2.27</td><td class="down">-3.03</td><td class="down">-2.81</td><td><span class="down">❌ 红线（5日 -2.27）</span></td></tr>
+<tr><td>20</td><td><strong>科大讯飞</strong></td><td class="up">+0.06</td><td class="down">-1.65</td><td class="down">-3.13</td><td class="down">-2.99</td><td><span class="down">❌ 红线（+ PE 91.6）</span></td></tr>
+<tr><td>21</td><td><strong>中际旭创</strong></td><td class="up">+20.06</td><td class="up">+40.21</td><td class="down">-19.92</td><td class="down">-12.17</td><td><span class="down">❌ 最高级（10日 -19.92）</span></td></tr>
+<tr><td>22</td><td><strong>亨通光电</strong></td><td class="up">+0.31</td><td class="down">-1.13</td><td class="down">-16.37</td><td class="down">-12.80</td><td><span class="down">❌ 最高级（&gt;10 亿）</span></td></tr>
+<tr><td>23</td><td><strong>新易盛</strong></td><td class="up">+14.71</td><td class="up">+42.11</td><td class="down">-26.85</td><td class="down">-31.47</td><td><span class="down">❌ 最高级（&gt;10 亿）</span></td></tr>
+        </tbody>
+    </table>
+    </div>
+    <p class="note">关键读数：<strong>① 15 日红线严格通过 12 只（&gt; -1 亿）；叠加「5 日 ≥ -2 亿」剔除紫光国微（-2.10）后剩 11 只；再叠加「PE_TTM ≤ 50」无新增剔除（四方达、汉得、科大讯飞已在 15 日红线内且 PE &gt; 50）。最终 11 只合格：长鑫科技、澜起科技、立讯精密、宁德时代、华友钴业、中钨高新、佰维存储、环旭电子、华测导航、复旦微电（-0.95 擦线）、科华数据（-0.96 擦线）；② 新易盛 15 日 -31.47 亿、亨通光电 -12.80 亿（10 日 -16.37）、中际旭创 -12.17 亿（10 日 -19.92）——三只 10 日失血未改，昨日到今日连续两天反弹（今日中际 +2.29%、新易盛 +1.50%、亨通 +1.36%，均放量）仍是反弹减仓窗口、不是买点；③ 12/16 单日真主力大幅回流集中在 新易盛 +14.71 亿、中际旭创 +20.06 亿、立讯精密 +8.02 亿、宁德时代 +2.33 亿、长鑫科技 +1.71 亿、澜起科技 +1.56 亿、中钨高新 +1.11 亿——前两只为红线股，<strong>立讯精密 +8.02 亿把 15 日从 -1.46 直接拉正到 +6.34 亿，是唯一靠资金面「由红转白」且今日继续放量 +4.93% 的标的</strong>；④ 长鑫科技 5/10/15 日 +43.71 / +45.28 / +66.94 亿全池最强，今日量能比 0.69 缩量 +0.32%；⑤ 澜起科技 5/15 日双正（+2.81 / +12.36）、PE 46.54 接近 50 上限，今日放量 +1.78%；⑥ 宁德时代 5/10/15 全正（+16.81 / +10.59 / +4.16），今日平量 +0.33%，但东财行业 电池 -4.61 亿 / 电力设备 -7.47 亿资金流出；⑦ 四方达 -1.11 亿由「擦线」转入红线，且 PE 93.2，价位方向彻底排除。</strong></p>
+
+    <h3 class="sub-h3 up">📈 自选股盘中量价 + 当日方向推断（11:00 价 · 新浪实时 · 10 日涨幅按 11:00 价对 10 个交易日前收盘）</h3>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>股票</th><th>11:00 价</th><th>今日涨幅</th><th>量能比</th><th>10 日涨幅</th><th>MA5 / MA10</th><th>量价形态</th><th>当日方向（量价推断）</th><th>纪律</th></tr></thead>
+        <tbody>
+<tr><td class="td-name"><strong>立讯精密</strong></td><td>49.76</td><td class="up">+4.93%</td><td class="up">3.02</td><td class="down">-0.56%</td><td>45.81 / 46.73</td><td>放量上涨</td><td><span class="up">放量突破、偏流入</span></td><td><span class="up">✅ 全正</span></td></tr>
+<tr><td class="td-name"><strong>复旦微电</strong></td><td>50.45</td><td class="up">+3.32%</td><td class="up">1.31</td><td class="up">+3.28%</td><td>49.18 / 49.28</td><td>放量上涨</td><td><span class="up">放量上涨、偏流入</span></td><td><span class="amber">⚠️ 15日擦线</span></td></tr>
+<tr><td class="td-name"><strong>中际旭创</strong></td><td>455.20</td><td class="up">+2.29%</td><td class="up">1.91</td><td class="down">-5.98%</td><td>422.42 / 426.74</td><td>放量上涨</td><td><span class="amber">放量反弹（红线，不追）</span></td><td><span class="down">❌ 最高级</span></td></tr>
+<tr><td class="td-name"><strong>汉得信息</strong></td><td>13.56</td><td class="up">+1.88%</td><td class="up">1.93</td><td class="down">-2.66%</td><td>13.26 / 13.34</td><td>放量上涨</td><td><span class="amber">放量上涨、偏流入（红线 + PE 高）</span></td><td><span class="down">❌ 红线 + PE 68.9</span></td></tr>
+<tr><td class="td-name"><strong>澜起科技</strong></td><td>149.06</td><td class="up">+1.78%</td><td class="up">1.43</td><td class="down">-3.08%</td><td>143.56 / 144.83</td><td>放量上涨</td><td><span class="up">放量上涨、偏流入</span></td><td><span class="up">✅ 双正</span></td></tr>
+<tr><td class="td-name"><strong>紫光国微</strong></td><td>52.26</td><td class="up">+1.75%</td><td class="up">1.23</td><td class="down">-3.20%</td><td>52.42 / 52.74</td><td>放量上涨</td><td><span class="amber">放量反弹（5日 -2.10 持续流出）</span></td><td><span class="amber">⚠️ 5日 -2.10 仅观察</span></td></tr>
+<tr><td class="td-name"><strong>环旭电子</strong></td><td>17.63</td><td class="up">+1.73%</td><td class="up">1.57</td><td class="down">-2.60%</td><td>17.27 / 17.29</td><td>放量上涨</td><td><span class="up">放量上涨、偏流入</span></td><td><span class="up">✅ 通过</span></td></tr>
+<tr><td class="td-name"><strong>新易盛</strong></td><td>202.13</td><td class="up">+1.50%</td><td class="up">1.78</td><td class="down">-5.61%</td><td>187.10 / 188.94</td><td>放量上涨</td><td><span class="amber">反弹≠反转（最高级红线）</span></td><td><span class="down">❌ 最高级</span></td></tr>
+<tr><td class="td-name"><strong>紫金矿业</strong></td><td>25.00</td><td class="up">+1.42%</td><td class="">1.13</td><td class="up">+1.21%</td><td>24.84 / 24.70</td><td>平量上涨</td><td><span class="down">平量微涨（红线）</span></td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td class="td-name"><strong>亨通光电</strong></td><td>39.63</td><td class="up">+1.36%</td><td class="up">2.27</td><td class="down">-6.97%</td><td>38.85 / 39.26</td><td>放量上涨</td><td><span class="amber">放量反弹（最高级红线）</span></td><td><span class="down">❌ 最高级</span></td></tr>
+<tr><td class="td-name"><strong>扬杰科技</strong></td><td>66.44</td><td class="up">+1.28%</td><td class="up">1.19</td><td class="down">-4.72%</td><td>65.23 / 66.00</td><td>放量上涨</td><td><span class="amber">放量上涨、偏流入（红线）</span></td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td class="td-name"><strong>普冉股份</strong></td><td>201.50</td><td class="up">+1.12%</td><td class="up">1.29</td><td class="down">-9.23%</td><td>197.53 / 202.16</td><td>放量上涨</td><td><span class="amber">放量反弹（红线）</span></td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td class="td-name"><strong>佰维存储</strong></td><td>144.45</td><td class="up">+1.01%</td><td class="down">0.89</td><td class="down">-1.04%</td><td>144.57 / 142.21</td><td>缩量上涨</td><td><span class="up">缩量上涨、筹码稳定</span></td><td><span class="up">✅ 通过</span></td></tr>
+<tr><td class="td-name"><strong>科华数据</strong></td><td>24.30</td><td class="up">+0.96%</td><td class="down">0.89</td><td class="down">-2.29%</td><td>24.17 / 24.16</td><td>缩量上涨</td><td><span class="up">缩量翻红（擦线通过）</span></td><td><span class="amber">⚠️ 15日擦线</span></td></tr>
+<tr><td class="td-name"><strong>华测导航</strong></td><td>19.87</td><td class="up">+0.40%</td><td class="down">0.82</td><td class="down">-1.00%</td><td>19.69 / 19.69</td><td>缩量上涨</td><td><span class="up">缩量小涨、筹码稳定</span></td><td><span class="up">✅ 通过</span></td></tr>
+<tr><td class="td-name"><strong>宁德时代</strong></td><td>206.84</td><td class="up">+0.33%</td><td class="">1.00</td><td class="down">-2.27%</td><td>205.55 / 205.11</td><td>平量上涨</td><td><span class="up">平量上涨、中性偏多</span></td><td><span class="up">✅ 全正</span></td></tr>
+<tr><td class="td-name"><strong>长鑫科技</strong></td><td>40.36</td><td class="up">+0.32%</td><td class="down">0.69</td><td class="up">+3.22%</td><td>40.42 / 40.03</td><td>缩量上涨</td><td><span class="up">极度缩量抗跌、筹码稳定</span></td><td><span class="up">✅ 全正</span></td></tr>
+<tr><td class="td-name"><strong>科大讯飞</strong></td><td>35.48</td><td class="up">+0.31%</td><td class="up">1.32</td><td class="down">-3.59%</td><td>35.39 / 35.86</td><td>放量上涨</td><td><span class="amber">放量反弹（红线 + PE 高）</span></td><td><span class="down">❌ 红线 + PE 91.6</span></td></tr>
+<tr><td class="td-name"><strong>四方达</strong></td><td>23.52</td><td class="up">+0.21%</td><td class="up">1.38</td><td class="down">-9.99%</td><td>23.69 / 23.92</td><td>放量上涨</td><td><span class="amber">放量反弹（红线 + PE 高）</span></td><td><span class="down">❌ 红线 + PE 93.2</span></td></tr>
+<tr><td class="td-name"><strong>中钨高新</strong></td><td>36.36</td><td class="down">-0.08%</td><td class="">1.04</td><td class="down">-6.31%</td><td>36.23 / 36.48</td><td>平量下跌</td><td>平量小跌、中性</td><td><span class="up">✅ 15日通过</span></td></tr>
+<tr><td class="td-name"><strong>大华股份</strong></td><td>14.72</td><td class="down">-0.27%</td><td class="">1.01</td><td class="down">-0.74%</td><td>14.79 / 14.85</td><td>平量下跌</td><td><span class="down">平量下跌（红线）</span></td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td class="td-name"><strong>青岛啤酒</strong></td><td>57.49</td><td class="down">-0.42%</td><td class="down">0.76</td><td class="up">+3.98%</td><td>58.91 / 58.32</td><td>缩量下跌</td><td><span class="amber">缩量下跌、抛压减轻</span></td><td><span class="down">❌ 红线</span></td></tr>
+<tr><td class="td-name"><strong>华友钴业</strong></td><td>34.07</td><td class="down">-0.73%</td><td class="up">1.15</td><td class="up">+0.24%</td><td>33.93 / 33.52</td><td>放量下跌</td><td><span class="down">放量下跌、偏流出</span></td><td><span class="up">✅ 准双正</span></td></tr>
+        </tbody>
+    </table>
+    </div>
+    <p class="note">量价解读：<strong>23 只中 19 涨 4 跌 0 平；放量 14 只（量能比 ≥1.15）、平量 4 只、缩量 5 只</strong>——放量主要集中在消费电子 / 存储 / CPO 反弹与红线股反弹上（立讯精密 3.02 全池最高、亨通光电 2.27、汉得信息 1.93、中际旭创 1.91、新易盛 1.78、环旭电子 1.57、澜起科技 1.43）。上涨的 19 只：<span class="up">立讯精密 +4.93%、复旦微电 +3.32%、中际旭创 +2.29%、汉得信息 +1.88%、澜起科技 +1.78%、紫光国微 +1.75%、环旭电子 +1.73%、新易盛 +1.50%、紫金矿业 +1.42%、亨通光电 +1.36%、扬杰科技 +1.28%、普冉股份 +1.12%、佰维存储 +1.01%、科华数据 +0.96%、华测导航 +0.40%、宁德时代 +0.33%、长鑫科技 +0.32%、科大讯飞 +0.31%、四方达 +0.21%</span>；下跌的 4 只：<span class="down">中钨高新 -0.08%、大华股份 -0.27%、青岛啤酒 -0.42%、华友钴业 -0.73%</span>。<span class="amber">三条最重要的读数：① 涨幅第一的 <strong>立讯精密 +4.93% 量能比 3.02</strong> 是今日唯一「放量突破 + 5/10/15 日资金全正 + PE 20.3」的标的——12/16 单日 +8.02 亿真主力把 15 日由负转正，今日放量延续，是消费电子 / 端侧 AI 主线的核心；② <strong>存储链（澜起 +1.78% 放量 1.43、佰维 +1.01% 缩量 0.89、长鑫 +0.32% 缩量 0.69）</strong>全部通过红线且 PE ≤ 46.5，但今日量能分化——澜起最积极、长鑫最惜售；③ <strong>放量下跌的只有华友钴业（1.15，-0.73%）</strong>，昨日强势的锂矿 / 能源金属今日转入分化；中际旭创 / 新易盛 / 亨通光电虽放量反弹，但全部是最高级红线，只减不加。</span></p>
+
+    <h3 class="sub-h3 amber">💰 板块资金热力图（东财行业 / 东财概念 f62 超大单+大单 / 腾讯概念全口径 · 11:00 时点）</h3>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>方向</th><th>板块</th><th>涨跌幅</th><th>主力净额</th><th>板块</th><th>涨跌幅</th><th>主力净额</th></tr></thead>
+        <tbody>
+<tr><td><strong>行业流入 TOP6</strong></td><td>电子</td><td class="up">+1.40%</td><td class="up">+41.22 亿</td><td>通信设备</td><td class="up">+2.05%</td><td class="up">+34.70 亿</td></tr>
+<tr><td><strong></strong></td><td>通信</td><td class="up">+1.82%</td><td class="up">+34.64 亿</td><td>元件</td><td class="up">+1.52%</td><td class="up">+26.77 亿</td></tr>
+<tr><td><strong></strong></td><td>印制电路板</td><td class="up">+1.63%</td><td class="up">+25.07 亿</td><td>数字芯片设计</td><td class="up">+2.69%</td><td class="up">+21.22 亿</td></tr>
+<tr><td><strong>概念流入 TOP6</strong></td><td>5G概念</td><td class="up">+1.47%</td><td class="up">+70.00 亿</td><td>通信技术</td><td class="up">+1.41%</td><td class="up">+68.14 亿</td></tr>
+<tr><td><strong></strong></td><td>华为概念</td><td class="up">+1.12%</td><td class="up">+48.54 亿</td><td>汽车电子</td><td class="up">+1.59%</td><td class="up">+42.81 亿</td></tr>
+<tr><td><strong></strong></td><td>机器人概念</td><td class="up">+1.40%</td><td class="up">+42.71 亿</td><td>CPO概念</td><td class="up">+0.99%</td><td class="up">+39.30 亿</td></tr>
+<tr><td><strong>行业流出 TOP6</strong></td><td>银行Ⅱ</td><td class="down">-0.73%</td><td class="down">-10.61 亿</td><td>银行</td><td class="down">-0.73%</td><td class="down">-10.61 亿</td></tr>
+<tr><td><strong></strong></td><td>国有大型银行Ⅲ</td><td class="down">-1.37%</td><td class="down">-9.23 亿</td><td>传媒</td><td class="down">-0.05%</td><td class="down">-8.75 亿</td></tr>
+<tr><td><strong></strong></td><td>半导体设备</td><td class="down">-0.81%</td><td class="down">-8.57 亿</td><td>公用事业</td><td class="down">-0.48%</td><td class="down">-7.99 亿</td></tr>
+<tr><td><strong>概念流出 TOP6（腾讯）</strong></td><td>存储器</td><td class="down">-0.15%</td><td class="down">-25.11 亿</td><td>国企改革</td><td class="down">-0.11%</td><td class="down">-21.06 亿</td></tr>
+<tr><td><strong></strong></td><td>光伏概念</td><td class="up">+0.01%</td><td class="down">-20.93 亿</td><td>太阳能概念</td><td class="down">-0.29%</td><td class="down">-18.73 亿</td></tr>
+<tr><td><strong></strong></td><td>DeepSeek概念股</td><td class="up">+0.48%</td><td class="down">-17.76 亿</td><td>储能概念</td><td class="up">+0.11%</td><td class="down">-17.63 亿</td></tr>
+        </tbody>
+    </table>
+    </div>
+    <p class="note">读法：<strong>① 流入端高度集中在「5G / 通信 / 光模块 + 消费电子 / 端侧 AI + 存储芯片 + 机器人」</strong>——东财概念 f62：<span class="up">5G概念 +70.00 亿（+1.47%）、通信技术 +68.14 亿（+1.41%）、2026中报预增 +49.49 亿、华为概念 +48.54 亿（+1.12%）、基金减仓 +46.59 亿、深股通 +43.86 亿、汽车电子 +42.81 亿（+1.59%）、机器人概念 +42.71 亿（+1.40%）、科技风格 +39.82 亿、海外业务 +39.47 亿、CPO概念 +39.30 亿（+0.99%）、光通信模块 +33.74 亿（+1.10%）、智算中心（AIDC）+32.46 亿、AI眼镜 +29.45 亿</span>；东财行业 f62：<span class="up">电子 +41.22 亿（+1.40%）、通信设备 +34.70 亿（+2.05%）、通信 +34.64 亿（+1.82%）、元件 +26.77 亿（+1.52%）、印制电路板 +25.07 亿（+1.63%）、数字芯片设计 +21.22 亿（+2.69%）、通信网络设备及器件 +20.79 亿（+1.71%）、消费电子 +19.82 亿（+2.77%）、消费电子零部件及组装 +19.02 亿（+2.71%）、通信终端及配件 +9.02 亿（+2.48%）、底盘与发动机系统 +5.68 亿（+1.53%）、医疗设备 +5.51 亿（+2.37%）、汽车零部件 +5.29 亿（+1.32%）、横向通用软件 +5.19 亿（+3.38%）、软件开发 +5.08 亿（+2.04%）</span>；腾讯概念全口径：<span class="up">5G概念 +52.48 亿、消费电子产业 +40.93 亿、机器人概念 +39.74 亿、智能穿戴 +38.63 亿、人形机器人 +37.97 亿、共封装光模块(CPO) +30.95 亿、TMT +30.68 亿、小米概念 +28.21 亿、MR头显 +27.58 亿、智能座舱 +25.21 亿、机器视觉 +25.13 亿、新能源车 +25.09 亿、苹果概念 +24.01 亿、汽车电子概念 +23.86 亿、智能音箱 +22.06 亿</span>；腾讯申万一级全口径：<span class="up">通信 +26.09 亿（+0.88%）、电子 +21.33 亿（+0.35%）、汽车 +3.27 亿（+0.79%）、有色金属 +1.79 亿（+0.89%）、美容护理 +1.58 亿、石油石化 +0.91 亿</span>。<strong>② 流出端是「银行 / 传媒 / 电力设备 / 半导体设备 / 存储器 / 光伏 / 国企改革」</strong>——东财行业 f62：<span class="down">银行Ⅱ -10.61 亿（-0.73%）、传媒 -8.75 亿（-0.05%）、半导体设备 -8.57 亿（-0.81%）、公用事业 -7.99 亿（-0.48%）、电力 -7.72 亿（-0.59%）、电力设备 -7.47 亿（+0.28%）、集成电路制造 -7.14 亿（+0.50%）、光伏设备 -5.52 亿（-0.71%）、IT服务Ⅱ -5.46 亿（+0.94%）、半导体材料 -5.20 亿（+0.03%）、光学光电子 -4.94 亿（+0.73%）、电池 -4.61 亿（-0.01%）、非银金融 -4.29 亿（-0.12%）、食品饮料 -3.93 亿（+0.19%）、面板 -3.90 亿（+0.56%）</span>；腾讯概念全口径：<span class="down">政府控股 -30.95 亿、融资融券 -28.84 亿、沪股通 -26.96 亿、存储器 -25.11 亿（-0.15%）、国企改革 -21.06 亿、光伏概念 -20.93 亿、太阳能概念 -18.73 亿（-0.29%）、行业龙头 -18.55 亿、茅指数 -18.27 亿、DeepSeek概念股 -17.76 亿、储能概念 -17.63 亿</span>；腾讯申万一级全口径：<span class="down">传媒 -12.82 亿（-0.66%）、电力设备 -11.94 亿（-0.23%）、公用事业 -7.59 亿（-0.74%）、银行 -7.51 亿（-0.45%）、非银金融 -6.24 亿（-0.29%）、计算机 -5.72 亿（+0.36%）、食品饮料 -4.57 亿（-0.21%）</span>。<strong>③ 三个必须注意的背离：</strong><span class="amber">a) 电子 / 数字芯片设计价格涨且 f62 大幅流入（+41.22 / +21.22 亿），但细分 半导体设备 -8.57 亿、集成电路制造 -7.14 亿、半导体材料 -5.20 亿、光学光电子 -4.94 亿、电池 -4.61 亿 仍在流出——半导体内部是「设计 / 消费电子强、制造设备弱」的结构性行情；b) 腾讯概念 存储器全口径 -25.11 亿（-0.15%），与东财 数字芯片设计 +21.22 亿（f62）方向相反——存储板块「设计/模组强、全口径失血」，佰维 / 长鑫 / 澜起走强更依赖个股资金而非板块合力；c) 东财行业 电力设备（-7.47 亿，价格 +0.28%）、集成电路制造（-7.14 亿，价格 +0.50%）、IT服务（-5.46 亿，价格 +0.94%）都是「价涨资金流出」的背离，追高要谨慎。</span></p>
+    <p class="note-sm">口径提示：行业流入 / 流出为<strong>东方财富行业板块 f62</strong>（超大单+大单，top100 / bottom100 两向榜单，共 495 个）；概念流入为<strong>东方财富概念板块 f62</strong>（top100，共 576 个）；概念流出为<strong>腾讯概念板块</strong>（811 个，全口径主力净流入 zljlr，超大+大+中+小单，万元→亿元）——因东财概念 f62 净流出榜接口本时段多次返回空 / 连接被限流，改用腾讯概念全口径替代并如实标注；腾讯申万一级（31 个，全口径）补充参考。三者口径不同、<strong>不可直接比较</strong>。</p>
+</div>
+
+<div class="section">
+    <h2>🔥 行业热力图（12/17 · 11:00 时点 · 新浪行业 49 个口径 · 涨幅 + 成交额）</h2>
+    <p class="note">口径说明：本节行业涨跌采用<strong>新浪行业板块（49 个行业）</strong>11:00 盘中口径；涨跌幅为行业板块涨跌幅，成交额为板块合计，领涨股为板块内涨幅第一。新浪为较旧分类（例如「摩托车」领涨股为电科芯片，实为半导体 / 军工电子，旧分类沿用历史行业归属，不代表两轮车行业；「电子信息」多含软件 / 通信）；与东财细分行业、申万一级口径均不可直接对应。<strong>49 个行业中 23 个上涨 / 26 个下跌</strong>（昨日仅 7 个上涨），指数与行业同步修复，但仍有 26 个行业下跌、结构高度分化。</p>
+
+    <h3 class="sub-h3 up">▲ 领涨行业 TOP 10（11:00 涨幅排序）</h3>
+<div class="sector-bar"><span class="sector-name">摩托车</span><span class="sector-pct up">+2.58%</span><div class="sector-bar-fill" style="width:100%"></div><span class="sector-note">成交 9.6 亿；领涨 电科芯片（+10.04%）</span></div>
+<div class="sector-bar"><span class="sector-name">医疗器械</span><span class="sector-pct up">+2.24%</span><div class="sector-bar-fill" style="width:87%"></div><span class="sector-note">成交 37.9 亿；领涨 九安医疗（+10.00%）</span></div>
+<div class="sector-bar"><span class="sector-name">电子信息</span><span class="sector-pct up">+1.56%</span><div class="sector-bar-fill" style="width:60%"></div><span class="sector-note">成交 808.1 亿；领涨 绿盟科技（+14.34%）</span></div>
+<div class="sector-bar"><span class="sector-name">汽车制造</span><span class="sector-pct up">+1.33%</span><div class="sector-bar-fill" style="width:52%"></div><span class="sector-note">成交 204.1 亿；领涨 北特科技（+10.00%）</span></div>
+<div class="sector-bar"><span class="sector-name">机械行业</span><span class="sector-pct up">+1.01%</span><div class="sector-bar-fill" style="width:39%"></div><span class="sector-note">成交 419.1 亿；领涨 力星股份（+11.48%）</span></div>
+<div class="sector-bar"><span class="sector-name">电器行业</span><span class="sector-pct up">+0.81%</span><div class="sector-bar-fill" style="width:31%"></div><span class="sector-note">成交 92.7 亿；领涨 百利电气（+10.06%）</span></div>
+<div class="sector-bar"><span class="sector-name">电子器件</span><span class="sector-pct up">+0.67%</span><div class="sector-bar-fill" style="width:26%"></div><span class="sector-note">成交 523.7 亿；领涨 国光电器（+9.97%）</span></div>
+<div class="sector-bar"><span class="sector-name">其它行业</span><span class="sector-pct up">+0.67%</span><div class="sector-bar-fill" style="width:26%"></div><span class="sector-note">成交 77.8 亿；领涨 田中精机（+8.76%）</span></div>
+<div class="sector-bar"><span class="sector-name">发电设备</span><span class="sector-pct up">+0.65%</span><div class="sector-bar-fill" style="width:25%"></div><span class="sector-note">成交 73.1 亿；领涨 茂硕电源（+9.96%）</span></div>
+<div class="sector-bar"><span class="sector-name">石油行业</span><span class="sector-pct up">+0.65%</span><div class="sector-bar-fill" style="width:25%"></div><span class="sector-note">成交 17.0 亿；领涨 通源石油（+4.03%）</span></div>
+
+    <h3 class="sub-h3 down">▼ 领跌行业（11:00 跌幅排序）</h3>
+<div class="sector-bar"><span class="sector-name">煤炭行业</span><span class="sector-pct down">-0.40%</span><div class="sector-bar-fill green" style="width:16%"></div><span class="sector-note">成交 68.5 亿；领涨 青海春天（+7.19%）</span></div>
+<div class="sector-bar"><span class="sector-name">开发区</span><span class="sector-pct down">-0.43%</span><div class="sector-bar-fill green" style="width:17%"></div><span class="sector-note">成交 9.5 亿；领涨 电子城（+2.28%）</span></div>
+<div class="sector-bar"><span class="sector-name">电力行业</span><span class="sector-pct down">-0.46%</span><div class="sector-bar-fill green" style="width:18%"></div><span class="sector-note">成交 86.5 亿；领涨 闽东电力（+1.77%）</span></div>
+<div class="sector-bar"><span class="sector-name">钢铁行业</span><span class="sector-pct down">-0.54%</span><div class="sector-bar-fill green" style="width:21%"></div><span class="sector-note">成交 32.8 亿；领涨 沙钢股份（+1.92%）</span></div>
+<div class="sector-bar"><span class="sector-name">印刷包装</span><span class="sector-pct down">-0.55%</span><div class="sector-bar-fill green" style="width:21%"></div><span class="sector-note">成交 20.2 亿；领涨 劲嘉股份（+2.45%）</span></div>
+<div class="sector-bar"><span class="sector-name">纺织行业</span><span class="sector-pct down">-0.73%</span><div class="sector-bar-fill green" style="width:28%"></div><span class="sector-note">成交 50.1 亿；领涨 ST新华锦（+4.08%）</span></div>
+<div class="sector-bar"><span class="sector-name">家具行业</span><span class="sector-pct down">-1.01%</span><div class="sector-bar-fill green" style="width:39%"></div><span class="sector-note">成交 9.4 亿；领涨 曲美家居（+1.51%）</span></div>
+<div class="sector-bar"><span class="sector-name">供水供气</span><span class="sector-pct down">-1.14%</span><div class="sector-bar-fill green" style="width:44%"></div><span class="sector-note">成交 13.4 亿；领涨 洪城环境（+0.46%）</span></div>
+<div class="sector-bar"><span class="sector-name">纺织机械</span><span class="sector-pct down">-1.41%</span><div class="sector-bar-fill green" style="width:55%"></div><span class="sector-note">成交 4.8 亿；领涨 方正电机（+3.47%）</span></div>
+<div class="sector-bar"><span class="sector-name">陶瓷行业</span><span class="sector-pct down">-2.42%</span><div class="sector-bar-fill green" style="width:94%"></div><span class="sector-note">成交 8.1 亿；领涨 ST能特（+3.75%）</span></div>
+
+    <div class="note-warn"><strong>💰 行业强弱里最重要的一条：今天是「隔夜美股半导体 + 消费电子 / 5G 通信 / 存储 + 机器人 / 网络安全 / 医疗设备」带动的放量修复，而「银行 / 电力设备 / 光伏 / 煤炭 / 地产 / 传媒」继续失血。</strong><span class="up">新浪行业 医疗器械 +2.24%（九安医疗涨停，卫健委「十五五」大型医用设备配置规划 +4009 台）、电子信息 +1.56%（绿盟科技 +14.34%）、汽车制造 +1.33%（北特科技 +10.00%）、机械行业 +1.01%（力星股份 +11.48%）、电子器件 +0.67%（国光电器 +9.97%）；东财行业 消费电子 +2.77%（f62 +19.82 亿）、数字芯片设计 +2.69%（+21.22 亿）、通信设备 +2.05%（+34.70 亿）、横向通用软件 +3.38%（+5.19 亿）；东财概念 智能音箱 +4.43%、IPv6 +4.35%、量子科技 +2.62%（+17.35 亿）、网络安全 +2.43%（+8.47 亿）、AI眼镜 +2.36%（+29.45 亿）、减速器 +2.24%（+11.21 亿）</span>；<span class="down">新浪行业 陶瓷行业 -2.42%、纺织机械 -1.41%、供水供气 -1.14%、家具行业 -1.01%、纺织行业 -0.73%、电力行业 -0.46%；东财行业 核力发电 -2.27%、光伏电池组件 -1.63%、国有大型银行 -1.37%、硅料硅片 -1.36%、航空运输 -1.08%、煤炭 -0.89%、半导体设备 -0.81%、电信运营商 -0.81%；腾讯申万一级 钢铁 -0.71%、公用事业 -0.69%、传媒 -0.67%、银行 -0.54%、环保 -0.46%、煤炭 -0.43%、社会服务 -0.43%、房地产 -0.39%</span>。全 A 午间 2631 涨 / 2645 跌——<strong>上涨的几乎全是隔夜美股半导体映射的硬件链（5G / 光模块 / 消费电子 / 存储 / 芯片设计），其他方向并没有普遍跟涨</strong>。<span class="amber">对应操作：① 只做「消费电子 / 存储」里通过 15 日红线且 PE ≤ 50 的标的（立讯精密、环旭电子、澜起科技、佰维存储、长鑫科技），等回调不追高；② CPO / 光模块 / 光通信虽然是今日资金第一主线（5G 概念 f62 +70.00 亿、通信技术 +68.14 亿），但自选池的中际旭创 / 新易盛 / 亨通光电全部踩最高级 15 日红线，一只都不能买；③ 半导体设备 / 集成电路制造 / 半导体材料 / 电池 资金仍在流出，不追板块内高位小票；④ 光伏 / 煤炭 / 地产 / 银行 / 传媒 继续回避。</span></div>
+</div>
+
+<div class="section">
+    <h2>🚀 强势股速览（12/17 · 11:00 东财涨停池 37 家封板 / 炸板 20 家 / 跌停 6 家）</h2>
+    <p class="note">口径：下表为<strong>东方财富涨停池 11:00 快照</strong>中封板中的个股（连板股全部列出 + 首板封单额靠前者）。11:00 涨停 <strong>37 家</strong>、炸板 <strong>20 家</strong>、跌停 <strong>6 家</strong>，封板率 <strong>64.9%</strong>（昨日 11:00 21 封 / 15 炸 / 18 跌停、封板率 58.3%；昨日收盘 30 封 / 27 炸 / 20 跌停）。连板梯队：<strong>4 板 1 家（首开股份）、3 板 1 家（电科芯片）、2 板 6 家（二六三、国光电器、千里科技、鸣志电器、思特奇、汇源通信）、首板 29 家</strong>——高度升到 4 板，但 4 板 / 3 板各仅 1 家，梯队断层。今日涨停结构以「通信设备 / 5G 模组 + 消费电子 / 端侧AI + 机器人 / 汽车零部件 + 网络安全 / 量子 + 医疗器械」为主，<span class="amber">封板率 64.9% 虽较昨日回升，但 20 家炸板（广和通 20cm 炸 7 次、鸣志电器 2 板炸 6 次、粤宏远Ａ 炸 7 次、九安医疗炸 4 次）显示分歧仍大，追涨停失败率不低，全部只观察不参与。</span></p>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>股票</th><th>连板</th><th>11:00 涨幅</th><th>所属方向</th><th>首封时间</th><th>封单 / 成交</th><th>换手</th><th>逻辑 / 风险</th></tr></thead>
+        <tbody>
+<tr><td class="td-name"><strong>首开股份</strong><br><span class="note-xd">600376</span></td><td>4 连板</td><td class="up">+10.09%</td><td>房地产开</td><td>09:25:01</td><td>1.89 亿 / 10.98 亿</td><td>12.4%</td><td class="td-left td-comment">封单 1.89 亿、成交 10.98 亿、盘中炸板 2 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>电科芯片</strong><br><span class="note-xd">600877</span></td><td>3 连板</td><td class="up">+10.04%</td><td>半导体</td><td>09:25:01</td><td>2.22 亿 / 6.41 亿</td><td>4.0%</td><td class="td-left td-comment">封单 2.22 亿、成交 6.41 亿、盘中炸板 1 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>二六三</strong><br><span class="note-xd">002467</span></td><td>2 连板<br><span class="note-xd">（8 天 6 板）</span></td><td class="up">+10.04%</td><td>通信服务</td><td>09:55:21</td><td>4.35 亿 / 23.88 亿</td><td>24.4%</td><td class="td-left td-comment">封单 4.35 亿、成交 23.88 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>国光电器</strong><br><span class="note-xd">002045</span></td><td>2 连板<br><span class="note-xd">（8 天 4 板）</span></td><td class="up">+9.97%</td><td>消费电子</td><td>09:30:24</td><td>3.43 亿 / 3.70 亿</td><td>5.5%</td><td class="td-left td-comment">封单 3.43 亿、成交 3.70 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>千里科技</strong><br><span class="note-xd">601777</span></td><td>2 连板</td><td class="up">+10.03%</td><td>乘用车</td><td>09:25:00</td><td>2.70 亿 / 0.42 亿</td><td>0.1%</td><td class="td-left td-comment">封单 2.70 亿、成交 0.42 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>鸣志电器</strong><br><span class="note-xd">603728</span></td><td>2 连板</td><td class="up">+10.01%</td><td>电机Ⅱ</td><td>09:32:20</td><td>2.30 亿 / 15.50 亿</td><td>5.6%</td><td class="td-left td-comment">封单 2.30 亿、成交 15.50 亿、盘中炸板 6 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>思特奇</strong><br><span class="note-xd">300608</span></td><td>2 连板<br><span class="note-xd">（20cm）</span></td><td class="up">+20.00%</td><td>软件开发</td><td>09:30:21</td><td>2.08 亿 / 3.61 亿</td><td>9.3%</td><td class="td-left td-comment">封单 2.08 亿、成交 3.61 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>汇源通信</strong><br><span class="note-xd">000586</span></td><td>2 连板</td><td class="up">+9.96%</td><td>通信设备</td><td>09:25:00</td><td>1.12 亿 / 0.89 亿</td><td>4.1%</td><td class="td-left td-comment">封单 1.12 亿、成交 0.89 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>襄阳轴承</strong><br><span class="note-xd">000678</span></td><td>首板</td><td class="up">+10.01%</td><td>汽车零部</td><td>10:38:30</td><td>9.51 亿 / 15.01 亿</td><td>18.6%</td><td class="td-left td-comment">封单 9.51 亿、成交 15.01 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>电科网安</strong><br><span class="note-xd">002268</span></td><td>首板</td><td class="up">+10.02%</td><td>计算机设</td><td>10:08:09</td><td>4.47 亿 / 31.09 亿</td><td>14.8%</td><td class="td-left td-comment">封单 4.47 亿、成交 31.09 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>美格智能</strong><br><span class="note-xd">002881</span></td><td>首板</td><td class="up">+9.99%</td><td>通信设备</td><td>09:34:15</td><td>3.37 亿 / 6.33 亿</td><td>8.1%</td><td class="td-left td-comment">封单 3.37 亿、成交 6.33 亿、盘中炸板 1 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>九安医疗</strong><br><span class="note-xd">002432</span></td><td>首板</td><td class="up">+10.00%</td><td>医疗器械</td><td>09:44:39</td><td>3.30 亿 / 21.91 亿</td><td>7.7%</td><td class="td-left td-comment">封单 3.30 亿、成交 21.91 亿、盘中炸板 4 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>北特科技</strong><br><span class="note-xd">603009</span></td><td>首板</td><td class="up">+10.00%</td><td>汽车零部</td><td>09:31:16</td><td>1.76 亿 / 10.79 亿</td><td>3.9%</td><td class="td-left td-comment">封单 1.76 亿、成交 10.79 亿、盘中炸板 2 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>广和通</strong><br><span class="note-xd">300638</span></td><td>首板<br><span class="note-xd">（20cm）</span></td><td class="up">+19.99%</td><td>通信设备</td><td>09:35:12</td><td>1.66 亿 / 21.18 亿</td><td>19.4%</td><td class="td-left td-comment">封单 1.66 亿、成交 21.18 亿、盘中炸板 7 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>兰石重装</strong><br><span class="note-xd">603169</span></td><td>首板</td><td class="up">+10.04%</td><td>专用设备</td><td>10:49:28</td><td>0.97 亿 / 4.68 亿</td><td>6.2%</td><td class="td-left td-comment">封单 0.97 亿、成交 4.68 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+<tr><td class="td-name"><strong>超研股份</strong><br><span class="note-xd">301602</span></td><td>首板<br><span class="note-xd">（20cm）</span></td><td class="up">+20.02%</td><td>医疗器械</td><td>10:05:45</td><td>0.81 亿 / 1.38 亿</td><td>4.8%</td><td class="td-left td-comment">封单 0.81 亿、成交 1.38 亿、盘中炸板 0 次；<strong>只观察不追。</strong></td></tr>
+        </tbody>
+    </table>
+    </div>
+
+    <div class="alert-box red"><strong>🚨 强势股里最危险的三件事：</strong><strong>① 高标分歧剧烈，炸板率仍高（20 家）。</strong><span class="amber">4 板 首开股份盘中炸板 2 次回封（成交从昨日 1.38 亿放大到 10.98 亿、换手 12.4%，从缩量一字变成巨量分歧，且公司此前已发风险提示）；3 板 电科芯片（炸 1 次，封单 2.22 亿 / 成交 6.41 亿）；2 板 鸣志电器炸 6 次回封、2 板 二六三 8 天 6 板（成交 23.88 亿、换手 24.4%）、广和通 20cm 首板炸 7 次回封（成交 21.18 亿、换手 19.4%）、粤宏远Ａ 首板炸 7 次、九安医疗炸 4 次、安妮股份炸 4 次、瑞芯微 炸 2 次收 +7.92%（成交 61.63 亿）、绿盟科技 炸 1 次 +13.52%（成交 20.16 亿）、盛邦安全 炸 2 次 +12.23%（换手 31.4%）；昨日高标 中旗新材 -4.30%、广宇集团 -6.14%、远程股份 -4.56%、华控赛格 -3.42%、璞源材料 -2.66%（午间收盘口径）；天融信 +2.15%、航锦科技 +7.15%、铁流股份 +3.12%、金圆股份 +1.78% 分化。</span><strong>② 连板高度 4 板但断层明显：</strong>4 板 1 家、3 板 1 家，2 板 6 家里 3 家一字 / 小成交（千里科技 成交 0.42 亿、汇源通信 0.89 亿）、3 家有炸板（鸣志 6 次、思特奇 20cm 2 连板、二六三 换手 24.4%）——情绪高标是「少数人的游戏」，分歧巨大。<strong>③ 跌停 6 家，地产链占 4 家：</strong><span class="down">华东重机 -9.96%（成交 18.96 亿、换手 24.9%）、福星股份 -10.28%（房地产）、荣盛发展 -9.76%（房地产）、金科股份 -9.52%（房地产）、建研院 -10.02%（专业服务）、协鑫集成 -9.94%（光伏设备，昨日已跌停）</span>——地产 / 光伏仍在出清，与今日硬件链的火热形成鲜明对照。<strong>结论：今天所有涨停股都只观察、不参与；尤其不追首开股份（4 板 + 巨量分歧）、二六三（8 天 6 板 + 换手 24.4%）、广和通（20cm 炸 7 次 + 成交 21 亿）、鸣志电器（2 板炸 6 次）、思特奇（20cm 2 板）、电科网安（16 日涨 127% + 成交 31 亿）。</strong></div>
+
+    <p class="note-sm"><strong>其余首板（21 家）：</strong>电科数字（IT服务Ⅱ，09:54:37 首封，封单 2.84 亿 / 成交 4.22 亿，换手 3.5%，炸 0 次）、东方通信（通信设备，10:01:39 首封，封单 2.32 亿 / 成交 4.33 亿，换手 3.8%，炸 1 次）、海能达（通信设备，10:01:39 首封，封单 1.89 亿 / 成交 4.35 亿，换手 3.8%，炸 0 次）、中安科（专业服务，09:50:39 首封，封单 1.77 亿 / 成交 1.99 亿，换手 3.1%，炸 0 次）、太极股份（IT服务Ⅱ，10:22:03 首封，封单 1.73 亿 / 成交 2.73 亿，换手 3.5%，炸 0 次）、新疆火炬（燃气Ⅱ，11:00:25 首封，封单 1.65 亿 / 成交 4.25 亿，换手 10.2%，炸 0 次）、嘉美包装（包装印刷，09:35:21 首封，封单 1.38 亿 / 成交 3.37 亿，换手 3.5%，炸 0 次）、秦安股份（汽车零部，09:31:07 首封，封单 1.19 亿 / 成交 0.40 亿，换手 1.0%，炸 0 次）、百利电气（电网设备，10:26:47 首封，封单 1.07 亿 / 成交 2.49 亿，换手 4.1%，炸 1 次）、天奥电子（军工电子，10:07:39 首封，封单 1.05 亿 / 成交 1.31 亿，换手 2.2%，炸 1 次）、茂硕电源（消费电子，09:51:15 首封，封单 1.04 亿 / 成交 0.86 亿，换手 3.5%，炸 0 次）、安妮股份（造纸，09:47:54 首封，封单 0.94 亿 / 成交 4.30 亿，换手 11.9%，炸 4 次）、天龙股份（汽车零部，09:31:56 首封，封单 0.87 亿 / 成交 0.47 亿，换手 1.5%，炸 0 次）、新华百货（一般零售，10:48:30 首封，封单 0.84 亿 / 成交 3.15 亿，换手 9.4%，炸 1 次）、惠威科技（消费电子，09:31:21 首封，封单 0.84 亿 / 成交 0.75 亿，换手 5.9%，炸 0 次）、鹿山新材（化学制品，10:15:49 首封，封单 0.80 亿 / 成交 7.15 亿，换手 14.0%，炸 2 次）、统联精密（消费电子，10:27:52 首封，封单 0.76 亿 / 成交 2.73 亿，换手 6.6%，炸 1 次）、新亚电缆（电网设备，10:06:57 首封，封单 0.69 亿 / 成交 0.91 亿，换手 9.4%，炸 1 次）、三星新材（家电零部，09:35:43 首封，封单 0.55 亿 / 成交 0.46 亿，换手 3.2%，炸 0 次）、慧为智能（消费电子，09:36:01 首封，封单 0.14 亿 / 成交 1.48 亿，换手 20.1%，炸 1 次）、粤宏远Ａ（房地产开，09:32:30 首封，封单 0.13 亿 / 成交 3.60 亿，换手 12.6%，炸 7 次）。<span class="amber">炸板 20 家明细（11:00）：</span>瑞芯微（半导体，+7.92%，成交 61.63 亿，换手 6.0%，炸 2 次）、绿盟科技（软件开发，+13.52%，成交 20.16 亿，换手 16.1%，炸 1 次）、光洋股份（汽车零部，+6.24%，成交 16.81 亿，换手 9.9%，炸 1 次）、航锦科技（化学原料，+6.80%，成交 11.86 亿，换手 14.9%，炸 1 次）、科森科技（消费电子，+7.25%，成交 11.58 亿，换手 6.4%，炸 1 次）、淳中科技（计算机设，+4.76%，成交 5.69 亿，换手 5.8%，炸 1 次）、华菱线缆（电网设备，+8.27%，成交 5.05 亿，换手 13.1%，炸 3 次）、盛邦安全（软件开发，+12.23%，成交 4.37 亿，换手 31.4%，炸 2 次）、睿能科技（自动化设，+0.95%，成交 4.24 亿，换手 10.9%，炸 1 次）、胜利精密（消费电子，+6.19%，成交 4.23 亿，换手 6.4%，炸 1 次）、凯众股份（汽车零部，+6.48%，成交 3.47 亿，换手 10.9%，炸 2 次）、协和电子（元件，+8.37%，成交 3.47 亿，换手 8.8%，炸 2 次）、国机汽车（汽车服务，+7.85%，成交 3.37 亿，换手 4.0%，炸 3 次）、金圆股份（环境治理，+2.54%，成交 3.15 亿，换手 10.8%，炸 1 次）、东瑞股份（养殖业，+6.61%，成交 2.91 亿，换手 6.5%，炸 1 次）、天键股份（消费电子，+12.32%，成交 2.28 亿，换手 7.6%，炸 1 次）、公元股份（装修建材，+2.55%，成交 2.18 亿，换手 5.2%，炸 1 次）、曲江文旅（旅游及景，+6.66%，成交 1.79 亿，换手 10.7%，炸 1 次）、金逸影视（影视院线，+1.96%，成交 1.73 亿，换手 5.8%，炸 2 次）、卓翼科技（消费电子，+6.02%，成交 1.70 亿，换手 5.8%，炸 1 次）。<span class="amber">跌停 6 家明细：</span>福星股份（房地产开，-10.28%，成交 0.82 亿，换手 5.3%）、建研院（专业服务，-10.02%，成交 0.24 亿，换手 1.2%）、荣盛发展（房地产开，-9.76%，成交 1.48 亿，换手 5.0%）、华东重机（工程机械，-9.96%，成交 18.96 亿，换手 24.9%）、协鑫集成（光伏设备，-9.94%，成交 0.42 亿，换手 0.4%）、金科股份（房地产开，-9.52%，成交 0.07 亿，换手 0.1%）。</p>
+</div>
+
+<div class="section">
+    <h2>🎯 值得关注的标的（5 只 · 12/17 · 11:00 时点）</h2>
+    <p class="note">筛选口径：<strong>① 15 日 Tushare 真主力通过红线（&gt; -1 亿）且 5 日不深跌（≥ -2 亿）；② PE_TTM ≤ 50（取 12/16 daily_basic）；③ 今日处于资金主线方向：消费电子 / 端侧AI / 5G / 存储芯片（东财行业 电子 +41.22 亿、通信设备 +34.70 亿、数字芯片设计 +21.22 亿、消费电子 +19.82 亿）；④ 今日量价健康（放量上涨或缩量抗跌）。</strong><span class="amber">热点盘中只有截至前一交易日（12/16 收盘）的 Tushare 真主力，当日资金为新浪量价推断；今日全 A 午间 2631 涨 / 2645 跌，11:30 午间收盘沪指 -0.12%、创业板仅 +0.20%、科创50 -0.44% 显示冲高回落，五只全部要求「回调分批、轻仓、设止损」，没有一只允许现价追高。自选池今日涨幅三剑客 中际旭创、新易盛、亨通光电 全部踩 15 日最高级红线，一只都不推荐。</span></p>
+
+    <div class="watch-card">
+        <div class="watch-rank">1</div>
+        <div class="watch-info">
+            <div class="watch-name">立讯精密（002475）· 消费电子 / 端侧AI / 苹果链 <span class="up">★★★★</span></div>
+            <div class="watch-detail"><strong>今日：</strong>49.76 元，<span class="up">+4.93%</span>，今开 47.85，盘中最高 50.35、最低 47.74，11:00 前成交 <strong>45.5 亿</strong>、量能比 <strong>3.02</strong>（<strong>放量上涨，全池最高</strong>）。<strong>近 10 日：</strong><span class="down">-0.56%</span>；现价 49.76 高于 MA5 45.81、MA10 46.73。<strong>资金：</strong>Tushare 真主力 12/16 当日 <span class="up">+8.02 亿</span>、5 日 <span class="up">+3.22 亿</span>、10 日 <span class="up">+1.06 亿</span>、15 日 <span class="up">+6.34 亿</span>——<strong>5/10/15 日全正（12/16 单日 +8.02 亿让 15 日由负转正）</strong>；当日量价推断「放量突破、偏流入」。<strong>估值：</strong>PE_TTM <strong>20.25</strong>、PB 3.06、市值约 3673.7 亿，<strong>需增长支撑</strong>。</div>
+            <div class="watch-detail"><strong>逻辑：</strong>今日最强主线是<strong>消费电子 / 端侧 AI + 5G 通信</strong>——隔夜费城半导体指数 +5.99%、美光与苹果签约 85 亿美元 5G 内存大单、OpenAI 首款消费级 AI 硬件 2027 Q2 量产预期；东财行业 消费电子 +2.77%、f62 +19.82 亿，消费电子零部件及组装 +19.02 亿（+2.71%）；腾讯概念 消费电子产业 +40.93 亿、智能穿戴 +38.63 亿、苹果概念 +24.01 亿、智能音箱 +22.06 亿；财联社 10:50 个股主力净买入 4.99 亿（第 6）。立讯作为苹果链 / 端侧组装龙头，今日量能比 3.02（全池最高）放量 +4.93%，是自选池里唯一「今日最强涨幅 + 5/10/15 日资金全正 + PE 20.3」的标的。<span class="amber">缺点：今日已大涨 4.93%，现价追高风险大；10 日涨幅 -0.56%，50.66（10 日高）附近有压力；消费电子行情由海外催化主导，隔夜情绪回落易高开低走；PE 20.25 已非低估区间，需增长兑现；市值 3674 亿弹性有限。</span></div>
+            <div class="watch-detail"><strong>价格计划：</strong>现价 49.76 <strong>不追</strong>；回调至 <strong>48.0–48.6</strong>（今日开盘 47.85 上方 / 昨收 47.42 上方）分批；目标 <strong>52.5–54.0</strong>（突破 10 日高 50.66 后看高一线）；<strong>止损 46.5</strong>（MA10 46.73 下方）。仓位 ≤10%（消费电子方向合计 ≤18%）。</div>
+        </div>
+        <div class="watch-action up">48.0–48.6 回调<br>止损 46.5</div>
+    </div>
+    <div class="watch-card">
+        <div class="watch-rank">2</div>
+        <div class="watch-info">
+            <div class="watch-name">澜起科技（688008）· 存储接口 / 数字芯片设计 <span class="up">★★★★</span></div>
+            <div class="watch-detail"><strong>今日：</strong>149.06 元，<span class="up">+1.78%</span>，今开 149.11，盘中最高 151.44、最低 147.99，11:00 前成交 <strong>22.7 亿</strong>、量能比 <strong>1.43</strong>（<strong>放量上涨</strong>）。<strong>近 10 日：</strong><span class="down">-3.08%</span>；现价 149.06 高于 MA5 143.56、MA10 144.83。<strong>资金：</strong>Tushare 真主力 12/16 当日 <span class="up">+1.56 亿</span>、5 日 <span class="up">+2.81 亿</span>、10 日 <span class="down">-0.12 亿</span>、15 日 <span class="up">+12.36 亿</span>——<strong>5/15 日双正、通过红线</strong>；当日量价推断「放量上涨、偏流入」。<strong>估值：</strong>PE_TTM <strong>46.54</strong>、PB 8.07、市值约 1787.5 亿，<strong>需增长支撑（接近 50 上限）</strong>。</div>
+            <div class="watch-detail"><strong>逻辑：</strong>隔夜美光 +7.87%、SK 海力士 +9%、闪迪 / 希捷 / 西部数据涨超 11%，存储链情绪全面传导；东财行业 数字芯片设计 +2.69%、f62 <strong>+21.22 亿</strong>，电子 +1.40%、f62 +41.22 亿，元件 +26.77 亿、印制电路板 +25.07 亿；东财概念 5G +70.00 亿、通信技术 +68.14 亿、华为概念 +48.54 亿、CPO +39.30 亿、光通信模块 +33.74 亿。澜起是 DDR5 内存接口 / 服务器内存配套龙头，今日放量 1.43 站上 MA5 / MA10，15 日真主力 +12.36 亿是自选池第二强。<span class="amber">缺点：PE 46.54 接近 50 上限，容错空间小；10 日资金 -0.12 亿基本没有增量；腾讯概念 存储器 <span class="down">-25.11 亿</span>（全口径）与东财数字芯片设计 +21.22 亿存在口径背离；10 日涨幅 -3.08%，仍在修复前期跌幅。</span></div>
+            <div class="watch-detail"><strong>价格计划：</strong>现价 149.06 <strong>不追</strong>；回调至 <strong>144–147</strong>（MA10 144.83 / MA5 143.56 一带）分批；目标 <strong>158–160</strong>（10 日高 160.35）；<strong>止损 138.5</strong>（12/14 低点 136.88 上方约 1.2%）。仓位 ≤7%（半导体 / 存储合计 ≤20%）。</div>
+        </div>
+        <div class="watch-action up">144–147 回调<br>止损 138.5</div>
+    </div>
+    <div class="watch-card">
+        <div class="watch-rank">3</div>
+        <div class="watch-info">
+            <div class="watch-name">环旭电子（601231）· 消费电子 EMS / SiP / 苹果链 <span class="up">★★★★</span></div>
+            <div class="watch-detail"><strong>今日：</strong>17.63 元，<span class="up">+1.73%</span>，今开 17.45，盘中最高 17.77、最低 17.45，11:00 前成交 <strong>1.9 亿</strong>、量能比 <strong>1.57</strong>（<strong>放量上涨</strong>）。<strong>近 10 日：</strong><span class="down">-2.60%</span>；现价 17.63 高于 MA5 17.27、MA10 17.29。<strong>资金：</strong>Tushare 真主力 12/16 当日 <span class="down">-0.22 亿</span>、5 日 <span class="down">-0.31 亿</span>、10 日 <span class="down">-0.56 亿</span>、15 日 <span class="up">+0.01 亿</span>——<strong>基本平衡、通过 15 日红线</strong>；当日量价推断「放量上涨、偏流入」。<strong>估值：</strong>PE_TTM <strong>19.47</strong>、PB 1.80、市值约 414.0 亿，<strong>低估值候选</strong>。</div>
+            <div class="watch-detail"><strong>逻辑：</strong>与立讯同属今日最强主线消费电子（东财行业 +2.77%、f62 +19.82 亿；腾讯概念 消费电子产业 +40.93 亿、苹果概念 +24.01 亿、智能穿戴 +38.63 亿）；环旭是苹果 SiP / EMS 核心代工，PE 19.5、PB 1.80 处于低估值区间；今日放量 1.57 温和上攻并站上 MA5 / MA10，15 日资金基本平衡（+0.01 亿）不踩红线。<span class="amber">缺点：资金体量小（5 日 -0.31 亿、15 日 +0.01 亿），无主动大资金进场；10 日涨幅 -2.60%，上方 10 日高 18.56 有压力；成交仅 1.92 亿，流动性与弹性一般；消费电子情绪依赖隔夜外盘。</span></div>
+            <div class="watch-detail"><strong>价格计划：</strong>现价 17.63 <strong>不追</strong>；回调至 <strong>17.0–17.3</strong>（今日低点 17.45 下方 / MA5 17.27、MA10 17.29 一带）分批；目标 <strong>17.9–18.2</strong>（5 日高 17.98 / 10 日高 18.56 区域）；<strong>止损 16.5</strong>（12/11 低点 16.67 下方）。仓位 ≤8%。</div>
+        </div>
+        <div class="watch-action up">17.0–17.3 回调<br>止损 16.5</div>
+    </div>
+    <div class="watch-card">
+        <div class="watch-rank">4</div>
+        <div class="watch-info">
+            <div class="watch-name">佰维存储（688525）· 存储模组 / 端侧存储 <span class="up">★★★★</span></div>
+            <div class="watch-detail"><strong>今日：</strong>144.45 元，<span class="up">+1.01%</span>，今开 146.00，盘中最高 147.00、最低 144.33，11:00 前成交 <strong>10.06 亿</strong>、量能比 <strong>0.89</strong>（<strong>缩量上涨</strong>）。<strong>近 10 日：</strong><span class="down">-1.04%</span>；现价 144.45 略低于 MA5 144.57、高于 MA10 142.21。<strong>资金：</strong>Tushare 真主力 12/16 当日 <span class="down">-0.07 亿</span>、5 日 <span class="up">+4.96 亿</span>、10 日 <span class="up">+0.67 亿</span>、15 日 <span class="up">+0.11 亿</span>——<strong>通过 15 日红线、5 日 +4.96 亿</strong>；当日量价推断「缩量上涨、筹码稳定」。<strong>估值：</strong>PE_TTM <strong>7.09</strong>（全池最低）、PB 4.85、市值约 680.1 亿，<strong>低估值候选</strong>。</div>
+            <div class="watch-detail"><strong>逻辑：</strong>存储链受隔夜美光 +7.87%、SK 海力士 +9%、闪迪 +11%+ 带动，东财行业 数字芯片设计 +2.69%（f62 +21.22 亿）、电子 +41.22 亿；佰维是存储模组 / 嵌入式存储厂商，5 日真主力 +4.96 亿、15 日 +0.11 亿通过红线，PE_TTM 仅 7.09 为全池最低；今日缩量 0.89 上涨、抛压轻，股价贴近 MA10 142.21 有支撑。<span class="amber">缺点：腾讯概念 存储器 -25.11 亿（全口径）与个股 5 日资金 +4.96 亿背离；今日缩量说明买盘不算积极；<strong>存储是典型周期型行业，PE 7 倍的「低」要防邱国鹭「景气顶点的周期股」价值陷阱——盈利若在周期高位，低 PE 反而是危险信号</strong>；10 日涨幅 -1.04%，尚未走出趋势。</span></div>
+            <div class="watch-detail"><strong>价格计划：</strong>现价 144.45 <strong>不追</strong>；回调至 <strong>140–143</strong>（MA10 142.21 一带 / 12/11 低点 138.88 上方）分批；目标 <strong>152–154</strong>（10 日高 154.46）；<strong>止损 136.5</strong>（12/11 低点 138.88 下方约 1.7%）。仓位 ≤5%（周期股，轻仓）。</div>
+        </div>
+        <div class="watch-action up">140–143 回调<br>止损 136.5</div>
+    </div>
+    <div class="watch-card">
+        <div class="watch-rank">5</div>
+        <div class="watch-info">
+            <div class="watch-name">长鑫科技（688825）· DRAM / 存储 <span class="up">★★★★</span></div>
+            <div class="watch-detail"><strong>今日：</strong>40.36 元，<span class="up">+0.32%</span>，今开 40.60，盘中最高 40.84、最低 40.25，11:00 前成交 <strong>26.88 亿</strong>、量能比 <strong>0.69</strong>（<strong>缩量上涨，全池最低之一</strong>）。<strong>近 10 日：</strong><span class="up">+3.22%</span>；现价 40.36 略低于 MA5 40.42、高于 MA10 40.03。<strong>资金：</strong>Tushare 真主力 12/16 当日 <span class="up">+1.71 亿</span>、5 日 <span class="up">+43.71 亿</span>、10 日 <span class="up">+45.28 亿</span>、15 日 <span class="up">+66.94 亿</span>——<strong>5/10/15 日全正，自选池资金最强</strong>；当日量价推断「极度缩量抗跌、筹码稳定」。<strong>估值：</strong>PE_TTM <strong>19.62</strong>、PB 10.63、市值约 27309.8 亿，<strong>低估值候选</strong>。</div>
+            <div class="watch-detail"><strong>逻辑：</strong>今日产业面两重催化：① 中兴通讯拟向长鑫存储技术（香港）发行约 1.48 亿股新 H 股，募资约 26.44 亿港元用于算力产品研发；② 隔夜美光 +7.87%、SK 海力士 +9%、存储链情绪回暖；叠加 12/15 晚披露的 25–50 亿元回购（价格上限 63.78 元/股）。长鑫 5/10/15 日真主力 +43.71 / +45.28 / +66.94 亿，是自选池唯一有规模的全正标的；今日量能比 0.69 缩量、仅 +0.32%，5 日 +43.71 亿的筹码没有松动，10 日涨幅 +3.22% 全池居前。<span class="amber">缺点：PB 10.63 偏高；腾讯概念 存储器 -25.11 亿（全口径）与个股资金面背离；东财行业 半导体设备 -8.57 亿、集成电路制造 -7.14 亿、半导体材料 -5.20 亿在流出；今日缩量无主动进攻；2.73 万亿大市值弹性有限。</span></div>
+            <div class="watch-detail"><strong>价格计划：</strong>现价 40.36 <strong>不追</strong>；回调至 <strong>39.5–40.0</strong>（MA10 40.03 / 12/15 低点 39.61 一带）分批；目标 <strong>42.0–42.5</strong>（10 日高 42.46）；<strong>止损 38.6</strong>（12/03 低点 38.70 下方）。仓位 ≤8%。</div>
+        </div>
+        <div class="watch-action up">39.5–40.0 回调<br>止损 38.6</div>
+    </div>
+
+    <div class="alert-box yellow"><strong>⚠️ 5 只推荐的共同前提：</strong>① <strong>全部等回调 / 等企稳</strong>，没有一只是「现价追」——立讯等 48.0–48.6、澜起等 144–147、环旭等 17.0–17.3、佰维等 140–143、长鑫等 39.5–40.0；② <strong>全部设止损</strong>，止损位都在今日低点或前低下方；③ <strong>行业分布</strong>——消费电子 2 只（立讯 ≤10% + 环旭 ≤8%，合计 ≤18%），半导体 / 存储 3 只（长鑫 ≤8% + 澜起 ≤7% + 佰维 ≤5%，合计 ≤20%），单行业 ≤30%、总推荐仓位 ≤38%；④ <strong>五只全部通过 15 日 Tushare 红线且 PE_TTM ≤ 50</strong>（7.1–46.5），没有一只踩红线；⑤ 今天 11:00 只是盘中快照，<strong>午后如果跌停扩大至 15 家以上、或创业板指翻绿跌超 -1%、或两市全天成交跌破 1.4 万亿，以上计划全部暂缓</strong>，不要机械执行。⑥ 备选：<strong>宁德时代</strong>（5/10/15 全正，5 日 +16.81 亿、PE 10.9、今日平量 +0.33% 至 206.84，但电池板块 f62 -4.61 亿 / 电力设备 -7.47 亿资金流出——回踩 202–205 可观察）；<strong>复旦微电</strong>（今日放量 +3.32%、PE 41.8，但 15 日 -0.95 擦线、5 日 -0.71 → 仅观察）；<strong>华友钴业</strong>（15 日 +3.47、PE 10.5，但今日放量下跌 -0.73% → 等企稳）。<strong>紫光国微</strong>（5 日 -2.10 触发持续流出阈值）、<strong>中钨高新</strong>（平量下跌 -0.08%）只观察不推荐。</div>
+
+    <div class="alert-box red"><strong>🔴 为什么今天只给「主线 + 资金通过 + 回调买」的名单，不给「追热点」的名单：</strong>今天指数与情绪都比昨日好——涨停 37 家、跌停 6 家、封板率 64.9%、放量 11.6%、创业板 +0.81%——但<span class="down">涨的几乎全是隔夜美股半导体映射的 5G / 光通信 / 消费电子 / 存储硬件链，全 A 午间 2645 只下跌（47.1% 上涨）、11:30 午间收盘创业板仅 +0.20%、科创50 -0.44% 冲高回落</span>，并且东财行业 半导体设备 -8.57 亿、集成电路制造 -7.14 亿、半导体材料 -5.20 亿、电池 -4.61 亿，腾讯概念 存储器 -25.11 亿 仍是流出——<strong>不是全面牛市，是隔夜情绪脉冲 + 结构分化</strong>。<span class="amber">今日涨幅前九的自选股里，中际旭创 +2.29%、新易盛 +1.50%、亨通光电 +1.36% 全是 15 日最高级红线（15 日 -12.17 / -31.47 / -12.80 亿），汉得信息 +1.88% 是红线 + PE 68.9，紫光国微 +1.75% 是 5 日 -2.10 持续流出——这些放量反弹一只都不能推荐；</span>5 只名单里，立讯精密是「消费电子主线 + 12/16 资金转正 + 今日放量 3.02」，澜起是「存储接口 + 5/15 双正 + 放量 1.43」，环旭是「消费电子低估值 EMS + 放量 1.57」，佰维是「PE 7.1 低估值 + 5 日 +4.96 亿」，长鑫是「资金最强 + 66.94 亿 + 缩量抗跌 + 回购托底」——<strong>没有一只允许追涨停或追高</strong>。<strong>红线再念一遍：15 日真主力净流出 &gt;1 亿的新易盛、亨通光电、中际旭创（最高级 &gt;10 亿）、科大讯飞、青岛啤酒、紫金矿业、普冉股份、扬杰科技、大华股份、汉得信息、四方达 一只都不推荐；PE &gt;50 的四方达（93.2）、汉得（68.9）、科大讯飞（91.6）不推荐；高位连板股（首开股份 4 板、二六三 8 天 6 板、广和通 20cm 炸 7 次、鸣志电器 2 板炸 6 次、思特奇 20cm 2 板、电科网安 16 日涨 127%）一只都不推荐。</strong></div>
+</div>
+
+<div class="section">
+    <h2>📰 今日要闻（12/17 · 盘中 12 条）</h2>
+<div class="news-item"><span class="tag tag-down">外部</span><span class="news-title">隔夜美股全线大涨：道指 +0.43%、标普500 +1.17%、纳指 +1.48%，费城半导体指数暴涨 5.99% 创逾三周最大单日涨幅</span><span class="news-src">（新浪财经 / 同花顺 12/17 早报）</span><br>美股 12/16 收涨：道指 +0.43%、标普500 +1.17%、纳指 +1.48%；<strong>费城半导体指数大涨 5.99%</strong>，创逾三周最大单日涨幅。个股方面，闪迪、希捷、西部数据涨超 11%，SK 海力士涨超 9%，美光 +7.87%，AMD、ARM 涨超 9%，高通涨近 8%，英伟达、博通涨超 3%，光通信 Ciena 涨超 13%。这是今日 A 股高开、5G / 消费电子 / 存储 / 光模块走强的最大外部催化。</div>
+<div class="news-item"><span class="tag tag-up">产业</span><span class="news-title">美光与苹果签 5G 内存大单（约 85 亿美元采购承诺）；特朗普表态支持放松芯片出口管制</span><span class="news-src">（新浪财经 / 财经网 12/17）</span><br>12/16 美光与苹果签署战略协议：开发集成进<strong>苹果自研 5G 蜂窝调制解调器</strong>的存储解决方案（基于 1α 制程 LPDDR5X，含约 <strong>85 亿美元</strong>采购承诺），美光将投资超 10 亿美元扩产马纳萨斯工厂，预计 2028 年量产。此外特朗普 12/14 就芯片出口管制表态支持放松相关管制，提振科技股情绪。A 股 5G 概念（东财 f62 +70.00 亿）、通信技术 +68.14 亿、消费电子 +19.82 亿直接受益。</div>
+<div class="news-item"><span class="tag tag-up">端侧AI</span><span class="news-title">郭明錤：OpenAI 首款消费级 AI 硬件 2027 年 Q2 启动量产；黄仁勋拟亮相 CES 2027</span><span class="news-src">（21 世纪经济报道 / 每日经济新闻 12/17）</span><br>天风国际郭明錤（转载）预计 <strong>OpenAI 首款消费级 AI 硬件设备 2027 年 Q2 启动量产</strong>，无屏 AI 音箱、AI 耳机、智能眼镜等多形态终端同步在研；黄仁勋计划作为特邀嘉宾出席 <strong>CES 2027</strong>，市场解读英伟达正把 AI 增量从云端延伸至端侧。盘面：东财概念 智能音箱 +4.43%（f62 +15.90 亿）、IPv6 +4.35%、AI 眼镜 +2.36%（+29.45 亿）、无线耳机 +2.23%；消费电子行业 +2.77% 领涨。</div>
+<div class="news-item"><span class="tag tag-dark">政策</span><span class="news-title">沪深北交易所集体发声：上交所加强 IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市</span><span class="news-src">（中国经济网 / 证券日报 12/17）</span><br>沪深北三家交易所党委分别召开会议传达中央经济工作会议精神：<strong>上交所</strong>明确加强 IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市，更大力度引导上市公司回购增持、深入推进「提质增效重回报」2.0 专项行动；<strong>深交所</strong>强调新一轮上市公司治理专项行动、加大分红回购增持；<strong>北交所</strong>侧重提升制度包容性、丰富指数基金产品体系。政策面继续释放稳市场信号。</div>
+<div class="news-item"><span class="tag tag-up">政策</span><span class="news-title">卫健委发布「十五五」大型医用设备配置规划：拟新增 4009 台，较「十四五」增长 10%</span><span class="news-src">（中证网 / 新浪财经 12/17）</span><br>规划拟新增大型医用设备 <strong>4009 台</strong>（甲类 118 台、乙类 3891 台），较「十四五」增长 10%。盘面：<strong>九安医疗</strong>直线涨停（封单 3.30 亿、成交 21.91 亿）、<strong>超研股份</strong> 20cm 涨停、华大智造 / 诺禾致源涨超 10%；新浪行业 医疗器械 +2.24% 位居涨幅第二，东财行业 医疗设备 +2.37%、f62 +5.51 亿。</div>
+<div class="news-item"><span class="tag tag-up">机器人</span><span class="news-title">人形机器人延续活跃：11 月工业机器人产量同比 +17.2%，赛力斯发布消费级四足机器人，Optimus 场景再拓展</span><span class="news-src">（中国证券报 / 新浪财经 12/17）</span><br>催化：国家统计局 11 月工业机器人产量同比 <strong>+17.2%</strong>；赛力斯 AIROB 发布首款消费级四足机器人；马斯克回应明年 Optimus 将在超级充电站为 Cybercab 清洁；Counterpoint 称 Q3 全球人形机器人出货超 1.6 万台。盘面：<strong>鸣志电器 2 连板（炸 6 次回封）、北特科技、美格智能、襄阳轴承（封单 9.51 亿）、秦安股份等涨停</strong>；东财概念 机器人概念 f62 +42.71 亿（+1.40%）、减速器 +2.24%（+11.21 亿）；腾讯概念 机器人概念 +39.74 亿、人形机器人 +37.97 亿。</div>
+<div class="news-item"><span class="tag tag-up">网络安全 / 量子</span><span class="news-title">谷歌发布 Gemini Titanium 网络安全模型；AWS 90% 服务支持后量子密码 → 网络安全、量子科技掀涨停潮</span><span class="news-src">（开源证券 / 东财涨停池 11:00）</span><br>谷歌发布 <strong>Gemini Titanium 网络安全模型</strong>；AWS 90% 服务支持后量子密码；美国 BIS 量子技术出口管制 12/15 实施。<strong>二六三（8 天 6 板，成交 23.88 亿、换手 24.4%）、电科网安（16 个交易日涨 127%，封单 4.47 亿、成交 31.09 亿）、绿盟科技 +11.59%、电科数字、海能达、东方通信、天奥电子涨停</strong>；东财概念 量子科技 +2.62%（f62 +17.35 亿）、网络安全 +2.43%（+8.47 亿）、EDR +2.26%（+15.64 亿）。</div>
+<div class="news-item"><span class="tag tag-dark">公司</span><span class="news-title">中兴通讯拟向长鑫存储技术（香港）发行约 1.48 亿股新 H 股，募资约 26.44 亿港元用于算力产品研发</span><span class="news-src">（公司公告 / 经参早知道 12/17）</span><br>中兴通讯公告拟向<strong>长鑫存储技术（香港）</strong>发行约 <strong>1.48 亿股新 H 股，每股 17.87 港元</strong>（折让约 5%），募资总额约 <strong>26.44 亿港元</strong>，全部用于算力产品研发。产业层面强化了国产存储 + 算力协同预期，长鑫科技（688825）今日缩量 +0.32%、量能比 0.69。</div>
+<div class="news-item"><span class="tag tag-amber">资金</span><span class="news-title">财联社 10:50 主力资金监控：5G 概念净流入 76.12 亿居首，光通信 62.26 亿、消费电子 49.54 亿、机器人 46.30 亿</span><span class="news-src">（财联社 12/17 10:50）</span><br>财联社盯盘数据（全口径，截止 10:50）：净流入 <strong>5G 概念 76.12 亿、光通信 62.26 亿、消费电子 49.54 亿、华为产业链 47.54 亿、机器人概念 46.30 亿</strong>；净流出 国企改革 -26.14 亿、央企改革 -18.77 亿、大金融 -15.98 亿、电新行业 -15.73 亿、银行 -12.33 亿。个股主力净买入：<strong>瑞芯微 13.30 亿居首</strong>、东山精密 11.12 亿、中际旭创 7.45 亿、广和通 5.83 亿、工业富联 5.56 亿、立讯精密 4.99 亿。</div>
+<div class="news-item"><span class="tag tag-down">风险 / 公司</span><span class="news-title">寒武纪紧急回应传闻；ST 华谊股价 0.85 元首次低于 1 元；ST 南都遭证监会立案；协鑫集成跌停</span><span class="news-src">（公司公告 / 财联社 12/17）</span><br>寒武纪紧急回应「测试预训练失败」「大客户取消订单」「芯片产能减少」等传闻，称经营研发有序推进并保留追责权利；<strong>ST 华谊</strong>收盘价 0.85 元首次低于 1 元，若连续 20 个交易日低于 1 元将终止上市；<strong>ST 南都</strong>因涉嫌信息披露违法违规被证监会立案；协鑫集成跌停（-9.94%，成交 0.42 亿）。</div>
+<div class="news-item"><span class="tag tag-amber">盘面</span><span class="news-title">11:30 午间收盘冲高回落：沪指 -0.12% 报 3617.75，半日成交 9015 亿，37 股涨停、连板 8 只、封板率 62%</span><span class="news-src">（财经网 / 同花顺 / 财联社午间涨停分析 12/17）</span><br>午间收盘：<strong>沪指 -0.12% 报 3617.75、深成指 +0.16%、创业板指 +0.20%、科创50 -0.44%、北证50 +0.52%</strong>；全市场成交额 <strong>9015 亿元</strong>（较上日缩量 77 亿元），超 2600 只个股上涨。连板梯队：<strong>4 板 首开股份、3 板 电科芯片、2 板 6 家（二六三、国光电器、千里科技、鸣志电器、思特奇、汇源通信）</strong>；焦点股 二六三（8 天 6 板）、国光电器（8 天 4 板）、思特奇（20cm 2 连板）、兰石重装（4 天 2 板，核聚变）。注意：11:00 快照后指数冲高回落，午后需验证承接。</div>
+<div class="news-item"><span class="tag tag-dark">流动性 / 其他</span><span class="news-title">两融余额截至 12/15 达 22311 亿元，较年内低点增近千亿；财政部、医保局发文全面推行长护险</span><span class="news-src">（证券日报 / 财政部 / 新浪财经 12/17）</span><br>两融：保证金比例下调后余额回升，截至 12 月 15 日达 <strong>22311 亿元</strong>，较年内低点增近千亿。政策：财政部、国家医保局发布长护险中央财政补助资金管理办法，补助资金从 2026 年开始下达，长护险转向全国建制、全面推行；工信部称全国生物制造产业总规模突破 1.25 万亿元。流动性：GC001 国债逆回购 11:00 报 <strong>1.090%</strong>（昨收 1.040%）。</div>
+</div>
+
+<div class="section">
+    <h2>📋 今日操作要点（12/17 · 11:00 时点）</h2>
+    <div class="table-wrap">
+    <table>
+        <thead><tr><th>项目</th><th>建议</th><th>依据</th></tr></thead>
+        <tbody>
+            <tr><td><strong>总仓位</strong></td><td><span class="up">稳健 45%–55% / 激进 55%–65%</span></td><td class="td-left">情绪较昨日明显修复：涨停 37 家（昨日 21）、跌停 6 家（昨日 18）、封板率 64.9%、两市 11:00 前成交 7879 亿较昨日同期放量 11.6%、创业板 +0.81%；但全 A 午间 2631 涨 / 2645 跌（仅 47.1% 上涨）、11:30 午间收盘冲高回落（沪指 -0.12%、科创50 -0.44%）——修复而非普涨；现金 ≥35%，不满仓、不追高</td></tr>
+            <tr><td><strong>主线方向</strong></td><td class="td-left"><span class="up">① 消费电子 / 端侧 AI / 苹果链 / 5G（今日最强主线，立讯精密、环旭电子通过红线）</span><br><span class="up">② 存储芯片 / 数字芯片设计（美光海力士映射；澜起科技、佰维存储、长鑫科技通过红线）</span><br><span class="up">③ 光通信 / CPO / 5G 通信（资金第一主线但自选池标的全踩最高级红线 → 只观察不买，等资金面修复）</span><br><span class="up">④ 机器人 / 减速器 + 网络安全 / 量子 + 医疗设备（题材轮动，只观察不追涨停）</span></td><td class="td-left">东财概念 f62：5G +70.00 亿、通信技术 +68.14 亿、华为概念 +48.54 亿、汽车电子 +42.81 亿、机器人概念 +42.71 亿、CPO +39.30 亿、光通信模块 +33.74 亿、AI眼镜 +29.45 亿；东财行业 f62：电子 +41.22 亿（+1.40%）、通信设备 +34.70 亿（+2.05%）、数字芯片设计 +21.22 亿（+2.69%）、消费电子 +19.82 亿（+2.77%）；全部只做低吸、不追涨停</td></tr>
+            <tr><td><strong>回避方向</strong></td><td class="td-left"><span class="down">① 15 日红线股（新易盛 / 中际旭创 / 亨通光电 最高级，及科大讯飞 / 青啤 / 紫金 / 普冉 / 扬杰 / 大华 / 汉得 / 四方达 共 11 只）</span><br><span class="down">② 高位连板 / 炸板票（首开股份 4 板、二六三 8 天 6 板、广和通 20cm 炸 7 次、鸣志电器 2 板炸 6 次、思特奇 20cm 2 板）</span><br><span class="down">③ 银行 / 传媒 / 电力设备 / 半导体设备 / 光伏 / 煤炭 / 地产链（资金流出 + 跌停集中地产）</span><br><span class="down">④ PE &gt; 50（四方达 93.2 / 汉得 68.9 / 科大讯飞 91.6）与 20cm / 30cm 情绪票</span></td><td class="td-left">新易盛 15 日 -31.47 亿、亨通 -12.80 亿、中际 -12.17 亿（最高级）；东财行业 银行 -10.61 亿、传媒 -8.75 亿、半导体设备 -8.57 亿、电力设备 -7.47 亿、光伏设备 -5.52 亿、电池 -4.61 亿；腾讯概念 存储器 -25.11 亿、光伏概念 -20.93 亿；跌停 6 家地产链占 4 家（福星 / 荣盛 / 金科 / 建研院）</td></tr>
+            <tr><td><strong>关键观察</strong></td><td class="td-left">① 上证能否收复昨收 3622.14（11:00 报 3621.76 微跌 -0.01%）、创业板 2378 能否守住<br>② 涨停 37 家 / 封板率 64.9% 午后能否维持，炸板 20 家是否扩大<br>③ 两市全天成交能否维持放量（11:00 前 7879 亿、半日 9015 亿；昨日全天约 1.41 万亿）<br>④ 隔夜费半 +5.99% 映射的 5G / 消费电子 / 存储 午后是否持续，光模块 / CPO 冲高回落风险<br>⑤ 跌停 6 家（华东重机 -9.96% 成交 19 亿、地产链 4 家）是否扩散</td><td class="td-left">11:30 午间收盘已冲高回落（沪指 -0.12%、科创50 -0.44%）；若午后创业板翻绿跌超 -1%、跌停扩大至 15 家以上、或成交跌破 1.4 万亿，短线情绪修复结束，所有计划暂缓</td></tr>
+            <tr><td><strong>操作纪律</strong></td><td class="td-left">不追涨停、不追高、不抄 15 日红线股、不补亏损、不因为「板块红」就买高位小票；所有买入分批、设止损；单行业 ≤30%、消费电子 ≤18%、半导体 / 存储合计 ≤20%</td><td class="td-left">利弗莫尔：亏损头寸绝不加仓；邱国鹭：人多的地方不去；周期股 PE 低要防价值陷阱（佰维 PE 7.1 已提示）</td></tr>
+        </tbody>
+    </table>
+    </div>
+
+    <div class="alert-box green"><strong>✅ 如果一定要动手，只做三种形态：</strong><strong>①「主线放量突破 + 资金全正」：</strong>立讯精密 48.0–48.6（止损 46.5），≤10%；<strong>②「存储 / 芯片 双正 + 放量或缩量抗跌」：</strong>澜起科技 144–147（止损 138.5），≤7%；长鑫科技 39.5–40.0（止损 38.6），≤8%；<strong>③「消费电子 / 存储低估值 + 通过红线」：</strong>环旭电子 17.0–17.3（止损 16.5），≤8%；佰维存储 140–143（止损 136.5），≤5%。<span class="amber">三种形态都要求「不追高、分批、设止损」，缺一不可；15 日红线股（新易盛 / 亨通 / 中际 / 科大讯飞 / 青啤 / 紫金 / 普冉 / 扬杰 / 大华 / 汉得 / 四方达）、高位连板股（首开股份 / 二六三 / 广和通 / 鸣志电器 / 思特奇）、20cm / 30cm、PE &gt;50 的（四方达 / 汉得 / 科大讯飞）一律不碰；中际旭创 / 新易盛 / 亨通光电的反弹再猛也不追。</span></div>
+
+    <div class="alert-box red"><strong>🔴 最后提醒：</strong>今天的行情性质是<strong>「隔夜美股半导体 +5.99% + 苹果美光 85 亿美元 5G 内存大单 + OpenAI 端侧硬件预期」驱动的放量情绪修复日</strong>——A 股高开高走，11:00 创业板 +0.81%、科创50 +0.13%、两市成交放量 11.6%、涨停 37 家 / 跌停 6 家 / 封板率 64.9%，<span class="up">5G 概念 f62 +70.00 亿、通信技术 +68.14 亿、电子 +41.22 亿、通信设备 +34.70 亿、数字芯片设计 +21.22 亿、消费电子 +19.82 亿、机器人概念 +42.71 亿 是资金主线</span>；但<span class="down">全 A 午间 2645 只下跌（仅 47.1% 上涨）、11:30 午间收盘冲高回落（沪指 -0.12%、科创50 -0.44%）、半导体设备 -8.57 亿 / 集成电路制造 -7.14 亿 / 电力设备 -7.47 亿 / 存储器 -25.11 亿仍在流出</span>，涨的几乎全是隔夜美股映射的硬件链。<strong>正确的姿势是：总仓位稳健 45%–55% / 激进 55%–65%、现金 ≥35%；只做立讯 / 澜起 / 环旭 / 佰维 / 长鑫 的回调；不追中际旭创 / 新易盛 / 亨通光电的放量反弹（15 日最高级红线）、不追首开股份 4 连板与二六三 8 天 6 板的情绪高标、不追广和通 / 思特奇 / 统联精密 20cm 与慧为智能 30cm、不追鸣志电器 2 连板炸 6 次回封、不碰地产链跌停（福星 / 荣盛 / 金科 / 建研院）与光伏 / 银行 / 电力设备；所有买入等回调、设止损；消费电子合计 ≤18%、半导体 / 存储 ≤20%；午后重点看创业板 2378 能否守住、上证 3622 昨收能否收复、跌停能否控制在个位数、成交能否守住 1.4 万亿。</strong><span class="amber">记住：隔夜情绪脉冲带来的高开往往在午后被兑现（11:30 已经回落），追高的人会成为接力最后一棒；宁可错过，不可做错。等回调、等企稳、等右侧。</span></div>
+</div>
+
+<div class="footer">
+    <p><strong>免责声明：</strong>本报告由 AI 自动生成，仅供家庭内部参考，不构成任何投资建议。股市有风险，投资需谨慎。</p>
+    <p><strong>数据来源：</strong>新浪财经实时行情 API（指数 / 个股 / 10 日 K 线 / 全 A 涨跌家数 / GC001，均 11:00 时点）、新浪行业板块（49 行业涨跌）、东方财富概念板块 API（f62 超大单+大单，流入榜 top100）、东方财富行业板块 API（f62 超大单+大单，流入 / 流出榜）、腾讯证券申万一级行业（31 个，全口径主力净流入）、腾讯概念板块（811 个，全口径主力净流入）、东方财富涨停池 / 炸板池 / 跌停池 API（11:00 快照）、Tushare moneyflow + daily_basic（截至 2026-12-16 收盘）、公开新闻（财联社 / 新浪财经 / 财经网 / 同花顺 / 中国经济网 / 证券日报 / 中国证券报 / 21 世纪经济报道 / 每日经济新闻 / 公司公告）。</p>
+    <p><strong>数据时点：</strong>行情 / 涨跌 / 成交 / 量比 / 板块为 2026-12-17 11:00 盘中实时口径（指数与自选股 11:00:29–11:00:48 抓取；板块资金、涨停池 / 炸板池 / 跌停池为 11:00 快照；全 A 宽度为 12:10–12:14 分页抓取的上午收盘（11:30）口径，已标注）；当日资金方向为新浪量价推断（问财登录态 9222 不可用，已降级并标注）；Tushare 真主力为 2026-12-16 收盘口径（前一交易日，非今日）；北向资金实时数据不可得，未引用。</p>
+    <p>生成时间：2026-12-17 12:13（Asia/Shanghai）· 数据快照 11:00 盘中，非收盘，盘中可能变化</p>
+</div>
+
+</body>
+</html>
